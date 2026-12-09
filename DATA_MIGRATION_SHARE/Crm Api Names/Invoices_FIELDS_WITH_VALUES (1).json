@@ -1,0 +1,273 @@
+{
+  "Invoice_Number": {
+    "label": "Invoices Number",
+    "type": "autonumber",
+    "values": []
+  },
+  "Subject": {
+    "label": "Display Name",
+    "type": "text",
+    "values": []
+  },
+  "Invoice_Date": {
+    "label": "Invoices Date",
+    "type": "date",
+    "values": []
+  },
+  "Purchase_Order": {
+    "label": "Purchase Order",
+    "type": "text",
+    "values": []
+  },
+  "Due_Date": {
+    "label": "Due Date",
+    "type": "date",
+    "values": []
+  },
+  "Excise_Duty": {
+    "label": "Excise Duty",
+    "type": "currency",
+    "values": []
+  },
+  "Sales_Commission": {
+    "label": "Sales Commission",
+    "type": "currency",
+    "values": []
+  },
+  "Status": {
+    "label": "Status",
+    "type": "picklist",
+    "values": [
+      "Created",
+      "Registered",
+      "Approved",
+      "Delivered",
+      "Cancelled",
+      "Void",
+      "Waitlisted",
+      "Pending"
+    ]
+  },
+  "Account_Name": {
+    "label": "Customer",
+    "type": "lookup",
+    "values": []
+  },
+  "Owner": {
+    "label": "Invoices Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Sub_Total": {
+    "label": "Sub Total",
+    "type": "currency",
+    "values": []
+  },
+  "Grand_Total": {
+    "label": "Grand Total",
+    "type": "currency",
+    "values": []
+  },
+  "Product_Details": {
+    "label": "Product Details",
+    "type": "text",
+    "values": []
+  },
+  "Terms_and_Conditions": {
+    "label": "Terms and Conditions",
+    "type": "textarea",
+    "values": []
+  },
+  "Description": {
+    "label": "Description",
+    "type": "textarea",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Invoice_Status": {
+    "label": "Invoice Status.",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Active",
+      "Inactive"
+    ]
+  },
+  "CheckRoom_Share_Requestedbox_1": {
+    "label": "Room Share Requested",
+    "type": "boolean",
+    "values": []
+  },
+  "How_Did_You_Hear_About_Us": {
+    "label": "How Did You Hear About Us?",
+    "type": "text",
+    "values": []
+  },
+  "Room_Share_Contact_Method": {
+    "label": "Room Share Contact Method",
+    "type": "textarea",
+    "values": []
+  },
+  "Allow_Overlapping_Registration": {
+    "label": "Allow Overlapping Registration",
+    "type": "boolean",
+    "values": []
+  },
+  "Override_Prerequisites": {
+    "label": "Override Prerequisites",
+    "type": "boolean",
+    "values": []
+  },
+  "Certificate_CEU_DOC_NEEDED": {
+    "label": "Certificate / CEU DOC NEEDED",
+    "type": "text",
+    "values": []
+  },
+  "A_R_Notes_on_Invoices": {
+    "label": "A/R Notes on Invoices",
+    "type": "textarea",
+    "values": []
+  },
+  "Workshop_Credit": {
+    "label": "Workshop Credit",
+    "type": "lookup",
+    "values": []
+  },
+  "Massage_Tables": {
+    "label": "Massage Tables",
+    "type": "text",
+    "values": []
+  },
+  "Prerequisite_Status": {
+    "label": "Prerequisite Status",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Eligible",
+      "Not Eligible",
+      "Override Approved"
+    ]
+  },
+  "Override_PEI": {
+    "label": "Override PEI",
+    "type": "boolean",
+    "values": []
+  },
+  "Transfer_To_Class": {
+    "label": "Transfer To Class",
+    "type": "lookup",
+    "values": []
+  },
+  "Transferred_Date": {
+    "label": "Transferred Date",
+    "type": "date",
+    "values": []
+  },
+  "Transferred_From": {
+    "label": "Transferred From",
+    "type": "text",
+    "values": []
+  },
+  "Transferred_To": {
+    "label": "Transferred To",
+    "type": "text",
+    "values": []
+  },
+  "Transferred": {
+    "label": "Transferred",
+    "type": "boolean",
+    "values": []
+  },
+  "Invoice_link1": {
+    "label": "Invoice link",
+    "type": "website",
+    "values": []
+  },
+  "Recurring_Billing_Next_Date": {
+    "label": "Recurring Billing Next Date",
+    "type": "date",
+    "values": []
+  },
+  "Last_execution_date": {
+    "label": "Last execution date",
+    "type": "date",
+    "values": []
+  },
+  "Recurring_Billing_Start_Date": {
+    "label": "Recurring Billing Start Date",
+    "type": "date",
+    "values": []
+  },
+  "Last_execution_message": {
+    "label": "Last execution message",
+    "type": "text",
+    "values": []
+  },
+  "Recurring_Billing_End_Date": {
+    "label": "Recurring Billing End Date",
+    "type": "date",
+    "values": []
+  },
+  "Error_count": {
+    "label": "Error count",
+    "type": "text",
+    "values": []
+  },
+  "Recurring_payment_method": {
+    "label": "Recurring payment method",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Check",
+      "Credit Card"
+    ]
+  },
+  "Recurring_Billing_Frequency": {
+    "label": "Recurring Billing Frequency",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Monthly",
+      "Half now, half a month before Seminar"
+    ]
+  },
+  "Recurring_Bill_Partner": {
+    "label": "Recurring Bill Partner",
+    "type": "lookup",
+    "values": []
+  },
+  "Invoices_No": {
+    "label": "Invoices No",
+    "type": "autonumber",
+    "values": []
+  },
+  "Instalments_Breakdown": {
+    "label": "Installment Breakdown",
+    "type": "subform",
+    "values": []
+  },
+  "Enable_Instalments": {
+    "label": "Enable Installment",
+    "type": "boolean",
+    "values": []
+  },
+  "Selected_Term": {
+    "label": "Selected Term",
+    "type": "text",
+    "values": []
+  }
+}

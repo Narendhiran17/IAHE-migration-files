@@ -1,0 +1,310 @@
+================================================================================
+       NETSUITE -> POSTGRESQL -> ZOHO CRM DATA MIGRATION PROJECT
+                 COMPLETE A-TO-Z HANDOVER & REQUIREMENTS
+================================================================================
+Prepared for : Ebinesar
+Project Root : C:\Users\naren\Downloads\DATA_MIGRATION_SHARE
+Codebase     : C:\Users\naren\Downloads\DATA_MIGRATION_SHARE\project
+Last Updated : 2026-12-09
+
+================================================================================
+1. PROJECT OVERVIEW & OBJECTIVE
+================================================================================
+We are migrating all ERP/CRM data (~200,000 Customer records and all related
+history) from NetSuite ERP into Zoho CRM / Zoho Books using a governed
+PostgreSQL staging & warehouse layer:
+
+    NetSuite ERP (Read-Only ODBC / REST)
+         |
+         +--> [1] PostgreSQL: integration_db         (ACTIVE / UNVOIDED ONLY)
+         +--> [2] PostgreSQL: integration_voided_db  (VOIDED / INACTIVE / DELETED)
+         |
+         v
+    Zoho CRM / Zoho Books (With Is_Voided filter for on-demand viewing)
+
+CRITICAL RULE:
+Phase 1 (NetSuite -> PostgreSQL) MUST be 100% complete, reconciled, and
+verified BEFORE starting Phase 2 (PostgreSQL -> Zoho).
+
+================================================================================
+2. CLIENT BUSINESS REQUIREMENTS (NON-NEGOTIABLE)
+================================================================================
+1. COMPLETE & EXACT MIGRATION:
+   - Migrate all NetSuite customer data and related modules (Transactions,
+     Transaction Lines, Items, Notes, Messages, Vouchers, Upsell, Events,
+     Tasks, Calls, Opportunities, Classes, Certifications, Checklists,
+     Custom Records, System Notes, etc.) with exact, reconciled counts.
+
+2. VOIDED / DELETED RECORDS SEPARATION + ON-DEMAND FILTER IN ZOHO:
+   - The client requires voided records (for example: classes a customer
+     signed up for but did not attend = voided invoices in NetSuite, plus
+     voided transactions, items, notes, etc.) to be preserved, NOT discarded.
+   - In PostgreSQL:
+       * integration_db         -> MUST contain ONLY valid/unvoided/active
+                                   records (0 voided tx, 0 inactive customers).
+       * integration_voided_db  -> MUST contain ONLY voided, inactive, and
+                                   deleted records (voided='T', status='V',
+                                   isinactive='T', DeletedRecord).
+   - In Zoho CRM (Phase 2):
+       * Both valid and voided records are synced with an explicit Is_Voided
+         flag (False for active, True for voided).
+       * Default Zoho views show Is_Voided = False (clean active history).
+       * Users can switch the filter to Is_Voided = True on demand to see
+         voided records without cluttering normal views.
+
+================================================================================
+3. POSTGRESQL DATABASE ARCHITECTURE (3-LEVEL NORMALIZED SCHEMA)
+================================================================================
+Schema definitions live in:
+  project\database\schemas\models.py
+  project\database\migrations\
+
+Both databases (integration_db and integration_voided_db) share the same
+3-level schema structure:
+
+  - LEVEL 1 (Customer Header):
+      core.customers
+
+  - LEVEL 2 (Section Headers - 1:1 / 1:N with Customer):
+      core.customer_sales
+      core.customer_general
+      core.customer_info
+      core.customer_financial
+      core.customer_staff_qualifications
+      core.customer_qualifications
+      core.customer_marketing
+      core.customer_affiliations
+      core.customer_cert_cklist
+      core.customer_translations
+      (plus address/contact/etc. tables)
+
+  - LEVEL 3 (Sub-Section Detail Tables):
+      Sales       : core.customer_transactions, core.customer_transaction_lines,
+                    core.customer_notes, core.customer_messages,
+                    core.customer_sales_items, core.customer_vouchers,
+                    core.customer_upsells, core.customer_events,
+                    core.customer_opportunities, core.customer_tasks,
+                    core.customer_calls, core.customer_date_conflicts
+      General     : core.customer_system_notes, core.customer_subcustomers
+      Info        : core.customer_classes, core.customer_courses_available,
+                    core.customer_courses_prospect
+      Financial   : core.customer_financial_balances,
+                    core.customer_financial_tax_pricing,
+                    core.customer_teacher_finance,
+                    core.customer_payment_instruments,
+                    core.customer_group_pricing, core.customer_item_pricing
+      Staff/Certs : core.customer_staff_teaching, core.customer_staff_cert_dates,
+                    core.customer_study_group_info, core.customer_role_mappings,
+                    core.customer_certifications, core.customer_cert_checklists
+      Marketing   : core.customer_marketing_preferences,
+                    core.customer_subscriptions, core.customer_campaigns,
+                    core.customer_item_orders
+
+Reference Documentation in docs\:
+  - docs\01-technical-discovery.md
+  - docs\02-architecture-and-data-flow.md
+  - docs\03-database-design.md
+  - docs\04-sprint-plan.md
+  - docs\05-production-runbook.md
+  - docs\06-customer-360-normalized-schema-plan.md
+  - docs\07-level2-tables-columns.md
+
+================================================================================
+4. NETSUITE ODBC CONNECTION & CAPABILITIES (ROLE 57)
+================================================================================
+Driver        : NetSuite Drivers 64bit (SuiteAnalytics Connect ODBC)
+Account ID    : 698760
+Role ID       : 57 (Read-Only SQL - SELECT only)
+Service Host  : 698760.connect.api.netsuite.com
+Service Port  : 1708
+Data Source   : NetSuite2.com
+Credentials   : Stored in project\.env (NEVER commit .env to git)
+
+LIVE ACCESS VERIFIED UNDER ROLE 57 (1,792 total tables in oa_tables):
+  - Standard / System tables : 1,232
+  - usernotes_* tables       : 211
+  - MAP_* multi-select maps  : 133
+  - CUSTOMRECORD_* tables    : 117
+  - CUSTOMLIST_* lookups     : 99
+
+KEY NETSUITE ODBC QUERY RULES (DISCOVERED & VERIFIED IN PILOT TESTING):
+1. TRANSACTIONS (Header + Line-Level):
+   - Do NOT query only "transaction WHERE entity = <id>".
+   - Many transactions (especially Deposit transactions: e.g. 143 deposits on
+     Customer 10513) link via transactionLine.entity instead of header entity.
+   - Always query:
+       WHERE entity = <id>
+          OR id IN (SELECT DISTINCT transaction FROM transactionLine WHERE entity = <id>)
+   - Voided split rule: voided = 'T' OR status = 'V' -> integration_voided_db.
+   - Dual-role entities: some customers also have VendBill / VendPymt rows;
+     these are flagged with is_vendor_tx = True in core.customer_transactions.
+
+2. EVENTS:
+   - Events can link via Attendee.attendee = <id> (calendarevent) OR
+     CalendarEvent.company = <id>. Query BOTH (e.g. Customer 207869 had
+     0 via CalendarEvent.company, 1 via Attendee).
+
+3. VOUCHERS:
+   - Customer Vouchers come from transactionLine joined to item where
+     item.itemtype = 'GiftCert' (verified: 108 rows on Customer 10513).
+   - Also route voided voucher lines to integration_voided_db.
+
+4. UPSELL:
+   - Stored in UpsellItem WHERE customer = <id> (482 rows on 10513,
+     6,597,592 rows total in NetSuite).
+   - IMPORTANT SCHEMA ISSUE TO FIX:
+     UpsellItem stores (item, purchaseditem) pairs. Currently
+     core.customer_upsells in models.py only has UniqueConstraint(sales_id, item_id)
+     and no purchased_item_id column, collapsing 482 rows into 185.
+
+5. TASKS, CALLS, OPPORTUNITIES:
+   - Tasks         : Task (company) UNION TaskCompanyMap (company)
+   - Calls         : PhoneCall (company) / PhoneCallCompanyMap
+   - Opportunities : opportunity (companyid)
+
+6. KNOWN LIMITATIONS OF ROLE 57 ODBC:
+   - Read-only (no INSERT/UPDATE/DELETE to NetSuite).
+   - Binary file attachments (PDFs/images) CANNOT be downloaded via ODBC
+     (File table has metadata only; binary download needs REST / RESTlet).
+   - Tables NOT exposed in Role 57 oa_tables: workflow, supportcase,
+     serviceitem, assemblyitem, login.
+
+================================================================================
+5. WHY WE USE BOTH ODBC AND MCP (AND HOW TO SETUP NETSUITE MCP)
+================================================================================
+- BULK ETL ENGINE = Python + NetSuite ODBC + PostgreSQL + Zoho Bulk API.
+  (Never push 200k records through MCP; MCP is too slow for bulk data.)
+- ENGINEERING & QA COPILOT = MCP (Zoho MCP already connected; NetSuite MCP
+  optional for non-ODBC gaps, saved searches, and live schema checks).
+
+If NetSuite Native MCP (AI Connector Service) is needed:
+  Step 1: Admin enables SuiteCloud features:
+          Setup -> Company -> Enable Features -> SuiteCloud:
+          [x] Server SuiteScript, [x] REST Web Services, [x] OAuth 2.0
+  Step 2: Install "MCP Standard Tools" from the SuiteApps Marketplace
+          (NOTE: It is an SDF SuiteApp, so it shows under SuiteApps ->
+          Installed, NOT under SuiteBundler -> Installed Bundles).
+  Step 3: Create a dedicated Non-Admin Role (Administrator role is blocked
+          by NetSuite for MCP) with:
+          - Setup: MCP Server Connection (Full), REST Web Services (Full),
+                   Log In Using OAuth 2.0 Access Tokens (Full)
+          - Lists: Perform Search (Full), View on Customers/Contacts/Vendors/
+                   Items/Notes/Files/Events/Tasks/Custom Lists/Custom Records
+          - Transactions: View on Find Transaction, Invoice, Sales Order, etc.
+  Step 4: Create OAuth 2.0 Integration Record (Setup -> Integration ->
+          Manage Integrations -> New), enable Authorization Code Grant +
+          OpenID Connect, set Redirect URI, save Client ID & Client Secret.
+  Step 5: Connect MCP Client to:
+          https://<ACCOUNT_ID>.suitetalk.api.netsuite.com/services/mcp/v1/all
+          (for account 698760 -> https://698760.suitetalk.api.netsuite.com/services/mcp/v1/all)
+
+================================================================================
+6. LOCAL ENVIRONMENT & HOW TO RUN SCRIPTS
+================================================================================
+Working Directory : C:\Users\naren\Downloads\DATA_MIGRATION_SHARE\project
+Python Venv       : C:\Users\naren\Downloads\DATA_MIGRATION_SHARE\project\.venv\Scripts\python.exe
+Environment File  : C:\Users\naren\Downloads\DATA_MIGRATION_SHARE\project\.env
+
+PostgreSQL Connection (Local Dev):
+  Host      : localhost
+  Port      : 5432
+  Databases : integration_db (valid/active), integration_voided_db (voided/inactive)
+  User      : app_migrator
+  Password  : see project\.env (POSTGRES_PASSWORD)
+
+Useful Commands (run from project\):
+  1. Start Docker services (Postgres + Redis):
+       docker compose up -d postgres redis
+  2. Run Alembic DB migrations:
+       .\.venv\Scripts\alembic.exe upgrade head
+  3. Run Unit/Integration Tests:
+       .\.venv\Scripts\pytest.exe
+  4. Run 1-Customer Pilot Load (MUST run Level 1 -> Level 2 -> Level 3 in order):
+       .\.venv\Scripts\python.exe -m scripts.load_level1_customer --customer-id 10513
+       .\.venv\Scripts\python.exe -m scripts.load_level2_customer --customer-id 10513
+       .\.venv\Scripts\python.exe -m scripts.load_level3_customer --customer-id 10513
+
+Key Existing Scripts in project\scripts\:
+  - load_level1_customer.py  : Loads Level 1 core.customers (routes inactive -> voided DB)
+  - load_level2_customer.py  : Loads Level 2 section headers & PEI/licenses/etc.
+  - load_level3_customer.py  : Loads Level 3 detail tables + splits voided tx/vouchers
+  - run_customer_360.py      : Customer 360 orchestration script
+  - run_stage1_pilot.py      : Stage 1 pilot runner
+
+================================================================================
+7. CURRENT STATUS (AS OF 2026-12-09)
+================================================================================
+- Dual PostgreSQL DBs (integration_db & integration_voided_db) are configured
+  and verified.
+- Customer 10513 pilot was tested with load_level3_customer.py:
+    * integration_db has 0 voided transactions (545 unvoided tx).
+    * integration_voided_db has 7 voided transactions.
+    * User Notes (37), Messages (475), Vouchers (108), Events (0),
+      Opportunities (0), Date Conflict (0), Tasks (0), Calls (0) match 100%.
+    * Known remaining discrepancies vs NetSuite UI sublists on 10513:
+        1) Upsell: 185 in DB vs 482 in UpsellItem (477 in UI) -> due to
+           missing purchased_item_id in core.customer_upsells.
+        2) Transactions: 545 unvoided in DB (522 non-vendor + 23 vendor) vs
+           530 in NetSuite UI sublist -> UI saved-search filter difference.
+        3) Items: 130 purchased items in DB vs 3 in NetSuite UI Sales->Items
+           sublist -> UI sublist filter difference.
+
+================================================================================
+8. STEP-BY-STEP ACTION PLAN FOR EBINESAR (WHAT TO DO NEXT)
+================================================================================
+
+--- PHASE 1: NETSUITE -> POSTGRESQL (COMPLETE THIS FIRST) ---
+
+[ ] TASK 1: Fix core.customer_upsells Schema
+    - In project\database\schemas\models.py, add purchased_item_id to
+      CoreCustomerUpsell and update UniqueConstraint to
+      (sales_id, item_id, purchased_item_id).
+    - Create & apply Alembic migration on BOTH integration_db and
+      integration_voided_db.
+    - Update project\scripts\load_level3_customer.py to store all UpsellItem
+      rows (482 instead of 185 on 10513).
+
+[ ] TASK 2: Lock Exact UI Sublist Rules (1-Time Check)
+    - Check 1-2 NetSuite UI screens/exports (on 10513) for:
+        * Sales -> Items (why UI shows 3 vs 130 total purchased items)
+        * Sales -> Transactions (which tx types UI shows in 530 vs 545/522)
+        * Sales -> Upsell (why UI shows 477 vs 482)
+    - Decide with team/client whether integration_db should keep ALL valid
+      records (recommended for zero data loss) or mirror the UI sublist filter.
+
+[ ] TASK 3: Build Bulk Keyset Extractor for 200,000 Customers
+    - IMPORTANT: Do NOT run load_level1/2/3_customer.py in a loop for 200k
+      customers (1-by-1 querying would take weeks).
+    - Build table-level bulk keyset extraction (WHERE id > last_id in chunks
+      of 10,000 - 50,000 rows per table: customer, transaction, transactionLine,
+      CustomerNote, Message, UpsellItem, CalendarEvent/Attendee, Task,
+      CUSTOMRECORD_*, DeletedRecord, etc.) with checkpoint/resume support.
+    - Route DeletedRecord + voided/inactive records into integration_voided_db.
+
+[ ] TASK 4: Automated Full-Scale Reconciliation (All 200k Customers)
+    - Never validate 200k records manually with screenshots.
+    - Write & run automated SQL reconciliation comparing NetSuite ODBC vs
+      (integration_db + integration_voided_db):
+        * Total Customer count: NS == active_db + voided_db
+        * Total Transaction count & SUM(foreigntotal): NS == active_db + voided_db
+        * Total Notes, Messages, Vouchers, Upsells, Classes, Certs match 100%
+        * Assert ZERO voided transactions and ZERO inactive customers exist
+          inside integration_db.
+        * Log any mismatched customer IDs into audit.reconciliation_reports.
+
+--- PHASE 2: POSTGRESQL -> ZOHO CRM / ZOHO BOOKS (ONLY AFTER PHASE 1 PASSES) ---
+
+[ ] TASK 5: Configure Zoho Is_Voided Filter
+    - Ensure Zoho CRM modules (Invoices/Transactions, Items, Notes, etc.)
+      have an Is_Voided boolean/checkbox field and default List/Related views
+      filtered to Is_Voided = False, with an on-demand view for Is_Voided = True.
+
+[ ] TASK 6: Bulk Sync & Stage 2 Reconciliation
+    - Sync active records from integration_db (Is_Voided = False) and
+      voided records from integration_voided_db (Is_Voided = True) via
+      project\app\synchronization\crm_sync_worker.py (batches <= 100, DLQ/retry).
+    - Re-run final 3-way count check: NetSuite == PostgreSQL == Zoho CRM.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

@@ -1,0 +1,565 @@
+{
+  "Name": {
+    "label": "Class Code",
+    "type": "text",
+    "values": []
+  },
+  "Owner": {
+    "label": "Class Code Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Created_By": {
+    "label": "Created By",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Modified_By": {
+    "label": "Modified By",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Created_Time": {
+    "label": "Created Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Modified_Time": {
+    "label": "Modified Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Unsubscribed_Mode": {
+    "label": "Unsubscribed Mode",
+    "type": "picklist",
+    "values": [
+      "Consent form",
+      "Manual",
+      "Unsubscribe link",
+      "Zoho campaigns"
+    ]
+  },
+  "Unsubscribed_Time": {
+    "label": "Unsubscribed Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Record_Image": {
+    "label": "Profile Image",
+    "type": "profileimage",
+    "values": []
+  },
+  "Connected_To__s": {
+    "label": "Connected To",
+    "type": "multi_module_lookup",
+    "values": []
+  },
+  "Curriculum": {
+    "label": "Curriculum",
+    "type": "lookup",
+    "values": []
+  },
+  "Company_Affiliation": {
+    "label": "Company Affiliation",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Barral Institute",
+      "Upledger Institute International",
+      "IAHE"
+    ]
+  },
+  "Status": {
+    "label": "Status",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Active",
+      "Inactive"
+    ]
+  },
+  "Description": {
+    "label": "Class Paragraph",
+    "type": "textarea",
+    "values": []
+  },
+  "Contact_Hours": {
+    "label": "Contact Hours",
+    "type": "integer",
+    "values": []
+  },
+  "Class_Code_Master": {
+    "label": "Class Code Master",
+    "type": "boolean",
+    "values": []
+  },
+  "Prerequisites": {
+    "label": "Pre Requisites",
+    "type": "subform",
+    "values": []
+  },
+  "Pre_Requisite_Type": {
+    "label": "Pre Requisite Type",
+    "type": "textarea",
+    "values": []
+  },
+  "AApproved_to_Apprentice": {
+    "label": "Approved to Apprentice.",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Recommended_to_TA_People": {
+    "label": "Recommended to TA People",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Recommended_to_Teach_People": {
+    "label": "Recommended to Teach People",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Qualified_to_TA_People": {
+    "label": "Qualified to TA People",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Qualified_to_Teach_People": {
+    "label": "Qualified to Teach People",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Class_Title": {
+    "label": "Class Title",
+    "type": "text",
+    "values": []
+  },
+  "Class_Hours_Times": {
+    "label": "Times",
+    "type": "textarea",
+    "values": []
+  },
+  "What_to_Bring": {
+    "label": "Supplies",
+    "type": "textarea",
+    "values": []
+  },
+  "Percentage_of_Tables_Students": {
+    "label": "Massage Table %",
+    "type": "double",
+    "values": []
+  },
+  "Internal_ID": {
+    "label": "Internal ID",
+    "type": "text",
+    "values": []
+  },
+  "NetSuite_ID": {
+    "label": "NetSuite ID",
+    "type": "text",
+    "values": []
+  },
+  "Registration_Email_Recipients": {
+    "label": "Registration Email Recipients",
+    "type": "email",
+    "values": []
+  },
+  "Quota": {
+    "label": "Standard Quota",
+    "type": "integer",
+    "values": []
+  },
+  "Overbook": {
+    "label": "Standard Overbook",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "No Overbooking",
+      "+2 until 30 days prior, then drop to quota",
+      "+10% until 60 days prior, then +2 until 30 days prior, then drop to quota",
+      "+2 up until 60 days prior to class"
+    ]
+  },
+  "Confirmation_Emails_Done_By": {
+    "label": "Confirmation Emails Done By",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "IAHE Main Office or Affiliate/Sponsor",
+      "IAHE Member",
+      "Affiliate / Sponsor"
+    ]
+  },
+  "Class_Category": {
+    "label": "Class Category",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "IAHE Fully Managed Class (UI, BI, IAHE Members, Other)",
+      "Sponsored (Registration Restrictions)",
+      "Sponsored (Open Registrations)"
+    ]
+  },
+  "Core_Pak_Class": {
+    "label": "Core-Pak Class",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "CS Core-Pak",
+      "VM Core-Pak",
+      "NM Core-Pak",
+      "ADV Core-Pak",
+      "Trak-Pak"
+    ]
+  },
+  "Staff_Cert_TA_Price": {
+    "label": "Staff/Cert TA Price",
+    "type": "currency",
+    "values": []
+  },
+  "Student_Military_Price": {
+    "label": "Student/Military Price",
+    "type": "currency",
+    "values": []
+  },
+  "Attire1": {
+    "label": "Attire",
+    "type": "textarea",
+    "values": []
+  },
+  "Repeat_Price": {
+    "label": "Repeat Price",
+    "type": "currency",
+    "values": []
+  },
+  "Cancellation_Refund_Policy": {
+    "label": "Cancellation / Refund Policy",
+    "type": "textarea",
+    "values": []
+  },
+  "TA_Price": {
+    "label": "TA Price",
+    "type": "currency",
+    "values": []
+  },
+  "Special_Details_Instructions": {
+    "label": "Special Details / Instructions",
+    "type": "textarea",
+    "values": []
+  },
+  "Online_Price": {
+    "label": "Online Price",
+    "type": "currency",
+    "values": []
+  },
+  "Repeat_Core_Pak_Price": {
+    "label": "Repeat Core-Pak Price",
+    "type": "currency",
+    "values": []
+  },
+  "Group_Price_3_or_more": {
+    "label": "Group Price (3 or more)",
+    "type": "currency",
+    "values": []
+  },
+  "School_Discount": {
+    "label": "School Discount %",
+    "type": "double",
+    "values": []
+  },
+  "CEU_Disclosure": {
+    "label": "CEU Disclosure",
+    "type": "textarea",
+    "values": []
+  },
+  "TA_Voucher_Per_Day_Rate": {
+    "label": "TA Voucher (Per Day Rate)",
+    "type": "currency",
+    "values": []
+  },
+  "Vouchers_Earned": {
+    "label": "Vouchers Earned",
+    "type": "boolean",
+    "values": []
+  },
+  "Commission_Rate_Sales_In_House": {
+    "label": "Commission Rate (Sales - In-House) %",
+    "type": "double",
+    "values": []
+  },
+  "Foreign_Tuition_Note": {
+    "label": "Foreign Tuition Note",
+    "type": "text",
+    "values": []
+  },
+  "Cert_Staff_TA_Voucher_Per_Day_Rate": {
+    "label": "Cert/Staff TA Voucher (Per Day Rate)",
+    "type": "currency",
+    "values": []
+  },
+  "Core_Pak_Price": {
+    "label": "Core-Pak Price",
+    "type": "currency",
+    "values": []
+  },
+  "Base_Price": {
+    "label": "Base Price",
+    "type": "currency",
+    "values": []
+  },
+  "Commission_Rate_Sales_At_Seminars": {
+    "label": "Commission Rate (Sales - At Seminars)%",
+    "type": "double",
+    "values": []
+  },
+  "Day_Early_Reg_Price": {
+    "label": "60 Day Early Reg Price",
+    "type": "currency",
+    "values": []
+  },
+  "Catering_Details": {
+    "label": "Catering Details",
+    "type": "textarea",
+    "values": []
+  },
+  "Day_Early_Reg_Price1": {
+    "label": "30-59 Day Early Reg Price",
+    "type": "currency",
+    "values": []
+  },
+  "Advance_Preparation": {
+    "label": "Advance Preparation",
+    "type": "textarea",
+    "values": []
+  },
+  "Upper_Level_Price": {
+    "label": "Upper-Level Price",
+    "type": "currency",
+    "values": []
+  },
+  "Staff_Notes": {
+    "label": "Staff Notes",
+    "type": "textarea",
+    "values": []
+  },
+  "Tax_Schedule": {
+    "label": "Tax Schedule",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Taxable",
+      "Non-Taxable"
+    ]
+  },
+  "Department": {
+    "label": "Department",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "IAHE, Inc. C-Corp",
+      "Barral Institute, dba Jamco"
+    ]
+  },
+  "Web_Description_Long": {
+    "label": "Web Description (Long)",
+    "type": "textarea",
+    "values": []
+  },
+  "Page_Title": {
+    "label": "Page Title",
+    "type": "text",
+    "values": []
+  },
+  "Feature_Carousel": {
+    "label": "Feature Carousel",
+    "type": "boolean",
+    "values": []
+  },
+  "Advertise_This_Class": {
+    "label": "Advertise This Class",
+    "type": "boolean",
+    "values": []
+  },
+  "Item_Display_Image_1": {
+    "label": "Item Display Image 1",
+    "type": "imageupload",
+    "values": []
+  },
+  "Item_Thumbnail_Image": {
+    "label": "Item Thumbnail Image",
+    "type": "imageupload",
+    "values": []
+  },
+  "Display_in_Website": {
+    "label": "Display in Website",
+    "type": "boolean",
+    "values": []
+  },
+  "Item_Display_Image_3": {
+    "label": "Item Display Image 3",
+    "type": "imageupload",
+    "values": []
+  },
+  "Item_Display_Image_2": {
+    "label": "Item Display Image 2",
+    "type": "imageupload",
+    "values": []
+  },
+  "Item_Video_2": {
+    "label": "Item Video 2",
+    "type": "fileupload",
+    "values": []
+  },
+  "Website_s": {
+    "label": "Website(s)",
+    "type": "multiselectpicklist",
+    "values": [
+      "UI",
+      "BI",
+      "IAHE",
+      "IAHP",
+      "JEUF"
+    ]
+  },
+  "Item_Video_1": {
+    "label": "Item Video 1",
+    "type": "fileupload",
+    "values": []
+  },
+  "Web_Description_Short": {
+    "label": "Web Description (Short)",
+    "type": "textarea",
+    "values": []
+  },
+  "Out_of_Stock_Message": {
+    "label": "Out of Stock Message",
+    "type": "textarea",
+    "values": []
+  },
+  "Search_Keywords": {
+    "label": "Search Keywords",
+    "type": "text",
+    "values": []
+  },
+  "Website_Template": {
+    "label": "Website Template",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "IAHE 2025 DOM SER2...E (item drilldown)",
+      "Option 2"
+    ]
+  },
+  "Out_of_Stock_Behavior": {
+    "label": "Out of Stock Behavior",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Allow back orders but display out-of-stock message",
+      "Allow back orders with no out-of-stock message",
+      "Disallow back orders but display out-of-stock message"
+    ]
+  },
+  "Sales_Description": {
+    "label": "Sales Description",
+    "type": "textarea",
+    "values": []
+  },
+  "CEU_Info": {
+    "label": "CEU Info",
+    "type": "textarea",
+    "values": []
+  },
+  "Registration_Emails_Needed": {
+    "label": "Registration Emails Needed",
+    "type": "boolean",
+    "values": []
+  },
+  "TAs_to_Students_Ratio": {
+    "label": "TAs to Students- Ratio",
+    "type": "double",
+    "values": []
+  },
+  "Vouchers_Accepted": {
+    "label": "Vouchers Accepted",
+    "type": "boolean",
+    "values": []
+  },
+  "Commission_Rate_ESR_Admin": {
+    "label": "Commission Rate (ESR/Admin) %",
+    "type": "double",
+    "values": []
+  },
+  "Commission_Rate_AE": {
+    "label": "Commission Rate (AE) %",
+    "type": "double",
+    "values": []
+  },
+  "Commission_Rate_Sales_Bonus_Pool": {
+    "label": "Commission Rate (Sales - Bonus Pool) %",
+    "type": "double",
+    "values": []
+  },
+  "Site_Categories": {
+    "label": "Site Categories",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "https://shop.iahe.com/Workshops/SomatoEmotional-Release-2-SER2/",
+      "Option 2"
+    ]
+  },
+  "Domestic_International": {
+    "label": "Domestic/International",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Domestic",
+      "International"
+    ]
+  },
+  "CEU_Approved_Professions": {
+    "label": "CEU Approved Professions",
+    "type": "multiselectpicklist",
+    "values": [
+      "Acupuncture",
+      "Athletic Trainer",
+      "Chiropractic",
+      "Counseling",
+      "Dentistry",
+      "Integrative Medicine",
+      "Layperson",
+      "Massage Therapy",
+      "Medical Doctor",
+      "Movement",
+      "Naturopathy",
+      "Nursing",
+      "Occupational Therapy",
+      "Osteopathy",
+      "Physical Therapy",
+      "Professional Kinesiology",
+      "Psychology",
+      "Physicians Assistant",
+      "Public Health Medical Degree",
+      "Rolfing",
+      "Speech Therapy",
+      "Traditional Chinese Medicine",
+      "Veterinarian",
+      "Yoga Therpay"
+    ]
+  }
+}

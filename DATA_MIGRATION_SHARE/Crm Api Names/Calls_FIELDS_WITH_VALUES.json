@@ -1,0 +1,152 @@
+{
+  "Owner": {
+    "label": "Call Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Subject": {
+    "label": "Subject",
+    "type": "text",
+    "values": []
+  },
+  "Call_Type": {
+    "label": "Call Type",
+    "type": "picklist",
+    "values": [
+      "Outbound",
+      "Inbound",
+      "Missed"
+    ]
+  },
+  "Call_Purpose": {
+    "label": "Call Purpose",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Prospecting",
+      "Administrative",
+      "Negotiation",
+      "Demo",
+      "Project",
+      "Desk"
+    ]
+  },
+  "Who_Id": {
+    "label": "Contact Name",
+    "type": "lookup",
+    "values": []
+  },
+  "What_Id": {
+    "label": "Related To",
+    "type": "lookup",
+    "values": []
+  },
+  "Call_Start_Time": {
+    "label": "Call Start Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Call_Duration": {
+    "label": "Call Duration",
+    "type": "text",
+    "values": []
+  },
+  "Call_Duration_in_seconds": {
+    "label": "Call Duration (in seconds)",
+    "type": "integer",
+    "values": []
+  },
+  "Description": {
+    "label": "Description",
+    "type": "textarea",
+    "values": []
+  },
+  "Call_Result": {
+    "label": "Call Result",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Interested",
+      "Not interested",
+      "No response/Busy",
+      "Requested more info",
+      "Requested call back",
+      "Invalid number"
+    ]
+  },
+  "CTI_Entry": {
+    "label": "CTI Entry",
+    "type": "boolean",
+    "values": []
+  },
+  "Created_By": {
+    "label": "Created By",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Modified_By": {
+    "label": "Modified By",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Created_Time": {
+    "label": "Created Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Modified_Time": {
+    "label": "Modified Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Reminder": {
+    "label": "Reminder",
+    "type": "picklist",
+    "values": [
+      "None",
+      "5 minutes before",
+      "10 minutes before",
+      "15 minutes before",
+      "30 minutes before",
+      "1 hour before",
+      "2 hours before",
+      "1 day before",
+      "2 days before"
+    ]
+  },
+  "Call_Status": {
+    "label": "Call Status",
+    "type": "picklist",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Call_Agenda": {
+    "label": "Call Agenda",
+    "type": "text",
+    "values": []
+  },
+  "Caller_ID": {
+    "label": "Caller ID",
+    "type": "text",
+    "values": []
+  },
+  "Dialled_Number": {
+    "label": "Dialled Number",
+    "type": "text",
+    "values": []
+  },
+  "Voice_Recording__s": {
+    "label": "Voice Recording",
+    "type": "website",
+    "values": []
+  }
+}

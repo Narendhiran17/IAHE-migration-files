@@ -1,0 +1,238 @@
+{
+  "Name": {
+    "label": "Curriculum Name",
+    "type": "text",
+    "values": []
+  },
+  "Owner": {
+    "label": "Curriculum Master Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Email": {
+    "label": "Email",
+    "type": "email",
+    "values": []
+  },
+  "Created_Time": {
+    "label": "Created Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Modified_Time": {
+    "label": "Modified Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Unsubscribed_Mode": {
+    "label": "Unsubscribed Mode",
+    "type": "picklist",
+    "values": [
+      "Consent form",
+      "Manual",
+      "Unsubscribe link",
+      "Zoho campaigns"
+    ]
+  },
+  "Unsubscribed_Time": {
+    "label": "Unsubscribed Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Record_Image": {
+    "label": "Profile Image",
+    "type": "profileimage",
+    "values": []
+  },
+  "Curriculum_Code": {
+    "label": "Curriculum Code",
+    "type": "text",
+    "values": []
+  },
+  "Description": {
+    "label": "Description",
+    "type": "textarea",
+    "values": []
+  },
+  "Status": {
+    "label": "Status",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Active",
+      "Inactive"
+    ]
+  },
+  "Connected_To__s": {
+    "label": "Connected To",
+    "type": "multi_module_lookup",
+    "values": []
+  },
+  "Active_for_Portal": {
+    "label": "Active for Portal",
+    "type": "boolean",
+    "values": []
+  },
+  "Publicly_Visible": {
+    "label": "Publicly Visible",
+    "type": "boolean",
+    "values": []
+  },
+  "Certification_Available": {
+    "label": "Certification Available",
+    "type": "boolean",
+    "values": []
+  },
+  "Total_Contact_Hours": {
+    "label": "Total Contact Hours",
+    "type": "integer",
+    "values": []
+  },
+  "Certification_Name": {
+    "label": "Certification Name",
+    "type": "text",
+    "values": []
+  },
+  "Total_Courses": {
+    "label": "Total Courses",
+    "type": "integer",
+    "values": []
+  },
+  "Registration_Enabled": {
+    "label": "Registration Enabled",
+    "type": "boolean",
+    "values": []
+  },
+  "Total_CE_Credits": {
+    "label": "Total CE Credits",
+    "type": "integer",
+    "values": []
+  },
+  "Display_Name": {
+    "label": "Display Name",
+    "type": "text",
+    "values": []
+  },
+  "Requires_Approval": {
+    "label": "Requires Approval",
+    "type": "boolean",
+    "values": []
+  },
+  "Department": {
+    "label": "Department",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Education",
+      "Certification"
+    ]
+  },
+  "Category": {
+    "label": "Category",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Manual Therapy",
+      "Pediatrics",
+      "Visceral",
+      "Lymphatic"
+    ]
+  },
+  "Program_Type": {
+    "label": "Program Type",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Core",
+      "Advanced",
+      "Certification",
+      "Workshop"
+    ]
+  },
+  "Company_Affiliation": {
+    "label": "Company Affiliation",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Upledger",
+      "Barral",
+      "IAHP",
+      "IAHE"
+    ]
+  },
+  "Expiry_Date": {
+    "label": "Expiry Date",
+    "type": "date",
+    "values": []
+  },
+  "Effective_Date": {
+    "label": "Effective Date",
+    "type": "date",
+    "values": []
+  },
+  "Last_Reviewed_Date": {
+    "label": "Last Reviewed Date",
+    "type": "date",
+    "values": []
+  },
+  "Version": {
+    "label": "Version",
+    "type": "integer",
+    "values": []
+  },
+  "Notes_1": {
+    "label": "Notes.",
+    "type": "textarea",
+    "values": []
+  },
+  "Recommended_SG_Leader_People": {
+    "label": "Recommended SG Leader People",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Curriculums_Location": {
+    "label": "Curriculums Location",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Curriculums_Vendors": {
+    "label": "Curriculums Vendors",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Internal_ID": {
+    "label": "Internal ID",
+    "type": "text",
+    "values": []
+  },
+  "NetSuite_ID": {
+    "label": "NetSuite ID",
+    "type": "text",
+    "values": []
+  },
+  "Newsletter_Preference": {
+    "label": "Newsletter Preference",
+    "type": "boolean",
+    "values": []
+  },
+  "Creator_ID": {
+    "label": "Creator ID",
+    "type": "text",
+    "values": []
+  }
+}

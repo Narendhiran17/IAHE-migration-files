@@ -1,0 +1,34 @@
+==============================================================================
+          NETSUITE TO ZOHO CRM / BOOKS PERFORMANCE BENCHMARK REPORT
+==============================================================================
+Execution Duration     : 3030.71 seconds
+Records Processed      : 1 customer(s)
+Throughput (RPM)       : 0.02 records / minute
+
+1. NETSUITE SUITEANALYTICS CONNECT (ODBC TBA) PERFORMANCE
+------------------------------------------------------------------------------
+  • Total ODBC Queries Executed : 8
+  • Total Execution Time        : 845267.95 ms
+  • Average Query Latency       : 105658.49 ms
+  • Total Result Rows Fetched   : 2986
+
+2. ZOHO CRM REST API CONSUMPTION & RATE LIMIT TELEMETRY
+------------------------------------------------------------------------------
+  • Total HTTP Requests Dispatched: 1010
+  • Total Request Duration        : 2181056.42 ms
+  • Average Request Latency       : 2159.46 ms
+  • Estimated Credits Consumed    : 1010 credits
+  • Credits per Customer Record   : 1010.00 credits/record
+  • Status Code Distribution      : {200: 8, 204: 1, 400: 1001}
+
+3. ZOHO BOOKS API INTEGRATION
+------------------------------------------------------------------------------
+  • Total Invoicing Requests    : 1
+  • Total Books Latency         : 1457.22 ms
+
+4. CAPACITY & THROUGHPUT PROJECTIONS
+------------------------------------------------------------------------------
+  • Daily Organization Allowance: 50000 credits/day
+  • Projected Unbatched Capacity: 42 customer profiles / day
+  • Projected Batched Capacity  : 35,416 customer profiles / day
+==============================================================================

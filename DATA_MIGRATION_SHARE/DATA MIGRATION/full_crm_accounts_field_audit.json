@@ -1,0 +1,3354 @@
+[
+  {
+    "label": "People - Accounts Module Owner",
+    "api_name": "Owner",
+    "data_type": "ownerlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Combined Name",
+    "api_name": "Account_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Office Phone",
+    "api_name": "Phone",
+    "data_type": "phone",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "altphone",
+      "homephone",
+      "mobilephone",
+      "phone"
+    ]
+  },
+  {
+    "label": "Fax",
+    "api_name": "Fax",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "fax",
+      "faxtransactions"
+    ]
+  },
+  {
+    "label": "Created By",
+    "api_name": "Created_By",
+    "data_type": "ownerlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Modified By",
+    "api_name": "Modified_By",
+    "data_type": "ownerlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Created Time",
+    "api_name": "Created_Time",
+    "data_type": "datetime",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Modified Time",
+    "api_name": "Modified_Time",
+    "data_type": "datetime",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Last Activity Time",
+    "api_name": "Last_Activity_Time",
+    "data_type": "datetime",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Layout",
+    "api_name": "Layout",
+    "data_type": "bigint",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Tag",
+    "api_name": "Tag",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "searchstage",
+      "stage"
+    ]
+  },
+  {
+    "label": "Change Log Time",
+    "api_name": "Change_Log_Time__s",
+    "data_type": "datetime",
+    "read_only": true,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Locked",
+    "api_name": "Locked__s",
+    "data_type": "boolean",
+    "read_only": true,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Last Enriched Time",
+    "api_name": "Last_Enriched_Time__s",
+    "data_type": "datetime",
+    "read_only": true,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Enrich Status",
+    "api_name": "Enrich_Status__s",
+    "data_type": "picklist",
+    "read_only": true,
+    "pick_list_values": [
+      "Available",
+      "Enriched",
+      "Data not found"
+    ],
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Mobile Phone",
+    "api_name": "Mobile_Phone",
+    "data_type": "phone",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "mobilephone",
+      "phone"
+    ]
+  },
+  {
+    "label": "Distance",
+    "api_name": "nearby_distance__s",
+    "data_type": "double",
+    "read_only": true,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Bad Billing Address",
+    "api_name": "Bad_Address",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_bad_address"
+    ]
+  },
+  {
+    "label": "IAHP Auto Renew",
+    "api_name": "IAHP_Auto_Renew",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_iahe_iahp_auto_renew"
+    ]
+  },
+  {
+    "label": "Email",
+    "api_name": "Email",
+    "data_type": "email",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "altemail",
+      "custentity_2663_email_address_notif",
+      "custentity_bad_email_address",
+      "custentity_no_class_add_emails",
+      "custentity_unsubscribed_email",
+      "email",
+      "emailpreference",
+      "emailtransactions"
+    ]
+  },
+  {
+    "label": "Bad Email Address",
+    "api_name": "Bad_Email_Address",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_bad_email_address",
+      "email"
+    ]
+  },
+  {
+    "label": "IAHP Listing Status",
+    "api_name": "IAHP_Listing_Status",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Therapist Opt-Out",
+      "IAHP Opt Therapist Out (marked not affiliated)",
+      "In Memoriam - Deceased",
+      "Inactive for IAHP and direct mail",
+      "Not Professionally Practicing",
+      "Temporary - IAHP Opt Therapist Out Payment Issue"
+    ],
+    "matched_ns_candidates": [
+      "custentity_iahp_listing_status"
+    ]
+  },
+  {
+    "label": "Texting Preference",
+    "api_name": "Texting_Preference",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Sales/All",
+      "Service/IAHP",
+      "None"
+    ],
+    "matched_ns_candidates": [
+      "custentity_texting_preference"
+    ]
+  },
+  {
+    "label": "Type",
+    "api_name": "Type",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Company",
+      "Individual",
+      "School"
+    ],
+    "matched_ns_candidates": [
+      "alcoholrecipienttype",
+      "custentity_demo_type"
+    ]
+  },
+  {
+    "label": "Alt. Phone",
+    "api_name": "Phone_4",
+    "data_type": "phone",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "phone"
+    ]
+  },
+  {
+    "label": "Unsubscribed From Email",
+    "api_name": "Unsubscribed_From_Email",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "email",
+      "unsubscribe"
+    ]
+  },
+  {
+    "label": "Insurance Renew Date",
+    "api_name": "Date_3",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Seminar",
+    "api_name": "Checkbox_6",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Alt. Email",
+    "api_name": "Alt_Email",
+    "data_type": "email",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "altemail",
+      "email"
+    ]
+  },
+  {
+    "label": "Email Address For Payment Notification",
+    "api_name": "Email_3",
+    "data_type": "email",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "email"
+    ]
+  },
+  {
+    "label": "Phone",
+    "api_name": "Phone1",
+    "data_type": "phone",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "phone"
+    ]
+  },
+  {
+    "label": "Curriculum Removal",
+    "api_name": "Curriculum_Removal",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Barral Institute",
+      "Clinic",
+      "CranioSacral Therapy",
+      "CranioSacral Therapy Certification",
+      "CranioSacral Therapy Introduction",
+      "Education Partnership Program",
+      "Fascial Decoding",
+      "IAHP",
+      "Industry Presence",
+      "Upledger Institute International",
+      "Intensive Program",
+      "Manual Approach to the Brain",
+      "Neural Manipulation",
+      "New Manual Articular Approach",
+      "Newsletter - BI",
+      "Newsletter - IAHE",
+      "Newsletter - UI",
+      "Potential Sponsor",
+      "Share Care",
+      "Sponsor",
+      "Surveys",
+      "Visceral Manipulation"
+    ],
+    "matched_ns_candidates": [
+      "custentity_curriculum_removal"
+    ]
+  },
+  {
+    "label": "Billing Address 1",
+    "api_name": "Billing_Address_1",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "Billing Address 2",
+    "api_name": "Billing_Address_2",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Gender",
+    "api_name": "Pronoun_Gender1",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Female",
+      "Male",
+      "Gender Neutral",
+      "Unknown"
+    ],
+    "matched_ns_candidates": [
+      "custentity1",
+      "custentity_gender"
+    ]
+  },
+  {
+    "label": "Billing City.",
+    "api_name": "Billing_City1",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "Therapist Status",
+    "api_name": "Therapist_Level",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Layperson",
+      "Company/Contact/Other",
+      "Not Provided",
+      "Licensed Therapist or Therapy Student",
+      "Non-Therapist"
+    ],
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Graduation Date",
+    "api_name": "Graduation_Date1",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "custentity_graduationdate"
+    ]
+  },
+  {
+    "label": "How Did You Hear About Us?",
+    "api_name": "How_Did_You_Hear_About_Us1",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Friend / Colleague",
+      "Social Media / Print Advertisement",
+      "Email",
+      "Internet Search (Google, Bing, Yahoo, etc.)",
+      "Association",
+      "Conference",
+      "Word of Mouth",
+      "Other",
+      "AutoRoster",
+      "Postcard",
+      "Referred by Friend",
+      "APTA",
+      "Ad",
+      "Social Media",
+      "Brochure",
+      "Referred by Therapist",
+      "Website",
+      "Workshop"
+    ],
+    "matched_ns_candidates": [
+      "custentity1",
+      "custentity_hear_about_us",
+      "id"
+    ]
+  },
+  {
+    "label": "Middle Name",
+    "api_name": "Middle_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id",
+      "middlename"
+    ]
+  },
+  {
+    "label": "First Name",
+    "api_name": "First_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "firstname"
+    ]
+  },
+  {
+    "label": "Unsubscribed / Bounced",
+    "api_name": "Unsubscribed_Bounced_from_Email_Platform",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "email",
+      "unsubscribe"
+    ]
+  },
+  {
+    "label": "Preferred Method of Contact",
+    "api_name": "Preferred_Method_of_Contact",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Phone Call",
+      "Text",
+      "Email"
+    ],
+    "matched_ns_candidates": [
+      "contact"
+    ]
+  },
+  {
+    "label": "Pronoun",
+    "api_name": "Pronoun_Gender",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "He/Him/His",
+      "She/Her/Hers",
+      "They/Them/Theirs",
+      "He/They",
+      "She/They"
+    ],
+    "matched_ns_candidates": [
+      "custentity_gender"
+    ]
+  },
+  {
+    "label": "Bad Shipping Address",
+    "api_name": "Bad_Address1",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "custentity_bad_address"
+    ]
+  },
+  {
+    "label": "Home Phone",
+    "api_name": "Home_Phone1",
+    "data_type": "phone",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "homephone",
+      "phone"
+    ]
+  },
+  {
+    "label": "SMS Opt-In",
+    "api_name": "SMS_Opt_In",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Website",
+    "api_name": "Website1",
+    "data_type": "website",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "custentity_website"
+    ]
+  },
+  {
+    "label": "Medallion Expiry Date",
+    "api_name": "Medallion_Expiry_Date",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_medallion_expiry_date"
+    ]
+  },
+  {
+    "label": "Convert Location",
+    "api_name": "Covert_Location",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Converted",
+      "Not Converted"
+    ],
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Professional Category",
+    "api_name": "Professional_Category",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Acupuncture",
+      "Athletic Trainer",
+      "Chiropractic",
+      "Counseling",
+      "Dentistry",
+      "Integrative Medicine",
+      "Layperson",
+      "Massage Therapy",
+      "Medical Doctor",
+      "Movement",
+      "Naturopathy",
+      "Nursing",
+      "Occupational Therapy",
+      "Osteopathy",
+      "Physical Therapy",
+      "Professional Kinesiology",
+      "Psychology",
+      "Physicians Assistant",
+      "Public Health Medical Degree",
+      "Rolfing",
+      "Speech Therapy",
+      "Traditional Chinese Medicine",
+      "Veterinarian",
+      "Yoga Therpay"
+    ],
+    "matched_ns_candidates": [
+      "category",
+      "custentity_professional_category"
+    ]
+  },
+  {
+    "label": "Category",
+    "api_name": "Designation",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Clinic",
+      "School",
+      "EPP",
+      "Host Facility / Meeting Site",
+      "Satellite",
+      "Satellite.",
+      "Sponsor",
+      "Partner",
+      "VIP",
+      "Parent",
+      "Child",
+      "Demo Patient",
+      "Association",
+      "Professional Board",
+      "Other",
+      "Staff",
+      "Test",
+      "NEW test IAHE"
+    ],
+    "matched_ns_candidates": [
+      "category"
+    ]
+  },
+  {
+    "label": "Stage",
+    "api_name": "Customer_Level2",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Customer",
+      "Lead",
+      "Contact/Other"
+    ],
+    "matched_ns_candidates": [
+      "stage"
+    ]
+  },
+  {
+    "label": "Best Time to Call (Eastern)",
+    "api_name": "Best_Time_to_Call",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "8am - 10am",
+      "10am - 12pm",
+      "2pm - 4pm",
+      "12pm - 2pm",
+      "4pm - 6pm"
+    ],
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Show Netsuite",
+    "api_name": "Show_Netsuite",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Billing State/Province",
+    "api_name": "Billing_State_Province1",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "Billing Zip",
+    "api_name": "Billing_Zip2",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Zoho ID",
+    "api_name": "Auto_Number_1",
+    "data_type": "autonumber",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "id"
+    ]
+  },
+  {
+    "label": "UI ID Number",
+    "api_name": "UI_Number",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_ui_id_number",
+      "id"
+    ]
+  },
+  {
+    "label": "TA Notes",
+    "api_name": "TA_Notes",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Apprentice Application Date",
+    "api_name": "Application_Approved",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Average Lecture Score",
+    "api_name": "Average_Lecture_Score",
+    "data_type": "double",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Average TA Score",
+    "api_name": "Average_TA_Score",
+    "data_type": "double",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Special Supplies Needed",
+    "api_name": "Special_Supplies_Needed",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "A/V Requirements",
+    "api_name": "A_V_Requirements",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Average Demo Score",
+    "api_name": "Average_Demo_Score",
+    "data_type": "double",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Teacher Vase/Stones Notes",
+    "api_name": "Stones_Vase_Notes",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_teacher"
+    ]
+  },
+  {
+    "label": "Date Approved to Teach",
+    "api_name": "Approved_to_Teach",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Apprentice Notes",
+    "api_name": "Apprentice_Notes",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Average Teacher Score",
+    "api_name": "Average_Teacher_Score",
+    "data_type": "double",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_teacher"
+    ]
+  },
+  {
+    "label": "Year First Taught",
+    "api_name": "Date_First_Taught",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_year_first_taught"
+    ]
+  },
+  {
+    "label": "1st Visit Source",
+    "api_name": "st_Visit_Source",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "visits"
+    ]
+  },
+  {
+    "label": "Clickstream",
+    "api_name": "Clickstream",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "clickstream"
+    ]
+  },
+  {
+    "label": "Page Hits",
+    "api_name": "Page_Hits",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Number of Visits",
+    "api_name": "Number_of_Visits",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "visits"
+    ]
+  },
+  {
+    "label": "Online Forms Completed",
+    "api_name": "Online_Forms_Completed",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "BI OPT-OUT (Only UI)",
+    "api_name": "BI_OPT_OUT_Only_UI",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Item Orders",
+    "api_name": "Item_Orders",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Date of First Visit",
+    "api_name": "Date_of_First_Visit",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "firstvisit"
+    ]
+  },
+  {
+    "label": "Campaign Event",
+    "api_name": "Campaigns",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Option 1",
+      "Option 2"
+    ],
+    "matched_ns_candidates": [
+      "campaignevent"
+    ]
+  },
+  {
+    "label": "UI OPT-OUT (Only BI)",
+    "api_name": "UI_OPT_OUT_Only_BI",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Referrer",
+    "api_name": "Referrer1",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "referrer"
+    ]
+  },
+  {
+    "label": "Date of Last Visit",
+    "api_name": "Date_of_Last_Visit",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "lastvisit"
+    ]
+  },
+  {
+    "label": "Global Subscription Status",
+    "api_name": "Global_Subscription_Status",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Soft Opt-In",
+      "Soft Opt-Out"
+    ],
+    "matched_ns_candidates": [
+      "globalsubscriptionstatus"
+    ]
+  },
+  {
+    "label": "Lead Source",
+    "api_name": "Lead_Source",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ],
+    "matched_ns_candidates": [
+      "leadsource"
+    ]
+  },
+  {
+    "label": "Region",
+    "api_name": "Region",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ],
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Web Lead",
+    "api_name": "Web_Lead",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Yes",
+      "No"
+    ],
+    "matched_ns_candidates": [
+      "weblead"
+    ]
+  },
+  {
+    "label": "SG Leader Application",
+    "api_name": "SG_Leader_Application",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Teacher Pay Notes",
+    "api_name": "Teacher_Notes",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_teacher",
+      "custentity_teacher_pay_notes"
+    ]
+  },
+  {
+    "label": "Therapy Program Role",
+    "api_name": "Therapy_Program_Role",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Accompanying Therapist",
+      "Administrator",
+      "Apprentice",
+      "Auditor",
+      "Booth Therapy Professional",
+      "Camera Operator",
+      "Cancelled",
+      "Cancer Therapy Support Client",
+      "Cancer Therapy Support Program Volunteer",
+      "Certified Teaching Assistant",
+      "Curriculum Assistant Teacher",
+      "Demonstration Patient",
+      "Dissection Technician",
+      "Dissector",
+      "Educational Partner",
+      "Facilitator",
+      "Instructor 1",
+      "Instructor 2",
+      "IP Adjunctive Therapist",
+      "IP Primary Therapist",
+      "IP Program Director",
+      "IP Research Director",
+      "IP Study Assistant",
+      "IP Support Therapist",
+      "IP Therapy Team Coordinator",
+      "Marketer",
+      "Medical Director",
+      "Participant Facilitator",
+      "Preceptor",
+      "Speaker",
+      "Sponsor",
+      "Staff Demo",
+      "Staff Teaching Assistant",
+      "TA Facilitator",
+      "Teaching Assistant",
+      "Teaching Assistant Candidate",
+      "Translator"
+    ],
+    "matched_ns_candidates": [
+      "custentity_therapy_program_role"
+    ]
+  },
+  {
+    "label": "Certified Presenter",
+    "api_name": "Certified_Presenter",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Animal Therapy",
+      "Barral Institute",
+      "Body Alchemy",
+      "Brain",
+      "Clinic",
+      "CranioSacral Therapy",
+      "CranioSacral Therapy Certification",
+      "CranioSacral Therapy Introduction",
+      "DAmbrogio",
+      "Education Partnership Program",
+      "Education Partnership Program - Inactive",
+      "Energetic Body",
+      "Fascial and Membrane Technique",
+      "Fascial Decoding",
+      "Fascial Integration",
+      "Fascial Manipulation",
+      "Feldenkrais Method",
+      "Healing From the Core",
+      "Heart Centered Therapy",
+      "IAHP",
+      "Industry Presence",
+      "Intensive Program",
+      "Lymph Drainage Therapy",
+      "Lymphatic Balancing",
+      "Lymphedema",
+      "Manual Approach to the Brain",
+      "Manual Therapy",
+      "Mechanical Link",
+      "Neural Manipulation",
+      "Neural Manipulation X",
+      "NeuroMuscular Therapy",
+      "New Manual Articular Approach",
+      "Newsletter - BI",
+      "Newsletter - CHI",
+      "Newsletter - IAHE",
+      "Newsletter - UI",
+      "Not Interested in Sponsoring",
+      "Potential Sponsor",
+      "Share Care",
+      "Soul Lightening Acupressure",
+      "Sponsor",
+      "Surveys",
+      "Total Body Balancing",
+      "Visceral Manipulation",
+      "Zero Balancing"
+    ],
+    "matched_ns_candidates": [
+      "custentity_certified_presenter",
+      "custentity_presenter"
+    ]
+  },
+  {
+    "label": "Visa Notes",
+    "api_name": "Visa_Notes",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Travel Notes",
+    "api_name": "Travel_Notes",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "NS ID",
+    "api_name": "NS_Number",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id"
+    ]
+  },
+  {
+    "label": "Professional Specialty",
+    "api_name": "Specialty",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_professional_specialty"
+    ]
+  },
+  {
+    "label": "Certification Examiner",
+    "api_name": "Certification_Examiner",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "CranioSacral Therapy Techniques",
+      "CranioSacral Therapy Diplomate",
+      "Visceral Techniques Practitioner",
+      "Visceral Manipulation Practitioner",
+      "NM Certification Examiner",
+      "Lymph Drainage Therapy Technique",
+      "LDT Lymphedema/CDP Level 1",
+      "LDT Lymphedema/CDP Level 2",
+      "CST Technique Essay Exam",
+      "CST Diplomate Essay Exam",
+      "CST Tech & Dipl Exam Administration",
+      "VM Tech & Prac Exam Administration",
+      "VM Technique Case Studies",
+      "VM Practitioner Case Studies",
+      "VM Technique At-home Exam",
+      "VM Practitioner At-home Exam",
+      "VM Technique Proctored Exam",
+      "VM Practitioner Proctored Exam",
+      "CST Tech Proctored Exam",
+      "CST Dipl Proctored Exam",
+      "Neural Manipulation Techniques Practitioner",
+      "NM Tech & Prac Exam Administration",
+      "CST Diplomate Case Studies"
+    ],
+    "matched_ns_candidates": [
+      "custentity_certification_examiner"
+    ]
+  },
+  {
+    "label": "Anniv. Date",
+    "api_name": "Anniv_Date",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Birthday Card",
+    "api_name": "Birthday_Card",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Send Holiday Card",
+    "api_name": "Holiday_Card",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_holiday_card",
+      "id"
+    ]
+  },
+  {
+    "label": "Family Info",
+    "api_name": "Family_Info",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Emergency Contact",
+    "api_name": "Emergency_Contact",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "contact",
+      "custentity_emergency_contact_info"
+    ]
+  },
+  {
+    "label": "Demo Type",
+    "api_name": "Demo_Type",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Child",
+      "Neo-natal",
+      "Newborn",
+      "Patient"
+    ],
+    "matched_ns_candidates": [
+      "custentity_demo_type"
+    ]
+  },
+  {
+    "label": "Therapist Name",
+    "api_name": "Therapist_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_therapist_name"
+    ]
+  },
+  {
+    "label": "Parent/Guardian First Name",
+    "api_name": "Parent_Guardian_First_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "firstname",
+      "parent"
+    ]
+  },
+  {
+    "label": "Diagnosis",
+    "api_name": "Diagnosis",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_diagnosis"
+    ]
+  },
+  {
+    "label": "Parent/Guardian Last Name",
+    "api_name": "Parent_Guardian_Last_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "lastname",
+      "parent"
+    ]
+  },
+  {
+    "label": "Birthdate",
+    "api_name": "Birthdate",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_birth_date"
+    ]
+  },
+  {
+    "label": "Examiner Notes",
+    "api_name": "Certification_Notes",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Local Airport",
+    "api_name": "Local_Airport",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Next Expected Milestone",
+    "api_name": "Next_Expected_Milestone",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Addtl IAHP Address",
+    "api_name": "Address_information",
+    "data_type": "subform",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Net Suite ID",
+    "api_name": "Net_Suite_ID",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id"
+    ]
+  },
+  {
+    "label": "Professional Title",
+    "api_name": "Professional_Title3",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_professional_title",
+      "title"
+    ]
+  },
+  {
+    "label": "Default Shipping Address",
+    "api_name": "Default_Shipping_Address",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "defaultshippingaddress"
+    ]
+  },
+  {
+    "label": "Default Billing Address",
+    "api_name": "Default_Billing_Address",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "defaultbillingaddress"
+    ]
+  },
+  {
+    "label": "Creator ID",
+    "api_name": "Creator_ID",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id"
+    ]
+  },
+  {
+    "label": "Portal Types",
+    "api_name": "Portal_Types",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "IAHE",
+      "Staff",
+      "Affiliate"
+    ],
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Password",
+    "api_name": "Password",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Reenter Password",
+    "api_name": "Reenter_Password",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Yes, Please sign me up for International Alliance",
+    "api_name": "Yes_Please_sign_me_up_for_International_Alliance",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Nick Name",
+    "api_name": "Nick_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_nickname"
+    ]
+  },
+  {
+    "label": "CRM Staff Record ID",
+    "api_name": "CRM_Employee_Record_ID",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id"
+    ]
+  },
+  {
+    "label": "Nickname",
+    "api_name": "Nickname",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_nickname"
+    ]
+  },
+  {
+    "label": "Milestone Reached Date",
+    "api_name": "Milestone_Reached_Date",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Milestone Reached",
+    "api_name": "Milestone_Reached_1",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "10 Classes Taught",
+      "25 Classes Taught",
+      "50 Classes Taught",
+      "100 Classes Taught",
+      "150 Classes Taught",
+      "200 Classes Taught",
+      "300 Classes Taught",
+      "400 Classes Taught",
+      "500 Classes Taught"
+    ],
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "CS Techniques Started",
+    "api_name": "CS_Techniques_Application_Started",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Vase Delivered",
+    "api_name": "Vase_Delivered",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "CS Techniques Expires",
+    "api_name": "CS_Techniques_Cert_Expires",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "CS Diplomate Expires",
+    "api_name": "CS_Diplomate_Cert_Expires",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "CS Diplomate Started",
+    "api_name": "CS_Diplomate_App_Started",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "VM Techniques Expires",
+    "api_name": "VM_Techniques_Cert_Expires",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "VM Techniques Started",
+    "api_name": "VM_Techniques_App_Started",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "VM Practitioner Expires",
+    "api_name": "VM_Practitioner_Cert_Expires",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_vm_practitioner_cert_expire"
+    ]
+  },
+  {
+    "label": "VM Practitioner Started",
+    "api_name": "VM_Practitioner_App_Started",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "NM Certification Expires",
+    "api_name": "NM_Certification_Expires",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "NM Certification Started",
+    "api_name": "NM_Certification_App_Started",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Old BI Classes Taught",
+    "api_name": "No_of_BI_Classes_Taught_fr_old_UI",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_old_bi_classes_taught"
+    ]
+  },
+  {
+    "label": "Old UI Classes Taught",
+    "api_name": "No_of_UI_Classes_Taught_fr_old_UI",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_old_ui_classes_taught"
+    ]
+  },
+  {
+    "label": "CRM Company Record",
+    "api_name": "CRM_Company_Record",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Is Vendor (link)",
+    "api_name": "Vendor",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Billing Country.",
+    "api_name": "Country",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Afghanistan",
+      "Albania",
+      "Algeria",
+      "Andorra",
+      "Angola",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados",
+      "Belarus",
+      "Belgium",
+      "Belize",
+      "Benin",
+      "Bhutan",
+      "Bolivia",
+      "Bosnia and Herzegovina",
+      "Botswana",
+      "Brazil",
+      "Brunei",
+      "Bulgaria",
+      "Burkina Faso",
+      "Burundi",
+      "Cambodia",
+      "Cameroon",
+      "Canada",
+      "Cape Verde",
+      "Central African Republic",
+      "Chad",
+      "Chile",
+      "China",
+      "Colombia",
+      "Comoros",
+      "Congo",
+      "Congo (DRC)",
+      "Costa Rica",
+      "Croatia",
+      "Cuba",
+      "Cyprus",
+      "Czech Republic",
+      "Denmark",
+      "Djibouti",
+      "Dominica",
+      "Dominican Republic",
+      "Ecuador",
+      "Egypt",
+      "El Salvador",
+      "Equatorial Guinea",
+      "Eritrea",
+      "Estonia",
+      "Eswatini",
+      "Ethiopia",
+      "Fiji",
+      "Finland",
+      "France",
+      "Gabon",
+      "Gambia",
+      "Georgia",
+      "Germany",
+      "Ghana",
+      "Greece",
+      "Grenada",
+      "Guatemala",
+      "Guinea",
+      "Guinea-Bissau",
+      "Guyana",
+      "Haiti",
+      "Honduras",
+      "Hungary",
+      "Iceland",
+      "India",
+      "Indonesia",
+      "Iran",
+      "Iraq",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Jordan",
+      "Kazakhstan",
+      "Kenya",
+      "Kiribati",
+      "Kuwait",
+      "Kyrgyzstan",
+      "Laos",
+      "Latvia",
+      "Lebanon",
+      "Lesotho",
+      "Liberia",
+      "Libya",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg",
+      "Madagascar",
+      "Malawi",
+      "Malaysia",
+      "Maldives",
+      "Mali",
+      "Malta",
+      "Marshall Islands",
+      "Mauritania",
+      "Mauritius",
+      "Mexico",
+      "Micronesia",
+      "Moldova",
+      "Monaco",
+      "Mongolia",
+      "Montenegro",
+      "Morocco",
+      "Mozambique",
+      "Myanmar",
+      "Namibia",
+      "Nauru",
+      "Nepal",
+      "Netherlands",
+      "New Zealand",
+      "Nicaragua",
+      "Niger",
+      "Nigeria",
+      "North Korea",
+      "North Macedonia",
+      "Norway",
+      "Oman",
+      "Pakistan",
+      "Palau",
+      "Panama",
+      "Papua New Guinea",
+      "Paraguay",
+      "Peru",
+      "Philippines",
+      "Poland",
+      "Portugal",
+      "Qatar",
+      "Romania",
+      "Russia",
+      "Rwanda",
+      "Saint Kitts and Nevis",
+      "Saint Lucia",
+      "Saint Vincent and the Grenadines",
+      "Samoa",
+      "San Marino",
+      "Sao Tome and Principe",
+      "Saudi Arabia",
+      "Senegal",
+      "Serbia",
+      "Seychelles",
+      "Sierra Leone",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "Solomon Islands",
+      "Somalia",
+      "South Africa",
+      "South Korea",
+      "South Sudan",
+      "Spain",
+      "Sri Lanka",
+      "Sudan",
+      "Suriname",
+      "Sweden",
+      "Switzerland",
+      "Syria",
+      "Taiwan",
+      "Tajikistan",
+      "Tanzania",
+      "Thailand",
+      "Timor-Leste",
+      "Togo",
+      "Tonga",
+      "Trinidad and Tobago",
+      "Tunisia",
+      "Turkey",
+      "Turkmenistan",
+      "Tuvalu",
+      "Uganda",
+      "Ukraine",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States",
+      "Uruguay",
+      "Uzbekistan",
+      "Vanuatu",
+      "Vatican City",
+      "Venezuela",
+      "Vietnam",
+      "Yemen",
+      "Zambia",
+      "Zimbabwe"
+    ],
+    "matched_ns_candidates": [
+      "thirdpartycountry"
+    ]
+  },
+  {
+    "label": "Approved to Apprentice",
+    "api_name": "Approved_to_Apprentice",
+    "data_type": "multiselectlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Recommended to TA",
+    "api_name": "Recommended_to_TA",
+    "data_type": "multiselectlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Recommended to Teach",
+    "api_name": "Recommended_to_Teach",
+    "data_type": "multiselectlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Teaching Assistant",
+    "api_name": "Qualified_to_TA",
+    "data_type": "multiselectlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_teaching_assistant"
+    ]
+  },
+  {
+    "label": "ProductsIRecommend",
+    "api_name": "Product_Recommend",
+    "data_type": "multiselectlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_products_i_recommend"
+    ]
+  },
+  {
+    "label": "Recommend SG Leader",
+    "api_name": "Recommended_SG_Leader",
+    "data_type": "multiselectlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Teacher",
+    "api_name": "Qualified_to_Teach",
+    "data_type": "multiselectlookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_teacher"
+    ]
+  },
+  {
+    "label": "Internal ID",
+    "api_name": "Internal_ID",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id"
+    ]
+  },
+  {
+    "label": "OLV Notes",
+    "api_name": "OLV_Notes",
+    "data_type": "textarea",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_olvnotes"
+    ]
+  },
+  {
+    "label": "Shipping Address 1",
+    "api_name": "Shipping_Address1",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "Shipping Address 2",
+    "api_name": "Shipping_Adress_2",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Shipping State/Province",
+    "api_name": "Shipping_State_Province",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Copy Billing to Shipping Address",
+    "api_name": "Copy_Billing_address_to_Shipping_Address",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Shipping Zip",
+    "api_name": "Shipping_Zip",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Copy Shipping to Billing Address",
+    "api_name": "Copy_Shipping_address_to_Billing_Address",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Shipping City.",
+    "api_name": "Shipping_City1",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "Shipping Country.",
+    "api_name": "Shipping_Country1",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Afghanistan",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antarctica",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruban",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados",
+      "Belarus",
+      "Belgium",
+      "Belize",
+      "Benin",
+      "Bermuda",
+      "Bhutan",
+      "Bolivia",
+      "Bosnia and Herzegovina",
+      "Botswana",
+      "Bouvet Island",
+      "Brazil",
+      "British Indian Ocean Territory",
+      "British Virgin Islands",
+      "Brunei",
+      "Bulgaria",
+      "Burkina Faso",
+      "Burundi",
+      "Cambodia",
+      "Cameroon",
+      "Canada",
+      "Cape Verde",
+      "Cayman Islands",
+      "Central African Republic",
+      "Chad",
+      "Chile",
+      "China",
+      "Christmas Island",
+      "Cocos Islands",
+      "Colombia",
+      "Comoros",
+      "Republic of the Congo",
+      "Cook Islands",
+      "Costa Rica",
+      "Croatia",
+      "Cuba",
+      "Cyprus",
+      "Czech Republic",
+      "Cote d'Ivoire",
+      "Denmark",
+      "Djibouti",
+      "Dominica",
+      "Dominican Republic",
+      "Ecuador",
+      "Egypt",
+      "El Salvador",
+      "Equatorial Guinea",
+      "Eritrea",
+      "Estonia",
+      "Ethiopia",
+      "Falkland Islands",
+      "Faroe Islands",
+      "Fiji",
+      "Finland",
+      "France",
+      "French Guiana",
+      "French Polynesia",
+      "French Southern Territories",
+      "Gabon",
+      "Gambia",
+      "Georgia",
+      "Germany",
+      "Ghana",
+      "Gibraltar",
+      "Greece",
+      "Greenland",
+      "Grenada",
+      "Guadeloupe",
+      "Guam",
+      "Guatemala",
+      "Guernsey",
+      "Guinea",
+      "GuineaBissau",
+      "Guyana",
+      "Haiti",
+      "Heard Island and McDonald Islands",
+      "Honduras",
+      "Hong Kong",
+      "Hungary",
+      "Iceland",
+      "India",
+      "Indonesia",
+      "Iran",
+      "Iraq",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Jersey",
+      "Jordan",
+      "Kazakhstan",
+      "Kenya",
+      "Kiribati",
+      "Kosovo",
+      "Kuwait",
+      "Kyrgyzstan",
+      "Laos",
+      "Latvia",
+      "Lebanon",
+      "Lesotho",
+      "Liberia",
+      "Libya",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg",
+      "Macao",
+      "North Macedonia",
+      "Madagascar",
+      "Malawi",
+      "Malaysia",
+      "Maldives",
+      "Mali",
+      "Malta",
+      "Marshall Islands",
+      "Martinique",
+      "Mauritania",
+      "Mauritius",
+      "Mayotte",
+      "Mexico",
+      "Micronesia",
+      "Moldova",
+      "Monaco",
+      "Mongolia",
+      "Montenegro",
+      "Montserrat",
+      "Morocco",
+      "Mozambique",
+      "Myanmar",
+      "Namibia",
+      "Nauru",
+      "Nepal",
+      "Netherlands",
+      "Netherlands Antilles",
+      "New Caledonia",
+      "New Zealand",
+      "Nicaragua",
+      "Niger",
+      "Nigeria",
+      "Niue",
+      "Norfolk Island",
+      "North Korea",
+      "Northern Ireland",
+      "Northern Mariana Islands",
+      "Norway",
+      "Oman",
+      "Pakistan",
+      "Palau",
+      "Palestine",
+      "Panama",
+      "Papua New Guinea",
+      "Paraguay",
+      "Peru",
+      "Philippines",
+      "Pitcairn",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "Qatar",
+      "Reunion",
+      "Romania",
+      "Russia",
+      "Rwanda",
+      "Saint Helena",
+      "Saint Kitts And Nevis",
+      "Saint Lucia",
+      "Saint Pierre and Miquelon",
+      "Saint Vincent And The Grenadines",
+      "Samoa",
+      "San Marino",
+      "Sao Tome and Principe",
+      "Saudi Arabia",
+      "Senegal",
+      "Serbia",
+      "Serbia and Montenegro",
+      "Seychelles",
+      "Sierra Leone",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "Solomon Islands",
+      "Somalia",
+      "South Africa",
+      "South Georgia and the South Sandwich Islands",
+      "South Korea",
+      "Spain",
+      "Sri Lanka",
+      "Sudan",
+      "Suriname",
+      "Svalbard And Jan Mayen",
+      "Eswatini",
+      "Sweden",
+      "Switzerland",
+      "Syria",
+      "Taiwan",
+      "Tajikistan",
+      "Tanzania",
+      "Thailand",
+      "Democratic Republic of the Congo",
+      "Timor-Leste",
+      "Togo",
+      "Tokelau",
+      "Tonga",
+      "Trinidad and Tobago",
+      "Tunisia",
+      "T\u00fcrkiye",
+      "Turkmenistan",
+      "Turks And Caicos Islands",
+      "Tuvalu",
+      "Virgin Islands",
+      "Uganda",
+      "Ukraine",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States",
+      "United States Minor Outlying Islands",
+      "Uruguay",
+      "Uzbekistan",
+      "Vanuatu",
+      "Vatican",
+      "Venezuela",
+      "Vietnam",
+      "Wallis and Futuna",
+      "Western Sahara",
+      "Yemen",
+      "Zambia",
+      "Zimbabwe",
+      "Aland Islands"
+    ],
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "Status",
+    "api_name": "Status2",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "CUSTOMER-Closed Won",
+      "CUSTOMER-Layperson",
+      "LEAD-Qualified",
+      "LEAD-Unqualified"
+    ],
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Name",
+    "api_name": "Name1",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "Company Name",
+    "api_name": "Company_Name2",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "companyname"
+    ]
+  },
+  {
+    "label": "OLV-CS Core-Pak Access Date",
+    "api_name": "OLV_CS_Core_Pak_Access_Date",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_olv_cscorepak_access_date"
+    ]
+  },
+  {
+    "label": "OLV-VM Core-Pak Access Date",
+    "api_name": "OLV_VM_Core_Pak_Access_Date",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_olv_vmcorepak_access_date"
+    ]
+  },
+  {
+    "label": "Written Language(s)",
+    "api_name": "Written_Language_s",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Arabic",
+      "Cantonese",
+      "Chinese",
+      "Czech",
+      "Danish",
+      "Dutch",
+      "English",
+      "Finnish",
+      "Flemish",
+      "French",
+      "German",
+      "Greek",
+      "Hebrew",
+      "Hungarian",
+      "Icelandic",
+      "Italian",
+      "Japanese",
+      "Korean",
+      "Lativan",
+      "Mandarin",
+      "Moroccan",
+      "Polish",
+      "Portuguese",
+      "Romanian",
+      "Russian",
+      "Serbian",
+      "Slovakian",
+      "Spanish",
+      "Ukrainian"
+    ],
+    "matched_ns_candidates": [
+      "custentity_written_languages"
+    ]
+  },
+  {
+    "label": "Spoken Language(s)",
+    "api_name": "Spoken_Language_s",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Arabic",
+      "Cantonese",
+      "Chinese",
+      "Czech",
+      "Danish",
+      "Dutch",
+      "English",
+      "Finnish",
+      "Flemish",
+      "French",
+      "German",
+      "Greek",
+      "Hebrew",
+      "Hungarian",
+      "Icelandic",
+      "Italian",
+      "Japanese",
+      "Korean",
+      "Lativan",
+      "Mandarin",
+      "Moroccan",
+      "Polish",
+      "Portuguese",
+      "Romanian",
+      "Russian",
+      "Serbian",
+      "Slovakian",
+      "Spanish",
+      "Ukrainian"
+    ],
+    "matched_ns_candidates": [
+      "custentity_spoken_languages"
+    ]
+  },
+  {
+    "label": "Referring Person/School",
+    "api_name": "Referring_Person_Colleague_School",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "No Postal Promotions",
+    "api_name": "No_Postal_Promotions",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_no_postal_promotions"
+    ]
+  },
+  {
+    "label": "Alt. Name",
+    "api_name": "Alt_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "altname",
+      "custentity_alt_name"
+    ]
+  },
+  {
+    "label": "Name Source",
+    "api_name": "Name_Source",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_name_source"
+    ]
+  },
+  {
+    "label": "License Information",
+    "api_name": "License_Information",
+    "data_type": "subform",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Membership Purchased",
+    "api_name": "Membership_Purchased",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Purchased",
+      "Not Yet",
+      "Expired"
+    ],
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Child of",
+    "api_name": "Child_of",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Teacher Finance Req",
+    "api_name": "Teacher_Finance_Req",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_teacher",
+      "custentity_teacher_finance_req"
+    ]
+  },
+  {
+    "label": "Holiday Card",
+    "api_name": "Holiday_Card1",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "BI",
+      "CHI",
+      "IAHE",
+      "UI",
+      "JM Personal"
+    ],
+    "matched_ns_candidates": [
+      "custentity1",
+      "custentity_holiday_card",
+      "id"
+    ]
+  },
+  {
+    "label": "Date Created in NS",
+    "api_name": "Date_Created_in_NS",
+    "data_type": "datetime",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "datecreated"
+    ]
+  },
+  {
+    "label": "Association",
+    "api_name": "Association",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_association_member"
+    ]
+  },
+  {
+    "label": "Affiliate Managed Countries",
+    "api_name": "Affiliate_Managed_Countries",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "UI Satellite Association",
+    "api_name": "UI_Satellite_Association",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_satellite"
+    ]
+  },
+  {
+    "label": "BI Satellite Association",
+    "api_name": "BI_Satellite_Association",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_satellite"
+    ]
+  },
+  {
+    "label": "Study Group Leader",
+    "api_name": "Multi_Select_20",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Animal Therapy",
+      "Barral Institute",
+      "Body Alchemy",
+      "Brain",
+      "Clinic",
+      "CranioSacral Therapy",
+      "CranioSacral Therapy Certification",
+      "CranioSacral Therapy Introduction",
+      "DAmbrogio",
+      "Education Partnership Program",
+      "Education Partnership Program - Inactive",
+      "Energetic Body",
+      "Fascial and Membrane Technique",
+      "Fascial Decoding",
+      "Fascial Integration",
+      "Fascial Manipulation",
+      "Feldenkrais Method",
+      "Healing From The Core",
+      "Heart Centered Therapy",
+      "IAHP",
+      "Industry Presence",
+      "Intensive Program",
+      "Lymph Drainage Therapy",
+      "Lymphatic Balancing",
+      "Lymphedema",
+      "Manual Approach to the Brain",
+      "Manual Therapy",
+      "Mechanical Link",
+      "Neural Manipulation",
+      "Neural Manipulation X",
+      "NeuroMuscular Therapy",
+      "New Manual Articular Approach",
+      "Newsletter - BI",
+      "Newsletter - CHI",
+      "Newsletter - IAHE",
+      "Newsletter - UI",
+      "Not Interested in Sponsoring",
+      "Potential Sponsor",
+      "Share Care",
+      "Soul Lightening Acupressure",
+      "Sponsor",
+      "Surveys",
+      "Total Body Balancing",
+      "Visceral Manipulation",
+      "Zero Balancing"
+    ],
+    "matched_ns_candidates": [
+      "custentity_study_group_leader"
+    ]
+  },
+  {
+    "label": "Recurring Invoice ID",
+    "api_name": "Recurring_Invoice_ID",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id"
+    ]
+  },
+  {
+    "label": "Last Name/Company Name",
+    "api_name": "Books_Last_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "companyname",
+      "lastname"
+    ]
+  },
+  {
+    "label": "Satellite Teacher Affiliation",
+    "api_name": "Satellite_Teacher_Affiliation",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_satellite",
+      "custentity_teacher"
+    ]
+  },
+  {
+    "label": "Satellite Teacher Affiliation 2",
+    "api_name": "Satellite_Teacher_Affiliation_2",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_satellite",
+      "custentity_teacher"
+    ]
+  },
+  {
+    "label": "Satellite",
+    "api_name": "Satellite",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_cs_certified_by_satellite",
+      "custentity_satellite",
+      "custentity_satellite_affiliation"
+    ]
+  },
+  {
+    "label": "Sponsor",
+    "api_name": "Sponsor1",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "custentitysponsor"
+    ]
+  },
+  {
+    "label": "Local No Per Diem",
+    "api_name": "Local_No_Per_Diem",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_local_no_per_diem"
+    ]
+  },
+  {
+    "label": "Connected Person/Company",
+    "api_name": "Connections",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Invoice",
+    "api_name": "Invoice",
+    "data_type": "lookup",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Certification Checklist",
+    "api_name": "Certification_Checklist",
+    "data_type": "subform",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Intl Satellites / Sponsors",
+    "api_name": "International_Affiliates_Sponsors",
+    "data_type": "subform",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_satellite",
+      "custentitysponsor"
+    ]
+  },
+  {
+    "label": "Certified Teaching Assistant",
+    "api_name": "Certified_Teaching_Assistant",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "CST",
+      "VM",
+      "NM",
+      "MA"
+    ],
+    "matched_ns_candidates": [
+      "custentity_teaching_assistant"
+    ]
+  },
+  {
+    "label": "Authored Book",
+    "api_name": "Authored_Book",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_authored_book"
+    ]
+  },
+  {
+    "label": "Can Teach 30+",
+    "api_name": "Can_Teach_30",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_can_teach_30"
+    ]
+  },
+  {
+    "label": "Expected Next Tier Date",
+    "api_name": "Expected_Next_Tier_Date",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Current Teacher Pay Tier",
+    "api_name": "Current_Teacher_Pay_Tier",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Tier 1",
+      "Tier 2",
+      "Tier 3",
+      "Tier 4",
+      "Tier 5",
+      "Tier 6",
+      "Tier 7",
+      "Tier 8"
+    ],
+    "matched_ns_candidates": [
+      "custentity_teacher"
+    ]
+  },
+  {
+    "label": "Developed Curric",
+    "api_name": "Developed_Curric",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Total UI Classes Taught",
+    "api_name": "No_of_UI_Classes_Taught",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Total BI Classes Taught",
+    "api_name": "No_of_BI_Classes_Taught",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Speaker",
+    "api_name": "Speaker",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Animal Therapy",
+      "Barral Institute",
+      "Body Alchemy",
+      "Brain",
+      "Clinic",
+      "CranioSacral Therapy",
+      "CranioSacral Therapy Certification",
+      "CranioSacral Therapy Introduction",
+      "DAmbrogio",
+      "Education Partnership Program",
+      "Education Partnership Program - Inactive",
+      "Energetic Body",
+      "Fascial and Membrane Technique",
+      "Fascial Decoding",
+      "Fascial Integration",
+      "Fascial Manipulation",
+      "Feldenkrais Method",
+      "Healing From the Core",
+      "Heart Centered Therapy",
+      "IAHP",
+      "Industry Presence",
+      "Intensive Program",
+      "Lymph Drainage Therapy",
+      "Lymphatic Balancing",
+      "Lymphedema",
+      "Manual Approach to the Brain",
+      "Manual Therapy",
+      "Mechanical Link",
+      "Neural Manipulation",
+      "Neural Manipulation X",
+      "NeuroMuscular Therapy",
+      "New Manual Articular Approach",
+      "Newsletter - BI",
+      "Newsletter - CHI",
+      "Newsletter - IAHE",
+      "Newsletter - UI",
+      "Not Interested in Sponsoring",
+      "Potential Sponsor",
+      "Share Care",
+      "Soul Lightening Acupressure",
+      "Sponsor",
+      "Surveys",
+      "Total Body Balancing",
+      "Visceral Manipulation",
+      "Zero Balancing"
+    ],
+    "matched_ns_candidates": [
+      "custentity_speaker_vm"
+    ]
+  },
+  {
+    "label": "EPP Rep",
+    "api_name": "EPP_Rep",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_epp_rep"
+    ]
+  },
+  {
+    "label": "Sponsor Category",
+    "api_name": "Sponsor_Category",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "In-House Sponsor",
+      "Site Sponsor",
+      "Teacher Sponsored In-house",
+      "Closed In-House Sponsor",
+      "Joint Spons-IAHE managed-310",
+      "Joint Satellite-IAHE managed-270",
+      "Satellite-Satellite managed-55",
+      "Satellite managed-35",
+      "Satellite Promo-0",
+      "Joint Spons-IAHE managed LAB-155",
+      "UII Sponsor",
+      "BI Sponsor"
+    ],
+    "matched_ns_candidates": [
+      "category",
+      "custentitysponsor"
+    ]
+  },
+  {
+    "label": "Shipping Addressee / ATTN Name",
+    "api_name": "Shipping_Addressee_ATTN_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Billing Addressee / ATTN Name",
+    "api_name": "Billing_Addressee_ATTN_Name",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Account Exec (AE)",
+    "api_name": "Account_Exec_AE",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Registration Information",
+    "api_name": "Registration_Information",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Registration Email",
+    "api_name": "Registration_Email",
+    "data_type": "email",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "email"
+    ]
+  },
+  {
+    "label": "Satellite / Sponsor Cancellation / Refund Policy",
+    "api_name": "Satellite_Sponsor_Cancellation_Refund_Policy",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_satellite",
+      "custentitysponsor"
+    ]
+  },
+  {
+    "label": "Inactive",
+    "api_name": "Inactive",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "isinactive"
+    ]
+  },
+  {
+    "label": "Recommended Presenter",
+    "api_name": "Recommended_Presenter",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "ADV1",
+      "ADV2",
+      "BAES",
+      "BADA",
+      "CACP",
+      "CCPB1",
+      "CS1",
+      "CS2",
+      "CSLB",
+      "CSLRAP",
+      "CSP1",
+      "CSTI",
+      "CSTO",
+      "CSWCD",
+      "CTTB1",
+      "CTTB2",
+      "DDCSP",
+      "FD1",
+      "FD2",
+      "LT1",
+      "NM1",
+      "NM2",
+      "NM3",
+      "NM4",
+      "NM5",
+      "PVMT1",
+      "SCIN",
+      "SER1",
+      "SER2",
+      "SERTIP",
+      "TBS1",
+      "TBS2",
+      "UMAC1",
+      "VM1",
+      "VM2",
+      "VM3",
+      "VM4",
+      "VM5",
+      "VMINT"
+    ],
+    "matched_ns_candidates": [
+      "custentity_presenter",
+      "custentity_recommended_presenter"
+    ]
+  },
+  {
+    "label": "Presenter",
+    "api_name": "Presenter",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "ADV1",
+      "ADV2",
+      "BAES",
+      "BADA",
+      "CACP",
+      "CCPB1",
+      "CS1",
+      "CS2",
+      "CSLB",
+      "CSLRAP",
+      "CSP1",
+      "CSTI",
+      "CSTO",
+      "CSWCD",
+      "CTTB1",
+      "CTTB2",
+      "DDCSP",
+      "FD1",
+      "FD2",
+      "LT1",
+      "NM1",
+      "NM2",
+      "NM3",
+      "NM4",
+      "NM5",
+      "PVMT1",
+      "SCIN",
+      "SER1",
+      "SER2",
+      "SERTIP",
+      "TBS1",
+      "TBS2",
+      "UMAC1",
+      "VM1",
+      "VM2",
+      "VM3",
+      "VM4",
+      "VM5",
+      "VMINT"
+    ],
+    "matched_ns_candidates": [
+      "custentity_certified_presenter",
+      "custentity_presenter",
+      "custentity_recommended_presenter"
+    ]
+  },
+  {
+    "label": "Promotional Sponsor",
+    "api_name": "Promotional_Sponsor",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "Animal Therapy",
+      "Barral Institute",
+      "Body Alchemy",
+      "Brain",
+      "Clinic",
+      "CranioSacral Therapy",
+      "CranioSacral Therapy Certification",
+      "CranioSacral Therapy Introduction",
+      "DAmbrogio",
+      "Education Partnership Program",
+      "Education Partnership Program - Inactive",
+      "Energetic Body",
+      "Fascial and Membrane Technique",
+      "Fascial Decoding",
+      "Fascial Integration",
+      "Fascial Manipulation",
+      "Feldenkrais Method",
+      "Healing From the Core",
+      "Heart Centered Therapy",
+      "IAHP",
+      "Industry Presence",
+      "Intensive Program",
+      "Lymph Drainage Therapy",
+      "Lymphatic Balancing",
+      "Lymphedema",
+      "Manual Approach to the Brain",
+      "Manual Therapy",
+      "Mechanical Link",
+      "Neural Manipulation",
+      "Neural Manipulation X",
+      "NeuroMuscular Therapy",
+      "New Manual Articular Approach",
+      "Newsletter - BI",
+      "Newsletter - CHI",
+      "Newsletter - IAHE",
+      "Newsletter - UI",
+      "Not Interested in Sponsoring",
+      "Potential Sponsor",
+      "Share Care",
+      "Soul Lightening Acupressure",
+      "Sponsor",
+      "Surveys",
+      "Total Body Balancing",
+      "Visceral Manipulation",
+      "Zero Balancing"
+    ],
+    "matched_ns_candidates": [
+      "custentity_promotional_sponsor",
+      "custentitysponsor"
+    ]
+  },
+  {
+    "label": "Campaign Category",
+    "api_name": "Campaign_Category",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Radio",
+      "Broadcast",
+      "TV",
+      "Lists",
+      "Email",
+      "Online",
+      "Banner Ads",
+      "Paid Keywords",
+      "Print",
+      "Magazine",
+      "Newspaper",
+      "Purchased Lists",
+      "Direct Mail",
+      "E-Mail",
+      "Phone"
+    ],
+    "matched_ns_candidates": [
+      "category"
+    ]
+  },
+  {
+    "label": "Free NM1 Drawing Entry",
+    "api_name": "Free_NM1_Drawing_Entry",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "Referrals for Free NM1 Extra Entry 3/08",
+    "api_name": "Referrals_for_Free_NM1_Extra_Entry_3_08",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1"
+    ]
+  },
+  {
+    "label": "CSM 2009 Drawing",
+    "api_name": "CSM_2009_Drawing",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentitycsm_2009_drawing"
+    ]
+  },
+  {
+    "label": "Free VM1 Drawing Entry",
+    "api_name": "Free_VM1_Drawing_Entry",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity1",
+      "custentity_free_vm1_drawing_entry"
+    ]
+  },
+  {
+    "label": "BI Diplomate Expires",
+    "api_name": "BI_Diplomate_Expires",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id"
+    ]
+  },
+  {
+    "label": "BI Diplomate Started",
+    "api_name": "BI_Diplomate_Started",
+    "data_type": "date",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "id"
+    ]
+  },
+  {
+    "label": "Mentors",
+    "api_name": "Mentors",
+    "data_type": "multiselectpicklist",
+    "read_only": false,
+    "pick_list_values": [
+      "CST-Ind",
+      "CST-Peds",
+      "SMG",
+      "LMG"
+    ],
+    "matched_ns_candidates": [
+      "custentity_mentor"
+    ]
+  },
+  {
+    "label": "Lanyard Pin",
+    "api_name": "Lanyard_Pin",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_lanyard_pin"
+    ]
+  },
+  {
+    "label": "Portal Invite",
+    "api_name": "Portal_Invite",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Profile Picture",
+    "api_name": "Profile_Picture",
+    "data_type": "imageupload",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Authored 4 Articles",
+    "api_name": "Authored_Articles",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_authored_articles"
+    ]
+  },
+  {
+    "label": "Additional Certifications",
+    "api_name": "Additional_Certifications",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_additional_certifications"
+    ]
+  },
+  {
+    "label": "Certified by Satellite",
+    "api_name": "Certified_by_Satellite",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_cs_certified_by_satellite",
+      "custentity_satellite"
+    ]
+  },
+  {
+    "label": "No. of Levels Taught",
+    "api_name": "No_of_Levels_Taught",
+    "data_type": "integer",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custentity_levels_taught"
+    ]
+  },
+  {
+    "label": "Partner",
+    "api_name": "Partner",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "custpartnerrolesforsearch",
+      "partner"
+    ]
+  },
+  {
+    "label": "On Credit Hold",
+    "api_name": "On_Credit_Hold",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "oncredithold"
+    ]
+  },
+  {
+    "label": "Price Level",
+    "api_name": "Price_Level",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Distributor",
+      "Teaching Assistant Price",
+      "Certified Teaching Assistant Price",
+      "Instructor Price"
+    ],
+    "matched_ns_candidates": [
+      "pricelevel"
+    ]
+  },
+  {
+    "label": "3rd Party Account No",
+    "api_name": "rd_Party_Account_No",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "3rd Party Billing Zip",
+    "api_name": "rd_Party_Billing_Zip",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Tax Exempt",
+    "api_name": "Tax_Exempt",
+    "data_type": "boolean",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "taxexempt"
+    ]
+  },
+  {
+    "label": "3rd Party Billing Country",
+    "api_name": "rd_Party_Billing_Country",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  },
+  {
+    "label": "Resale Number",
+    "api_name": "Resale_Number",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": [
+      "resalenumber"
+    ]
+  },
+  {
+    "label": "3rd Party Shipping Carrier",
+    "api_name": "rd_Party_Shipping_Carrier",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "FedEx",
+      "UPS",
+      "USPS"
+    ],
+    "matched_ns_candidates": [
+      "shippingcarrier"
+    ]
+  },
+  {
+    "label": "Terms",
+    "api_name": "Terms",
+    "data_type": "picklist",
+    "read_only": false,
+    "pick_list_values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ],
+    "matched_ns_candidates": [
+      "terms"
+    ]
+  },
+  {
+    "label": "Tax Reg Number",
+    "api_name": "Tax_Reg_Number",
+    "data_type": "text",
+    "read_only": false,
+    "pick_list_values": null,
+    "matched_ns_candidates": []
+  }
+]

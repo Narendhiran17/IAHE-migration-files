@@ -1,0 +1,26 @@
+"No problem. Like, what I thought was, you migrated the entire records as I told you earlier, right? You migrated only those few records, which is why I thought we could show a demo."   
+AUDIO-2026-11-11-22-06-43.m4a
+
+Addressing Mistakes and Next Steps: "I don't know, like, you migrated only a few records. Maybe I should have taken the initiative to review before going to Shyam Sir. Maybe that is also one of the mistakes from my end. No problem. Maybe we can rectify this issue."   
+AUDIO-2026-11-11-22-06-43.m4a
++ 4
+
+Tracking Time and Errors: "Whatever he said, we will note down the time, and check the time as he asked. Similarly, for the next exercise, we need to make sure to check if there are any errors regarding rate limits. Beyond that, if any other problems arise, we will note them down so that when we do a full load—migrating the entire data—we won't face any issues."   
+AUDIO-2026-11-11-22-06-43.m4a
++ 2
+
+CDC (Change Data Capture) Check: "Similarly, we need to do one more thing. Now that we have migrated 10 records, we need to check if the data for these 10 records has been updated via CDC (Change Data Capture)."   
+AUDIO-2026-11-11-22-06-43.m4a
++ 1
+
+Action Plan for Delta Data: "Take up this activity first. Sometimes today or tomorrow, whenever you get time, take it and pull only the delta to see how much data has been updated. Take the date when you migrated and tomorrow’s date, and look at the delta to see what changes have occurred."   
+AUDIO-2026-11-11-22-06-43.m4a
++ 2
+
+Console Verification and Full Load: "Take that data—whether you write a separate service for it or not—check how much data has come in the console first. Once it is good, we will update those data into the 10 records."   
+AUDIO-2026-11-11-22-06-43.m4a
++ 1
+
+Customer Migration Strategy: "After that, the second activity we can take up is migrating an entire customer's data fully. If that is correct, let me know; I will review it once. Then we can load it for the remaining nine customers. Let's follow this process."   
+AUDIO-2026-11-11-22-06-43.m4a
++ 3

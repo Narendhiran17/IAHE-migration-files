@@ -1,0 +1,1681 @@
+{
+  "customer_id": 909082,
+  "dry_run": true,
+  "finance_mode": "both",
+  "warnings": [
+    "Address label '4395 Windsong Ct SW' mapped to 'Residential' (add '4395 Windsong Ct SW' to Address_information.Label picklist if needed).",
+    "Accounts.rd_Party_Shipping_Carrier: NetSuite value 'nonups' is not in Zoho picklist [FedEx, UPS, USPS]; archived in NS_Raw_JSON.",
+    "Accounts.Global_Subscription_Status: NetSuite value '1' does not match Zoho placeholder picklist [Option 1, Option 2]; archived in NS_Raw_JSON.",
+    "Zoho CRM Accounts does not yet have `NS_Raw_JSON` or `NS_Internal_ID` custom fields; they were stripped from live write payloads and archived in the local report.",
+    "Zoho CRM Invoices does not yet have `NS_Internal_ID`; using `Books_Invoice_ID='NS-<id>'` for COQL dedupe."
+  ],
+  "skipped": [
+    {
+      "entity": "CustPymt",
+      "ns_id": 7690763,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7656407,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7621008,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7585786,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7571305,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7547007,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7515789,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7480273,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7445268,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7411520,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7406573,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7381536,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7344691,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustRfnd",
+      "ns_id": 7320875,
+      "reason": "No mappable item lines (e.g. header/payment-only line)"
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7314660,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7284124,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    },
+    {
+      "entity": "CustPymt",
+      "ns_id": 7282348,
+      "reason": "Customer Payments have no separate Zoho CRM module (handled in Zoho Books when --finance books|both; CRM Invoices Payment_Status reflects paid state)."
+    }
+  ],
+  "steps": {
+    "Products": {
+      "total_ns_items": 35,
+      "already_in_crm": 16,
+      "to_upsert": 19,
+      "result": {
+        "dry_run": true,
+        "module": "Products",
+        "count": 19,
+        "duplicate_check_fields": [
+          "Internal_ID"
+        ],
+        "dropped_fields": [],
+        "created": [],
+        "updated": [],
+        "errors": [],
+        "id_map": {}
+      }
+    },
+    "Accounts": {
+      "dry_run": true,
+      "module": "Accounts",
+      "count": 1,
+      "duplicate_check_fields": [
+        "Net_Suite_ID"
+      ],
+      "dropped_fields": [
+        "Customer_ID",
+        "NS_Internal_ID",
+        "NS_Raw_JSON"
+      ],
+      "created": [],
+      "updated": [],
+      "errors": [],
+      "id_map": {}
+    },
+    "Sales_Orders": {
+      "dry_run": true,
+      "module": "Sales_Orders",
+      "count": 4,
+      "duplicate_check_fields": [
+        "NetSuite_ID"
+      ],
+      "dropped_fields": [
+        "Description",
+        "Due_Date",
+        "NS_Internal_ID"
+      ],
+      "created": [],
+      "updated": [],
+      "errors": [],
+      "id_map": {}
+    },
+    "Invoices": {
+      "dry_run": true,
+      "module": "Invoices",
+      "count": 22,
+      "duplicate_check_fields": [
+        "Books_Invoice_ID"
+      ],
+      "dropped_fields": [
+        "NS_Internal_ID"
+      ],
+      "created": [],
+      "updated": [],
+      "errors": [],
+      "id_map": {}
+    },
+    "Classes_Taken": {
+      "dry_run": true,
+      "module": "Classes_Taken",
+      "count": 3,
+      "duplicate_check_fields": [
+        "NetSuite_ID"
+      ],
+      "dropped_fields": [],
+      "created": [],
+      "updated": [],
+      "errors": [],
+      "id_map": {}
+    },
+    "Future_Class_Registration": {
+      "dry_run": true,
+      "module": "Future_Class_Registration",
+      "count": 1,
+      "duplicate_check_fields": [
+        "Name"
+      ],
+      "dropped_fields": [],
+      "created": [],
+      "updated": [],
+      "errors": [],
+      "id_map": {}
+    },
+    "Notes": {
+      "dry_run": true,
+      "module": "Notes",
+      "count": 4,
+      "created": [],
+      "skipped_existing": 0,
+      "errors": []
+    },
+    "Triggered_Emails": {
+      "dry_run": true,
+      "module": "Triggered_Emails",
+      "count": 56,
+      "duplicate_check_fields": [
+        "Name"
+      ],
+      "dropped_fields": [
+        "NS_Internal_ID"
+      ],
+      "created": [],
+      "updated": [],
+      "errors": [],
+      "id_map": {}
+    },
+    "Zoho_Books": {
+      "status": "dry_run_planned",
+      "customer_name": "432171 Shoshanah Blaiss",
+      "salesorders": 4,
+      "invoices_and_cashsales": 14,
+      "payments": 16,
+      "creditnotes": 1
+    }
+  },
+  "dry_run_payloads": {
+    "Products": [
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "SomatoEmotional Release and Beyond",
+        "Product_Code": "SER",
+        "Internal_ID": 111,
+        "Product_Active": true,
+        "Description": "BOOK - SomatoEmotional Release and Beyond",
+        "Product_Category": "Hardware",
+        "Unit_Price": 8.24
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "Working Wonders: Changing Lives with CranioSacral Therapy",
+        "Product_Code": "WW",
+        "Internal_ID": 439,
+        "Product_Active": true,
+        "Description": "BOOK - Working Wonders: Changing Lives with CranioSacral Therapy",
+        "Product_Category": "Hardware",
+        "Unit_Price": 4.59
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "A Brain is Born",
+        "Product_Code": "BIB",
+        "Internal_ID": 455,
+        "Product_Active": true,
+        "Description": "BOOK - A Brain is Born",
+        "Product_Category": "Hardware",
+        "Unit_Price": 12.49
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "Discount Item to Refund",
+        "Product_Code": "Discount Item to Refund",
+        "Internal_ID": 583,
+        "Product_Active": true,
+        "Product_Category": "Hardware"
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "Didactic Adult Human Skull - 22 Part",
+        "Product_Code": "A20DIS",
+        "Internal_ID": 908,
+        "Product_Active": true,
+        "Description": "PLASTIC SKULL - Didactic Adult Human Skull, Magnetic, 22 part",
+        "Product_Category": "Hardware",
+        "Unit_Price": 158.0
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "Starter Kit - CS1",
+        "Product_Code": "SKCS1",
+        "Internal_ID": 925,
+        "Product_Active": true,
+        "Description": "Get started with CST with this basic starter kit which includes: \r\nCranioSacral Therapy (CSI text book), \r\nYour Inner Physician and You, \r\n10-Step Protocol Mini Chart, \r\n10-Step Protocol Poster and \r\na 1-Year IAHP Medallion Membership.",
+        "Product_Category": "Hardware"
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "The Body Alchemy of Psychodrama",
+        "Product_Code": "TBAP",
+        "Internal_ID": 1483,
+        "Product_Active": true,
+        "Description": "BOOK - The Body Alchemy of Psychodrama",
+        "Product_Category": "Hardware",
+        "Unit_Price": 13.48
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "An Answer to Your Pain",
+        "Product_Code": "AATP",
+        "Internal_ID": 8914,
+        "Product_Active": true,
+        "Description": "BOOK - An Answer to Your Pain",
+        "Product_Category": "Hardware",
+        "Unit_Price": 4.88
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "Architecture of Human Living Fascia",
+        "Product_Code": "AOHLF",
+        "Internal_ID": 9745,
+        "Product_Active": true,
+        "Description": "BOOK - Architecture of Human Living Fascia",
+        "Product_Category": "Hardware",
+        "Unit_Price": 43.75
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "The Body Heals Itself",
+        "Product_Code": "TBHI",
+        "Internal_ID": 14222,
+        "Product_Active": true,
+        "Description": "BOOK - The Body Heals Itself",
+        "Product_Category": "Hardware",
+        "Unit_Price": 10.35
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "CranioSacral Therapy Continue Kit",
+        "Product_Code": "CON-CST",
+        "Internal_ID": 16800,
+        "Product_Active": true,
+        "Description": "Continue your CST study with this kit - includes CranioSacral Therapy II text book, SomatoEmotional Release text book and theTMJ Evaluation and Treatment Plan Pocket Guide.",
+        "Product_Category": "Hardware"
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "Online Video-Upledger-Self-Care: A CranioSacral Perspective",
+        "Product_Code": "OLV-CS-SELF",
+        "Internal_ID": 18262,
+        "Product_Active": true,
+        "Description": "Online Video-for your computer or digital device - Self-Care: A CranioSacral Perspective - This innovative Self-Care Series was conceived by Mariann Sisco PT, CST-D who gathered the expertise of fellow instructors into a holistic presentation that will allow practitioners to embody more deeply our connection to our Inner Wisdom. Our embodied connection facilitates the discovery of that same relationship in our clients.",
+        "Product_Category": "Hardware"
+      },
+      {
+        "Layout": {
+          "id": "7422881000000091009"
+        },
+        "Product_Name": "Overcoming Chronic Digestive Conditions",
+        "Product_Code": "OCDC",
+        "Internal_ID": 21781,
+        "Product_Active": true,
+        "Description": "BOOK - Overcoming Chronic Digestive Conditions",
+        "Product_Category": "Hardware",
+        "Unit_Price": 7.0
+      },
+      {
+        "Layout": {
+          "id": "7422881000003143006"
+        },
+        "Product_Name": "CS1 December 4-7, 2025 Orlando, Florida",
+        "Product_Code": "CS1 12.04-07.25 ORL",
+        "Internal_ID": 22158,
+        "Product_Active": true,
+        "Description": "Few systems have as much impact on the human body as the craniosacral system. It protects and nourishes the brain and spinal cord - and affects nearly every aspect of central nervous system performance.  That's why CranioSacral Therapy is so critical to your healthcare practice. Developed after years of university research and testing, it allows you to release fascial restrictions anywhere on the body that may be impinging the craniosacral system and every other system it interacts with.  In this workshop you'll learn gentle techniques to normalize the craniosacral system and allow the body to self-correct. By unraveling pain and dysfunction at the source, you'll naturally help eliminate stress, strengthen resistance to disease, and enhance health in every dimension.",
+        "Start_Date": "2025-12-04",
+        "End_Date": "2025-12-07",
+        "Class_Type1": "7422881000003678431"
+      },
+      {
+        "Layout": {
+          "id": "7422881000003143006"
+        },
+        "Product_Name": "CS1 December 17-20, 2026 Orlando, Florida",
+        "Product_Code": "CS1 12.17-20.26 ORL",
+        "Internal_ID": 23726,
+        "Product_Active": true,
+        "Description": "Few systems have as much impact on the human body as the craniosacral system. It protects and nourishes the brain and spinal cord - and affects nearly every aspect of central nervous system performance.  That's why CranioSacral Therapy is so critical to your healthcare practice. Developed after years of university research and testing, it allows you to release fascial restrictions anywhere on the body that may be impinging the craniosacral system and every other system it interacts with.  In this workshop you'll learn gentle techniques to normalize the craniosacral system and allow the body to self-correct. By unraveling pain and dysfunction at the source, you'll naturally help eliminate stress, strengthen resistance to disease, and enhance health in every dimension.",
+        "Start_Date": "2026-12-17",
+        "End_Date": "2026-12-20",
+        "Class_Type1": "7422881000003678431"
+      },
+      {
+        "Layout": {
+          "id": "7422881000003143006"
+        },
+        "Product_Name": "CS1 December 3-6, 2026 Atlanta, Georgia",
+        "Product_Code": "CS1 12.03-06.26 ATL",
+        "Internal_ID": 23729,
+        "Product_Active": true,
+        "Description": "Few systems have as much impact on the human body as the craniosacral system. It protects and nourishes the brain and spinal cord - and affects nearly every aspect of central nervous system performance.  That's why CranioSacral Therapy is so critical to your healthcare practice. Developed after years of university research and testing, it allows you to release fascial restrictions anywhere on the body that may be impinging the craniosacral system and every other system it interacts with.  In this workshop you'll learn gentle techniques to normalize the craniosacral system and allow the body to self-correct. By unraveling pain and dysfunction at the source, you'll naturally help eliminate stress, strengthen resistance to disease, and enhance health in every dimension.",
+        "Start_Date": "2026-12-03",
+        "End_Date": "2026-12-06",
+        "Class_Type1": "7422881000003678431"
+      },
+      {
+        "Layout": {
+          "id": "7422881000003143006"
+        },
+        "Product_Name": "CS2 March 29-April 1, 2026 Asheville, North Carolina",
+        "Product_Code": "CS2 03.29-04.01.26 ASHE",
+        "Internal_ID": 23851,
+        "Product_Active": true,
+        "Description": "CS2 studies cranial-base dysfunctions as diagnosed and treated by Dr. William Sutherland, the \"father of cranial osteopathy. The course material and hands-on sessions will focus on cranial base dysfunctions, the masticatory system-hard palate, mandible and temporomandibular joint; whole body evaluation; and the energy cyst with regional unwinding.  An introduction to SomatoEmotional Release will also be presented.",
+        "Start_Date": "2026-03-29",
+        "End_Date": "2026-04-01",
+        "Class_Type1": "7422881000003678427"
+      },
+      {
+        "Layout": {
+          "id": "7422881000003143006"
+        },
+        "Product_Name": "CS1 February 18-21, 2027 Chattanooga, Tennessee",
+        "Product_Code": "CS1 02.18-21.27 CHAT",
+        "Internal_ID": 26099,
+        "Product_Active": true,
+        "Description": "Few systems have as much impact on the human body as the craniosacral system. It protects and nourishes the brain and spinal cord - and affects nearly every aspect of central nervous system performance.  That's why CranioSacral Therapy is so critical to your healthcare practice. Developed after years of university research and testing, it allows you to release fascial restrictions anywhere on the body that may be impinging the craniosacral system and every other system it interacts with.  In this workshop you'll learn gentle techniques to normalize the craniosacral system and allow the body to self-correct. By unraveling pain and dysfunction at the source, you'll naturally help eliminate stress, strengthen resistance to disease, and enhance health in every dimension.",
+        "Start_Date": "2027-02-18",
+        "End_Date": "2027-02-21",
+        "Class_Type1": "7422881000003678431"
+      },
+      {
+        "Layout": {
+          "id": "7422881000003143006"
+        },
+        "Product_Name": "CCPB1 April 8-11, 2027 Charlotte, North Carolina",
+        "Product_Code": "CCPB1 04.08-11.27 CHA",
+        "Internal_ID": 26828,
+        "Product_Active": true,
+        "Description": "Hospital trials have demonstrated that applying the principles of CranioSacral Therapy (CST) may help improve the process of procreation, from people just starting to consider pregnancy to the successful birth of a child.  By learning CST, you'll be helping people through their pregnancy and helping to give babies the best possible opportunity to begin their lives free of restriction.",
+        "Start_Date": "2027-04-08",
+        "End_Date": "2027-04-11",
+        "Class_Type1": "7422881000003678465"
+      }
+    ],
+    "Accounts": {
+      "Layout": {
+        "id": "7422881000000091029"
+      },
+      "Account_Name": "432171 Shoshanah Blaiss",
+      "Net_Suite_ID": "909082",
+      "Internal_ID": "909082",
+      "NS_Internal_ID": "909082",
+      "Customer_ID": "432171",
+      "Type": "Individual",
+      "Therapist_Level": "Licensed Therapist / Student",
+      "Status2": "Closed Won",
+      "First_Name": "Shoshanah",
+      "Books_Last_Name": "Blaiss",
+      "Nickname": "Shoshanah",
+      "Email": "hello@binahbirth.com",
+      "Phone": "678-362-7074",
+      "Show_Netsuite": true,
+      "Qualified_to_TA": [
+        "7422881000003678431"
+      ],
+      "Address_information": [
+        {
+          "Billing_Address_1": "4395 Windsong Ct SW",
+          "Billing_City": "Lilburn",
+          "IAHP_State_Province1": "GA",
+          "Billing_Zip": "30047",
+          "Billing_Country_Code": "US",
+          "Billing_Country": "United States",
+          "Label": "Residential"
+        }
+      ],
+      "License_Information": [
+        {
+          "State": "GA",
+          "License_Number": "RN196459",
+          "Professional_Category": "Counseling"
+        }
+      ],
+      "NS_Raw_JSON": "{\"ns_customer_id\": \"909082\", \"entityid\": \"432171\", \"customer_unmapped\": {\"alcoholrecipienttype\": \"CONSUMER\", \"altname\": \"Shoshanah Blaiss\", \"balancesearch\": 2000.0, \"clickstream\": \"Online Learning Programs and Workshops > Audio and Visual - Online Videos > Online Learning Programs and Workshops > Seminar Locator > CS1 12.04-07.25 ORL\", \"consolbalancesearch\": 2000.0, \"consoldaysoverduesearch\": 392, \"consoldepositbalancesearch\": 0.0, \"consoloverduebalancesearch\": 2000.0, \"consolunbilledorderssearch\": 0.0, \"creditholdoverride\": \"AUTO\", \"currency\": 1, \"custentity1\": \"F\", \"custentity_2663_customer_refund\": \"F\", \"custentity_2663_direct_debit\": \"F\", \"custentity_authored_articles\": \"F\", \"custentity_authored_book\": \"F\", \"custentity_bad_address\": \"F\", \"custentity_bad_email_address\": \"F\", \"custentity_bi_opt_out_upledger_only\": \"F\", \"custentity_birthday_acknowledgment\": \"F\", \"custentity_can_teach_30\": \"F\", \"custentity_course_available\": \"4, 5, 6, 10, 25, 26, 27, 29, 46, 48, 50, 54, 63, 64, 69, 71, 78, 84, 85, 88, 140, 146, 193, 196, 206, 207, 208, 209, 210, 270, 290, 291, 292, 293, 296, 311, 319, 335, 349, 350, 357, 371, 386, 387, 399, 406, 457, 464, 471, 483, 484, 488, 498, 507, 508, 523, 535, 542, 547, 548, 569, 574, 599\", \"custentity_course_prospect\": \"6, 10, 26, 27, 29, 46, 48, 50, 54, 63, 64, 69, 71, 78, 84, 85, 88, 140, 146, 193, 196, 206, 207, 208, 209, 210, 270, 290, 291, 292, 293, 296, 311, 319, 335, 349, 350, 357, 371, 386, 387, 399, 406, 457, 464, 471, 483, 484, 488, 498, 507, 508, 523, 535, 542, 548, 569, 574, 599\", \"custentity_cs_certified_by_satellite\": \"F\", \"custentity_developed_bi_curric\": \"F\", \"custentity_free_ns1_drawing_entry\": \"F\", \"custentity_free_vm1_drawing_entry\": \"F\", \"custentity_iahe_iahp_auto_renew\": \"F\", \"custentity_is_customer_therapist\": 1, \"custentity_lccho_handson_passed\": \"F\", \"custentity_me_sc_surcharge_exempted\": \"F\", \"custentity_medallion_expiry_date\": \"2026-11-24T00:00:00\", \"custentity_nickname\": \"Shoshanah\", \"custentity_no_postal_promotions\": \"F\", \"custentity_olv_cscorepak_access_date\": \"2026-02-03T00:00:00\", \"custentity_preferred_pronoun\": 1, \"custentity_professional_title\": \"CNM, IBCLC\", \"custentity_teaching_assistant\": \"4\", \"custentity_ui_opt_out_barral_only\": \"F\", \"custentity_unsubscribed_email\": \"F\", \"custentitycsm_2009_drawing\": \"F\", \"custpartnerrolesforsearch\": \"1001\", \"dateclosed\": \"2025-11-06T03:29:31\", \"dateconversion\": \"2025-11-05T19:29:31\", \"datecreated\": \"2025-11-05T03:43:04\", \"dategrosslead\": \"2025-11-04T19:43:04\", \"daysoverduesearch\": 392, \"defaultbillingaddress\": 2250316, \"defaultshippingaddress\": 2250316, \"depositbalancesearch\": 0.0, \"displaysymbol\": \"$\", \"duplicate\": \"F\", \"email\": \"hello@binahbirth.com\", \"emailpreference\": \"DEFAULT\", \"emailtransactions\": \"F\", \"entityid\": \"432171\", \"entitynumber\": 432171, \"entitystatus\": 13, \"entitytitle\": \"432171 Shoshanah Blaiss\", \"faxtransactions\": \"F\", \"firstname\": \"Shoshanah\", \"firstorderdate\": \"2025-11-05T00:00:00\", \"firstsaledate\": \"2025-11-05T00:00:00\", \"firstsaleperiod\": 327, \"firstvisit\": \"2025-11-04T03:06:03\", \"fullname\": \"432171 Shoshanah Blaiss\", \"giveaccess\": \"T\", \"globalsubscriptionstatus\": 1, \"id\": 909082, \"isbudgetapproved\": \"F\", \"isexplicitconversion\": \"F\", \"isinactive\": \"F\", \"isjob\": \"F\", \"isperson\": \"T\", \"lastmodifieddate\": \"2026-12-01T17:02:51\", \"lastname\": \"Blaiss\", \"lastorderdate\": \"2026-07-25T00:00:00\", \"lastpagevisited\": \"Seminar Locator\", \"lastsaledate\": \"2026-07-27T00:00:00\", \"lastsaleperiod\": 339, \"lastvisit\": \"2025-12-07T16:58:21\", \"monthlyclosing\": 31, \"oncredithold\": \"T\", \"overduebalancesearch\": 2000.0, \"overridecurrencyformat\": \"F\", \"phone\": \"678-362-7074\", \"printtransactions\": \"F\", \"probability\": 1.0, \"receivablesaccount\": -10, \"referrer\": \"https://www.upledger.com/\", \"searchstage\": \"Customer\", \"shipcomplete\": \"F\", \"shippingcarrier\": \"nonups\", \"shippingitem\": 171, \"sourcewebsite\": 1, \"stage\": \"CUSTOMER\", \"startdate\": \"2026-09-18T00:00:00\", \"subsidiary\": 1, \"symbolplacement\": 1, \"taxable\": \"T\", \"taxexempt\": \"F\", \"taxrounding\": \"OFF\", \"thirdpartycountry\": \"US\", \"toplevelparent\": 909082, \"unbilledorderssearch\": 0.0, \"unsubscribe\": \"F\", \"visits\": 14, \"weblead\": \"T\"}, \"subscriptions\": [{\"entity\": 909082, \"lastmodifieddate\": \"2025-11-05T03:43:05\", \"subscribed\": \"T\", \"subscription\": 2}, {\"entity\": 909082, \"lastmodifieddate\": \"2025-11-05T03:43:05\", \"subscribed\": \"T\", \"subscription\": 4}, {\"entity\": 909082, \"lastmodifieddate\": \"2025-11-05T03:43:05\", \"subscribed\": \"T\", \"subscription\": 5}, {\"entity\": 909082, \"subscribed\": \"T\", \"subscription\": 1}, {\"entity\": 909082, \"subscribed\": \"F\", \"subscription\": 3}], \"map_course_available_ids\": [4, 5, 6, 10, 25, 26, 27, 29, 46, 48, 50, 54, 63, 64, 69, 71, 78, 84, 85, 88, 140, 146, 193, 196, 206, 207, 208, 209, 210, 270, 290, 291, 292, 293, 296, 311, 319, 335, 349, 350, 357, 371, 386, 387, 399, 406, 457, 464, 471, 483, 484, 488, 498, 507, 508, 523, 535, 542, 547, 548, 569, 574, 599], \"map_course_prospect_ids\": [6, 10, 26, 27, 29, 46, 48, 50, 54, 63, 64, 69, 71, 78, 84, 85, 88, 140, 146, 193, 196, 206, 207, 208, 209, 210, 270, 290, 291, 292, 293, 296, 311, 319, 335, 349, 350, 357, 371, 386, 387, 399, 406, 457, 464, 471, 483, 484, 488, 498, 507, 508, 523, 535, 542, 548, 569, 574, 599]}",
+      "Billing_Address_1": "4395 Windsong Ct SW",
+      "Billing_City1": "Lilburn",
+      "Billing_State_Province1": "GA",
+      "Billing_Zip2": "30047",
+      "Country": "United States",
+      "Shipping_Address1": "4395 Windsong Ct SW",
+      "Shipping_City1": "Lilburn",
+      "Shipping_State_Province": "GA",
+      "Shipping_Zip": "30047",
+      "Shipping_Country1": "United States"
+    },
+    "Sales_Orders": [
+      {
+        "Subject": "432171 - SO #135927",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "NetSuite_ID": "7571302",
+        "Migrated_From_NetSuite": true,
+        "Status": "Delivered",
+        "Due_Date": "2026-07-25",
+        "Description": "FS Req Met",
+        "Ordered_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_908",
+            "Quantity": 1.0,
+            "List_Price": 394.0
+          },
+          {
+            "Product_Name": "7422881000007067379",
+            "Quantity": 1.0,
+            "List_Price": 20.0
+          }
+        ],
+        "NS_Internal_ID": "7571302"
+      },
+      {
+        "Subject": "432171 - SO #133723",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "NetSuite_ID": "7439102",
+        "Migrated_From_NetSuite": true,
+        "Status": "Delivered",
+        "Due_Date": "2026-03-31",
+        "Description": "Free Media Mail Shipping",
+        "Ordered_Items": [
+          {
+            "Product_Name": "7422881000007055581",
+            "Quantity": 1.0,
+            "List_Price": 44.57
+          }
+        ],
+        "NS_Internal_ID": "7439102"
+      },
+      {
+        "Subject": "432171 - SO #131297",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "NetSuite_ID": "7318493",
+        "Migrated_From_NetSuite": true,
+        "Status": "Delivered",
+        "Due_Date": "2025-12-09",
+        "Ordered_Items": [
+          {
+            "Product_Name": "7422881000007055578",
+            "Quantity": 1.0,
+            "List_Price": 18.95
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_9745",
+            "Quantity": 1.0,
+            "List_Price": 87.5
+          },
+          {
+            "Product_Name": "7422881000007055579",
+            "Quantity": 1.0,
+            "List_Price": 21.95
+          }
+        ],
+        "NS_Internal_ID": "7318493"
+      },
+      {
+        "Subject": "432171 - SO #130559",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "NetSuite_ID": "7282345",
+        "Migrated_From_NetSuite": true,
+        "Status": "Delivered",
+        "Due_Date": "2025-11-05",
+        "Description": "729-130559",
+        "Ordered_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_925",
+            "Quantity": 1.0,
+            "List_Price": 120.0
+          },
+          {
+            "Product_Name": "7422881000007055603",
+            "Quantity": 1.0,
+            "List_Price": 0.0
+          },
+          {
+            "Product_Name": "7422881000007055573",
+            "Quantity": 1.0,
+            "List_Price": 0.0
+          },
+          {
+            "Product_Name": "7422881000007055597",
+            "Quantity": 1.0,
+            "List_Price": 0.0
+          },
+          {
+            "Product_Name": "7422881000007055580",
+            "Quantity": 1.0,
+            "List_Price": 0.0
+          }
+        ],
+        "NS_Internal_ID": "7282345"
+      }
+    ],
+    "Invoices": [
+      {
+        "Subject": "432171 - Estimate #96398",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Void",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-09-18",
+        "Due_Date": "2028-09-07",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7635640",
+        "Description": "NetSuite Estimate #96398 (ID 7635640, Status V) | VOID",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_26099",
+            "List_Price": 0.0,
+            "Description": "Few systems have as much impact on the human body as the craniosacral system. It protects and nourishes the brain and spinal cord - and affects nearly every aspect of central nervous system performance.  That's why CranioSacral Therapy is so critical to your healthcare practice. Developed after years of university research and testing, it allows you to release fascial restrictions anywhere on the body that may be impinging the craniosacral system and every other system it interacts with.  In this workshop you'll learn gentle techniques to normalize the craniosacral system and allow the body to self-correct. By unraveling pain and dysfunction at the source, you'll naturally help eliminate stress, strengthen resistance to disease, and enhance health in every dimension.",
+            "Seminar_Class_Code": "CS1"
+          }
+        ],
+        "NS_Internal_ID": "7635640"
+      },
+      {
+        "Subject": "432171 - Estimate #96397",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Created",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-09-18",
+        "Due_Date": "2028-09-07",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7635639",
+        "Description": "NetSuite Estimate #96397 (ID 7635639, Status A) | | CS1 12.17-20.26 ORL |",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_23726",
+            "List_Price": 0.0,
+            "Description": "Few systems have as much impact on the human body as the craniosacral system. It protects and nourishes the brain and spinal cord - and affects nearly every aspect of central nervous system performance.  That's why CranioSacral Therapy is so critical to your healthcare practice. Developed after years of university research and testing, it allows you to release fascial restrictions anywhere on the body that may be impinging the craniosacral system and every other system it interacts with.  In this workshop you'll learn gentle techniques to normalize the craniosacral system and allow the body to self-correct. By unraveling pain and dysfunction at the source, you'll naturally help eliminate stress, strengthen resistance to disease, and enhance health in every dimension.",
+            "Seminar_Class_Code": "CS1"
+          }
+        ],
+        "NS_Internal_ID": "7635639"
+      },
+      {
+        "Subject": "432171 - Estimate #96396",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Created",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-09-18",
+        "Due_Date": "2028-09-07",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7635638",
+        "Description": "NetSuite Estimate #96396 (ID 7635638, Status B) | | CS1 12.03-06.26 ATL |",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_23729",
+            "List_Price": 0.0,
+            "Description": "Few systems have as much impact on the human body as the craniosacral system. It protects and nourishes the brain and spinal cord - and affects nearly every aspect of central nervous system performance.  That's why CranioSacral Therapy is so critical to your healthcare practice. Developed after years of university research and testing, it allows you to release fascial restrictions anywhere on the body that may be impinging the craniosacral system and every other system it interacts with.  In this workshop you'll learn gentle techniques to normalize the craniosacral system and allow the body to self-correct. By unraveling pain and dysfunction at the source, you'll naturally help eliminate stress, strengthen resistance to disease, and enhance health in every dimension.",
+            "Seminar_Class_Code": "CS1"
+          }
+        ],
+        "NS_Internal_ID": "7635638"
+      },
+      {
+        "Subject": "432171 - CashSale #228480",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-07-27",
+        "Due_Date": "2026-07-27",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7573017",
+        "Description": "NetSuite CashSale #228480 (ID 7573017, Status C) | FS Req Met",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_908",
+            "List_Price": 394.0,
+            "Description": "PLASTIC SKULL - Didactic Adult Human Skull, Magnetic, 22 part"
+          },
+          {
+            "Product_Name": "7422881000007067379",
+            "List_Price": 20.0,
+            "Description": "Added 12.05.16.  1 item from book table at seminars for Medallion Members."
+          }
+        ],
+        "NS_Internal_ID": "7573017"
+      },
+      {
+        "Subject": "432171 - ItemShip #107239",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Delivered",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-07-27",
+        "Due_Date": "2026-07-27",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7572954",
+        "Description": "NetSuite ItemShip #107239 (ID 7572954, Status C)",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_908",
+            "List_Price": 0.0,
+            "Description": "Didactic Adult Human Skull - 22 Part"
+          }
+        ],
+        "NS_Internal_ID": "7572954"
+      },
+      {
+        "Subject": "432171 - CustInvc #713626",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-07-25",
+        "Due_Date": "2027-03-09",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7571304",
+        "Description": "NetSuite CustInvc #713626 (ID 7571304, Status B) | | CCPB1 04.08-11.27 CHA |",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_26828",
+            "List_Price": 695.0,
+            "Description": "Hospital trials have demonstrated that applying the principles of CranioSacral Therapy (CST) may help improve the process of procreation, from people just starting to consider pregnancy to the successful birth of a child.  By learning CST, you'll be helping people through their pregnancy and helping to give babies the best possible opportunity to begin their lives free of restriction.",
+            "Seminar_Class_Code": "CCPB1"
+          }
+        ],
+        "NS_Internal_ID": "7571304"
+      },
+      {
+        "Subject": "432171 - CashSale #228424",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-07-25",
+        "Due_Date": "2026-07-25",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7571303",
+        "Description": "NetSuite CashSale #228424 (ID 7571303, Status C)",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_14222",
+            "List_Price": 22.99,
+            "Description": "BOOK - The Body Heals Itself"
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_1483",
+            "List_Price": 29.95,
+            "Description": "BOOK - The Body Alchemy of Psychodrama"
+          }
+        ],
+        "NS_Internal_ID": "7571303"
+      },
+      {
+        "Subject": "432171 - CustInvc #702173",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-04-02",
+        "Due_Date": "2026-06-23",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7442371",
+        "Description": "NetSuite CustInvc #702173 (ID 7442371, Status B) | | SER1 07.23-26.26 RAL |",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "7422881000007055425",
+            "List_Price": 0.0,
+            "Description": "SER is a therapeutic process that uses and expands on the principles of CranioSacral Therapy to help rid the mind and body of the residual effects of trauma. SER1 offers applications designed to enhance results using CST and other complementary therapies. You will learn about the physiological mechanism of disease and will participate in hands-on training to facilitate the SomatoEmotional Release process.  By the end of the course, you should be able to dissipate residual effects of past trauma and negative emotional experiences from the body and mind of your patients/clients.",
+            "Seminar_Class_Code": "SER1"
+          }
+        ],
+        "NS_Internal_ID": "7442371"
+      },
+      {
+        "Subject": "432171 - CashSale #224717",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-03-31",
+        "Due_Date": "2026-03-31",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7439431",
+        "Description": "NetSuite CashSale #224717 (ID 7439431, Status C) | Free Media Mail Shipping",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "7422881000007055581",
+            "List_Price": 44.57,
+            "Description": "BOOK - Inner Power of Stillness"
+          }
+        ],
+        "NS_Internal_ID": "7439431"
+      },
+      {
+        "Subject": "432171 - ItemShip #105952",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Delivered",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-03-31",
+        "Due_Date": "2026-03-31",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7439383",
+        "Description": "NetSuite ItemShip #105952 (ID 7439383, Status C)",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "7422881000007055581",
+            "List_Price": 0.0,
+            "Description": "Inner Power of Stillness"
+          }
+        ],
+        "NS_Internal_ID": "7439383"
+      },
+      {
+        "Subject": "432171 - CashSale #224699",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-03-31",
+        "Due_Date": "2026-03-31",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7439103",
+        "Description": "NetSuite CashSale #224699 (ID 7439103, Status C) | Products Purchased at Class",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_455",
+            "List_Price": 49.95,
+            "Description": "BOOK - A Brain is Born"
+          },
+          {
+            "Product_Name": "7422881000007055570",
+            "List_Price": 52.0,
+            "Description": "PLASTIC BONE MODEL - Plastic Intracranial Membrane Model"
+          },
+          {
+            "Product_Name": "7422881000007067379",
+            "List_Price": 20.0,
+            "Description": "Added 12.05.16.  1 item from book table at seminars for Medallion Members."
+          },
+          {
+            "Product_Name": "7422881000007055618",
+            "List_Price": 36.0,
+            "Description": "SELF-HELP DEVICE - Foam Sacro Wedgy - Female"
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_21781",
+            "List_Price": 19.99,
+            "Description": "BOOK - Overcoming Chronic Digestive Conditions"
+          }
+        ],
+        "NS_Internal_ID": "7439103"
+      },
+      {
+        "Subject": "432171 - CustInvc #697356",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2026-02-03",
+        "Due_Date": "2026-02-03",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7378909",
+        "Description": "NetSuite CustInvc #697356 (ID 7378909, Status B) | OLV-CS-SELF | CS Core-Pak",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_18262",
+            "List_Price": 0.0,
+            "Description": "Online Video-for your computer or digital device - Self-Care: A CranioSacral Perspective - This innovative Self-Care Series was conceived by Mariann Sisco PT, CST-D who gathered the expertise of fellow instructors into a holistic presentation that will allow practitioners to embody more deeply our connection to our Inner Wisdom. Our embodied connection facilitates the discovery of that same relationship in our clients."
+          }
+        ],
+        "NS_Internal_ID": "7378909"
+      },
+      {
+        "Subject": "432171 - ItemShip #104350",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Delivered",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-12-11",
+        "Due_Date": "2025-12-11",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7321317",
+        "Description": "NetSuite ItemShip #104350 (ID 7321317, Status C)",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "7422881000007055578",
+            "List_Price": 0.0,
+            "Description": "The Endless Web"
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_9745",
+            "List_Price": 0.0,
+            "Description": "Architecture of Human Living Fascia"
+          },
+          {
+            "Product_Name": "7422881000007055579",
+            "List_Price": 0.0,
+            "Description": "I Can Show You I Care"
+          }
+        ],
+        "NS_Internal_ID": "7321317"
+      },
+      {
+        "Subject": "432171 - CustCred #9746",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-12-11",
+        "Due_Date": "2025-12-11",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7320720",
+        "Description": "NetSuite CustCred #9746 (ID 7320720, Status B) | CREDIT - Overcharge on CS#221238, forgot IAHP discount",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_583",
+            "List_Price": 17.5,
+            "Description": "CREDIT - Overcharge on CS#221238, forgot IAHP discount"
+          }
+        ],
+        "NS_Internal_ID": "7320720"
+      },
+      {
+        "Subject": "432171 - CashSale #221238",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-12-10",
+        "Due_Date": "2025-12-10",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7319538",
+        "Description": "NetSuite CashSale #221238 (ID 7319538, Status C)",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "7422881000007055578",
+            "List_Price": 18.95,
+            "Description": "BOOK - The Endless Web"
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_9745",
+            "List_Price": 87.5,
+            "Description": "BOOK - Architecture of Human Living Fascia"
+          },
+          {
+            "Product_Name": "7422881000007055579",
+            "List_Price": 21.95,
+            "Description": "BOOK - I Can Show You I Care"
+          }
+        ],
+        "NS_Internal_ID": "7319538"
+      },
+      {
+        "Subject": "432171 - CustInvc #692278",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-12-09",
+        "Due_Date": "2026-02-27",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7318814",
+        "Description": "NetSuite CustInvc #692278 (ID 7318814, Status B) | | CS2 03.29-04.01.26 ASHE |",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_23851",
+            "List_Price": 95.4,
+            "Description": "CS2 studies cranial-base dysfunctions as diagnosed and treated by Dr. William Sutherland, the \"father of cranial osteopathy. The course material and hands-on sessions will focus on cranial base dysfunctions, the masticatory system-hard palate, mandible and temporomandibular joint; whole body evaluation; and the energy cyst with regional unwinding.  An introduction to SomatoEmotional Release will also be presented.",
+            "Seminar_Class_Code": "CS2"
+          }
+        ],
+        "NS_Internal_ID": "7318814"
+      },
+      {
+        "Subject": "432171 - CashSale #221200",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-12-09",
+        "Due_Date": "2025-12-09",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7318502",
+        "Description": "NetSuite CashSale #221200 (ID 7318502, Status C)",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "7422881000007055592",
+            "List_Price": 29.95,
+            "Description": "TRIFOLD REFERENCE CHART - Avenue of Expression Trifold Reference Chart"
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_8914",
+            "List_Price": 18.0,
+            "Description": "BOOK - An Answer to Your Pain"
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_439",
+            "List_Price": 17.5,
+            "Description": "BOOK - Working Wonders: Changing Lives with CranioSacral Therapy"
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_16800",
+            "List_Price": 145.0,
+            "Description": "Continue your CST study with this kit - includes CranioSacral Therapy II text book, SomatoEmotional Release text book and theTMJ Evaluation and Treatment Plan Pocket Guide."
+          },
+          {
+            "Product_Name": "7422881000007055574",
+            "List_Price": 0.0,
+            "Description": "BOOK - Craniosacral Therapy II: Beyond the Dura"
+          },
+          {
+            "Product_Name": "DRYRUN_PROD_111",
+            "List_Price": 0.0,
+            "Description": "BOOK - SomatoEmotional Release and Beyond"
+          },
+          {
+            "Product_Name": "7422881000007055598",
+            "List_Price": 0.0,
+            "Description": "GUIDE BOOK - TMJ Evaluation and Treatment Plan Pocket Guide Book"
+          }
+        ],
+        "NS_Internal_ID": "7318502"
+      },
+      {
+        "Subject": "432171 - CustInvc #690828",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-11-24",
+        "Due_Date": "2025-11-24",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7303930",
+        "Description": "NetSuite CustInvc #690828 (ID 7303930, Status B) | | IAHP Starter Kit Member |",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "7422881000007067412",
+            "List_Price": 0.0,
+            "Description": "One year Medallion Membership in the International Association of Healthcare Practitioners (IAHP), included in a starter kit."
+          }
+        ],
+        "NS_Internal_ID": "7303930"
+      },
+      {
+        "Subject": "432171 - CashSale #219859",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-11-06",
+        "Due_Date": "2025-11-06",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7283491",
+        "Description": "NetSuite CashSale #219859 (ID 7283491, Status C) | 729-130559",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_925",
+            "List_Price": 120.0,
+            "Description": "Get started with CST with this basic starter kit which includes: \r\nCranioSacral Therapy (CSI text book), \r\nYour Inner Physician and You, \r\n10-Step Protocol Mini Chart, \r\n10-Step Protocol Poster and \r\na 1-Year IAHP Medallion Membership."
+          },
+          {
+            "Product_Name": "7422881000007055603",
+            "List_Price": 0.0,
+            "Description": "WALL CHART - CST 10-Step Protocol Wall Chart"
+          },
+          {
+            "Product_Name": "7422881000007055573",
+            "List_Price": 0.0,
+            "Description": "BOOK - Craniosacral Therapy"
+          },
+          {
+            "Product_Name": "7422881000007055597",
+            "List_Price": 0.0,
+            "Description": "MINI CHART - CST 10-Step Protocol Mini Poster"
+          },
+          {
+            "Product_Name": "7422881000007055580",
+            "List_Price": 0.0,
+            "Description": "BOOK - Your Inner Physician and You"
+          }
+        ],
+        "NS_Internal_ID": "7283491"
+      },
+      {
+        "Subject": "432171 - ItemShip #103866",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Delivered",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-11-06",
+        "Due_Date": "2025-11-06",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7283146",
+        "Description": "NetSuite ItemShip #103866 (ID 7283146, Status C)",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_925",
+            "List_Price": 0.0,
+            "Description": "Starter Kit - CS1"
+          },
+          {
+            "Product_Name": "7422881000007055603",
+            "List_Price": 0.0,
+            "Description": "CST 10-Step Protocol Wall Chart"
+          },
+          {
+            "Product_Name": "7422881000007055573",
+            "List_Price": 0.0,
+            "Description": "Craniosacral Therapy"
+          },
+          {
+            "Product_Name": "7422881000007055597",
+            "List_Price": 0.0,
+            "Description": "CST 10-Step Protocol Mini Poster"
+          },
+          {
+            "Product_Name": "7422881000007055580",
+            "List_Price": 0.0,
+            "Description": "Your Inner Physician and You"
+          }
+        ],
+        "NS_Internal_ID": "7283146"
+      },
+      {
+        "Subject": "432171 - CustInvc #688543",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Fully Paid",
+        "Invoice_Date": "2025-11-05",
+        "Due_Date": "2025-11-05",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7282347",
+        "Description": "NetSuite CustInvc #688543 (ID 7282347, Status B) | | CS1 12.04-07.25 ORL |",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "DRYRUN_PROD_22158",
+            "List_Price": 0.0,
+            "Description": "Few systems have as much impact on the human body as the craniosacral system. It protects and nourishes the brain and spinal cord - and affects nearly every aspect of central nervous system performance.  That's why CranioSacral Therapy is so critical to your healthcare practice. Developed after years of university research and testing, it allows you to release fascial restrictions anywhere on the body that may be impinging the craniosacral system and every other system it interacts with.  In this workshop you'll learn gentle techniques to normalize the craniosacral system and allow the body to self-correct. By unraveling pain and dysfunction at the source, you'll naturally help eliminate stress, strengthen resistance to disease, and enhance health in every dimension.",
+            "Seminar_Class_Code": "CS1"
+          }
+        ],
+        "NS_Internal_ID": "7282347"
+      },
+      {
+        "Subject": "432171 - CustInvc #688542",
+        "Account_Name": "DRYRUN_ACCT_909082",
+        "Status": "Completed",
+        "Payment_Status": "Partially Paid",
+        "Invoice_Date": "2025-11-05",
+        "Due_Date": "2025-11-05",
+        "How_Did_You_Hear_About_Us": "NetSuite Migration",
+        "Books_Invoice_ID": "NS-7282346",
+        "Description": "NetSuite CustInvc #688542 (ID 7282346, Status A) | | Core-Pak: CranioSacral Therapy |",
+        "Invoiced_Items": [
+          {
+            "Product_Name": "7422881000007061478",
+            "List_Price": 3300.0,
+            "Description": "Core-Pak: This is a seminar series package that offers you a substantial discount for United States/Canada* seminars.   \n\nThe standard tuition for the CranioSacral Therapy series that includes CS1, CS2, SER1, SER2, Online Video-Upledger-Self-Care: A CranioSacral Perspective, and CS Techniques Certification (CST-T) is:\nCS1 $795\nCS2 $995\nSER1 $995\nSER2 $995\nSelf-Care OLV $450\nCST-T Certification $500\nStandard Total: $4730\n\nThrough the Core-Pak Program you will enjoy a savings on the tuition for this series for United States/Canada* Seminars.\n\nCore-Pak Total for CS1 - SER2,  Self-Care OLV and CST-T: $3300\nSavings: $1430!\n\nCall us at 561.622.4334 ext. 2 or email us at iahe@iahe.com to register and arrange your simple payment plan of $100 per month. Your payment will be processed each month on your credit card. You may select the seminar dates and locations as it suits your schedule.\n\n*This program is available for United States/Canada courses only, and excludes classes in Puerto Rico and in-house locations.\n\n**Tuition rates may be subject to local/state taxes and/or city/country surcharges."
+          }
+        ],
+        "NS_Internal_ID": "7282346"
+      }
+    ],
+    "Classes_Taken": [
+      {
+        "Name": "432171 - SER1 Completed",
+        "Customer": "DRYRUN_ACCT_909082",
+        "Class": "7422881000007055425",
+        "Class_Code": "7422881000003678199",
+        "Registered_Class": "DRYRUN_INV_7442371",
+        "Registration_Date": "2026-04-02",
+        "Completed_Date": "2026-07-26",
+        "Status": "Completed",
+        "Internal_ID": "24903",
+        "NetSuite_ID": "7442371-24903"
+      },
+      {
+        "Name": "432171 - CS2 Completed",
+        "Customer": "DRYRUN_ACCT_909082",
+        "Class": "DRYRUN_PROD_23851",
+        "Class_Code": "7422881000003678427",
+        "Registered_Class": "DRYRUN_INV_7318814",
+        "Registration_Date": "2025-12-09",
+        "Completed_Date": "2026-04-01",
+        "Status": "Completed",
+        "Internal_ID": "23851",
+        "NetSuite_ID": "7318814-23851"
+      },
+      {
+        "Name": "432171 - CS1 Completed",
+        "Customer": "DRYRUN_ACCT_909082",
+        "Class": "DRYRUN_PROD_22158",
+        "Class_Code": "7422881000003678431",
+        "Registered_Class": "DRYRUN_INV_7282347",
+        "Registration_Date": "2025-11-05",
+        "Completed_Date": "2025-12-07",
+        "Status": "Completed",
+        "Internal_ID": "22158",
+        "NetSuite_ID": "7282347-22158"
+      }
+    ],
+    "Future_Class_Registration": [
+      {
+        "Name": "432171 - CCPB1 2027-04-08",
+        "People": "DRYRUN_ACCT_909082",
+        "Class": "DRYRUN_PROD_26828",
+        "Class_Code": "7422881000003678465",
+        "Class_Start_Date": "2027-04-08",
+        "Registration_Date": "2026-07-25",
+        "Invoice": "DRYRUN_INV_7571304"
+      }
+    ],
+    "Notes": [
+      {
+        "_ns_note_id": 309918,
+        "Note_Title": "Refund Completed",
+        "Note_Content": "Completed $17.50 for Overcharge on Product @ Class to cc#1008\n\n---\nAuthor: Tara Keller | Date: 2025-12-11 | Type: Refund Related\n[NS_Note_ID:309918]"
+      },
+      {
+        "_ns_note_id": 312075,
+        "Note_Title": "wl opening - CS2 3/29/26 ASHE",
+        "Note_Content": "emd and lm\n\n---\nAuthor: Michele L Metzger | Date: 2026-01-13 | Type: None\n[NS_Note_ID:312075]"
+      },
+      {
+        "_ns_note_id": 313548,
+        "Note_Title": "Granted access to OLV-CS-SELF in Sprout",
+        "Note_Content": "Granted access to OLV-CS-SELF in Sprout\n\n---\nAuthor: Debra Silverman | Date: 2026-02-03 | Type: None\n[NS_Note_ID:313548]"
+      },
+      {
+        "_ns_note_id": 330078,
+        "Note_Title": "iahp",
+        "Note_Content": "emailed time to renew\n\n---\nAuthor: Tammie L Nemets | Date: 2026-10-24 | Type: None\n[NS_Note_ID:330078]"
+      }
+    ],
+    "Triggered_Emails": [
+      {
+        "Name": "432171 - Upledger Seminar Registration | CCPB1 04.08-11.27 CHA |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-11-30",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Registration | CCPB1 04.08-11.27 CHA |",
+        "NS_Internal_ID": "20459320"
+      },
+      {
+        "Name": "432171 - IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.03-06.26 ATL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-11-15",
+        "Status": "Sent",
+        "Template": "IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.03-06.26 ATL |",
+        "NS_Internal_ID": "20390463"
+      },
+      {
+        "Name": "432171 - Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.03-06.26 ATL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-11-13",
+        "Status": "Sent",
+        "Template": "Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.03-06.26 ATL |",
+        "NS_Internal_ID": "20382745"
+      },
+      {
+        "Name": "432171 - Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.03-06.26 ATL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-11-12",
+        "Status": "Sent",
+        "Template": "Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.03-06.26 ATL |",
+        "NS_Internal_ID": "20373776"
+      },
+      {
+        "Name": "432171 - IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.03-06.26 ATL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-11-12",
+        "Status": "Sent",
+        "Template": "IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.03-06.26 ATL |",
+        "NS_Internal_ID": "20370983"
+      },
+      {
+        "Name": "432171 - Upledger Staff Registration and Details | CS1 12.03-06.26 ATL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-11-04",
+        "Status": "Sent",
+        "Template": "Upledger Staff Registration and Details | CS1 12.03-06.26 ATL |",
+        "NS_Internal_ID": "20342790"
+      },
+      {
+        "Name": "432171 - Re: TA Waitlist Opening - CS1 12.03.26 Atlanta",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-11-04",
+        "Status": "Sent",
+        "Template": "Re: TA Waitlist Opening - CS1 12.03.26 Atlanta",
+        "NS_Internal_ID": "20342587"
+      },
+      {
+        "Name": "432171 - TA Waitlist Opening - CS1 12.03.26 Atlanta",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-11-03",
+        "Status": "Sent",
+        "Template": "TA Waitlist Opening - CS1 12.03.26 Atlanta",
+        "NS_Internal_ID": "20340759"
+      },
+      {
+        "Name": "432171 - IAHP Membership Expiration Reminder",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-10-25",
+        "Status": "Sent",
+        "Template": "IAHP Membership Expiration Reminder",
+        "NS_Internal_ID": "20279175"
+      },
+      {
+        "Name": "432171 - SER1 Q&A Recording from Upledger Institute | SER1 07.23-26.26 RAL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-09-25",
+        "Status": "Sent",
+        "Template": "SER1 Q&A Recording from Upledger Institute | SER1 07.23-26.26 RAL |",
+        "NS_Internal_ID": "20134920"
+      },
+      {
+        "Name": "432171 - Re: Upledger Institute Staff Registration | CS1 02.18-21.27 CHAT |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-09-19",
+        "Status": "Sent",
+        "Template": "Re: Upledger Institute Staff Registration | CS1 02.18-21.27 CHAT |",
+        "NS_Internal_ID": "20108135"
+      },
+      {
+        "Name": "432171 - Upledger Institute Staff Registration | CS1 02.18-21.27 CHAT |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-09-18",
+        "Status": "Sent",
+        "Template": "Upledger Institute Staff Registration | CS1 02.18-21.27 CHAT |",
+        "NS_Internal_ID": "20104301"
+      },
+      {
+        "Name": "432171 - UII Staff WAITLIST Registration | CS1 12.17-20.26 ORL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-09-18",
+        "Status": "Sent",
+        "Template": "UII Staff WAITLIST Registration | CS1 12.17-20.26 ORL |",
+        "NS_Internal_ID": "20104300"
+      },
+      {
+        "Name": "432171 - UII Staff WAITLIST Registration | CS1 12.03-06.26 ATL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-09-18",
+        "Status": "Sent",
+        "Template": "UII Staff WAITLIST Registration | CS1 12.03-06.26 ATL |",
+        "NS_Internal_ID": "20104299"
+      },
+      {
+        "Name": "432171 - CS1 Teaching Assistant",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-09-18",
+        "Status": "Sent",
+        "Template": "CS1 Teaching Assistant",
+        "NS_Internal_ID": "20104298"
+      },
+      {
+        "Name": "432171 - Thank You from The Upledger Institute | SER1 07.23-26.26 RAL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-08-05",
+        "Status": "Sent",
+        "Template": "Thank You from The Upledger Institute | SER1 07.23-26.26 RAL |",
+        "NS_Internal_ID": "19871906"
+      },
+      {
+        "Name": "432171 - Your order no. 135927 has been fulfilled",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-07-27",
+        "Status": "Sent",
+        "Template": "Your order no. 135927 has been fulfilled",
+        "NS_Internal_ID": "19833456"
+      },
+      {
+        "Name": "432171 - Upledger Seminar Registration | CCPB1 02.18-21.27 CHA |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-07-25",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Registration | CCPB1 02.18-21.27 CHA |",
+        "NS_Internal_ID": "19825803"
+      },
+      {
+        "Name": "432171 - Upledger Seminar Reservation Reminder/Details  | SER1 07.23-26.26 RAL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-07-04",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Reservation Reminder/Details  | SER1 07.23-26.26 RAL |",
+        "NS_Internal_ID": "19735609"
+      },
+      {
+        "Name": "432171 - Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | SER1 07.23-26.26 RAL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-07-02",
+        "Status": "Sent",
+        "Template": "Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | SER1 07.23-26.26 RAL |",
+        "NS_Internal_ID": "19730449"
+      },
+      {
+        "Name": "432171 - Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | SER1 07.23-26.26 RAL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-07-02",
+        "Status": "Sent",
+        "Template": "Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | SER1 07.23-26.26 RAL |",
+        "NS_Internal_ID": "19729732"
+      },
+      {
+        "Name": "432171 - IAHE Seminar - URGENT -1 Question - REPLY NEEDED | SER1 07.23-26.26 RAL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-07-02",
+        "Status": "Sent",
+        "Template": "IAHE Seminar - URGENT -1 Question - REPLY NEEDED | SER1 07.23-26.26 RAL |",
+        "NS_Internal_ID": "19729002"
+      },
+      {
+        "Name": "432171 - Ready for Upledger SER1  \u2013 PRACTICE, PRACTICE, PRACTICE",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-06-22",
+        "Status": "Sent",
+        "Template": "Ready for Upledger SER1  \u2013 PRACTICE, PRACTICE, PRACTICE",
+        "NS_Internal_ID": "19681318"
+      },
+      {
+        "Name": "432171 - CS2 Q&A Recording from Upledger Institute | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-06-01",
+        "Status": "Sent",
+        "Template": "CS2 Q&A Recording from Upledger Institute | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "19611780"
+      },
+      {
+        "Name": "432171 - Create Your Therapist Profile on IAHP Today",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-05-28",
+        "Status": "Sent",
+        "Template": "Create Your Therapist Profile on IAHP Today",
+        "NS_Internal_ID": "19597411"
+      },
+      {
+        "Name": "432171 - Upledger Seminar Reminder/Details | SER1 07.23-26.26 RAL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-05-24",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Reminder/Details | SER1 07.23-26.26 RAL |",
+        "NS_Internal_ID": "19582493"
+      },
+      {
+        "Name": "432171 - Thank You from The Upledger Institute | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-04-09",
+        "Status": "Sent",
+        "Template": "Thank You from The Upledger Institute | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "19371510"
+      },
+      {
+        "Name": "432171 - Upledger Seminar Registration | SER1 07.23-26.26 RAL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-04-02",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Registration | SER1 07.23-26.26 RAL |",
+        "NS_Internal_ID": "19344194"
+      },
+      {
+        "Name": "432171 - Your order no. 133723 has been fulfilled",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-03-31",
+        "Status": "Sent",
+        "Template": "Your order no. 133723 has been fulfilled",
+        "NS_Internal_ID": "19330455"
+      },
+      {
+        "Name": "432171 - Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-03-13",
+        "Status": "Sent",
+        "Template": "Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "19247409"
+      },
+      {
+        "Name": "432171 - Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-03-13",
+        "Status": "Sent",
+        "Template": "Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "19244880"
+      },
+      {
+        "Name": "432171 - IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-03-11",
+        "Status": "Sent",
+        "Template": "IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "19236079"
+      },
+      {
+        "Name": "432171 - Upledger Seminar Reservation Reminder/Details  | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-03-10",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Reservation Reminder/Details  | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "19231018"
+      },
+      {
+        "Name": "432171 - IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-03-08",
+        "Status": "Sent",
+        "Template": "IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "19220854"
+      },
+      {
+        "Name": "432171 - Ready for Upledger CS2  \u2013 Finish reading CranioSacral Therapy textbook",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-02-26",
+        "Status": "Sent",
+        "Template": "Ready for Upledger CS2  \u2013 Finish reading CranioSacral Therapy textbook",
+        "NS_Internal_ID": "19173608"
+      },
+      {
+        "Name": "432171 - Are you taking advantage of your IAHP resources?",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-02-22",
+        "Status": "Sent",
+        "Template": "Are you taking advantage of your IAHP resources?",
+        "NS_Internal_ID": "19155383"
+      },
+      {
+        "Name": "432171 - Access to your Core-Pak videos",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-02-03",
+        "Status": "Sent",
+        "Template": "Access to your Core-Pak videos",
+        "NS_Internal_ID": "19056657"
+      },
+      {
+        "Name": "432171 - Upledger Seminar Registration and Details | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2026-01-13",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Registration and Details | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "18973888"
+      },
+      {
+        "Name": "432171 - Upledger Waitlist REMINDER-Mark Your Calendar | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-12-29",
+        "Status": "Sent",
+        "Template": "Upledger Waitlist REMINDER-Mark Your Calendar | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "18898663"
+      },
+      {
+        "Name": "432171 - IAHP Medallion Member Benefits",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-12-19",
+        "Status": "Sent",
+        "Template": "IAHP Medallion Member Benefits",
+        "NS_Internal_ID": "18879303"
+      },
+      {
+        "Name": "432171 - Thank You from The Upledger Institute | CS1 12.04-07.25 ORL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-12-18",
+        "Status": "Sent",
+        "Template": "Thank You from The Upledger Institute | CS1 12.04-07.25 ORL |",
+        "NS_Internal_ID": "18872774"
+      },
+      {
+        "Name": "432171 - Your order no. 131297 has been fulfilled",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-12-11",
+        "Status": "Sent",
+        "Template": "Your order no. 131297 has been fulfilled",
+        "NS_Internal_ID": "18853616"
+      },
+      {
+        "Name": "432171 - Upledger Waitlist Registration | CS2 03.29-04.01.26 ASHE |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-12-09",
+        "Status": "Sent",
+        "Template": "Upledger Waitlist Registration | CS2 03.29-04.01.26 ASHE |",
+        "NS_Internal_ID": "18843802"
+      },
+      {
+        "Name": "432171 - International Alliance of Healthcare Educators: Invoice #692278",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-12-09",
+        "Status": "Sent",
+        "Template": "International Alliance of Healthcare Educators: Invoice #692278",
+        "NS_Internal_ID": "18843801"
+      },
+      {
+        "Name": "432171 - International Alliance of Healthcare Educators: Cash Sale #221200",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-12-09",
+        "Status": "Sent",
+        "Template": "International Alliance of Healthcare Educators: Cash Sale #221200",
+        "NS_Internal_ID": "18842723"
+      },
+      {
+        "Name": "432171 - International Alliance of Healthcare Educators: Sales Order #131297",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-12-09",
+        "Status": "Sent",
+        "Template": "International Alliance of Healthcare Educators: Sales Order #131297",
+        "NS_Internal_ID": "18842719"
+      },
+      {
+        "Name": "432171 - Upledger Seminar Reservation Reminder/Details  | CS1 12.04-07.25 ORL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-30",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Reservation Reminder/Details  | CS1 12.04-07.25 ORL |",
+        "NS_Internal_ID": "18809728"
+      },
+      {
+        "Name": "432171 - IAHP Top 5 Pointers WITH Short Tutorial Videos",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-24",
+        "Status": "Sent",
+        "Template": "IAHP Top 5 Pointers WITH Short Tutorial Videos",
+        "NS_Internal_ID": "18797312"
+      },
+      {
+        "Name": "432171 - Congratulations - IAHP - Activate Your Membership Now!",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-24",
+        "Status": "Sent",
+        "Template": "Congratulations - IAHP - Activate Your Membership Now!",
+        "NS_Internal_ID": "18797311"
+      },
+      {
+        "Name": "432171 - Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.04-07.25 ORL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-19",
+        "Status": "Sent",
+        "Template": "Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.04-07.25 ORL |",
+        "NS_Internal_ID": "18775237"
+      },
+      {
+        "Name": "432171 - Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.04-07.25 ORL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-19",
+        "Status": "Sent",
+        "Template": "Re: IAHE Seminar - URGENT -1 Question - REPLY NEEDED | CS1 12.04-07.25 ORL |",
+        "NS_Internal_ID": "18773436"
+      },
+      {
+        "Name": "432171 - IAHE Seminar - URGENT -1 Question - REPLY NEEDED |  CS1 12.04-07.25 ORL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-16",
+        "Status": "Sent",
+        "Template": "IAHE Seminar - URGENT -1 Question - REPLY NEEDED |  CS1 12.04-07.25 ORL |",
+        "NS_Internal_ID": "18753732"
+      },
+      {
+        "Name": "432171 - IAHE Seminar - URGENT -1 Question - REPLY NEEDED |  CS1 12.04-07.25 ORL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-13",
+        "Status": "Sent",
+        "Template": "IAHE Seminar - URGENT -1 Question - REPLY NEEDED |  CS1 12.04-07.25 ORL |",
+        "NS_Internal_ID": "18728736"
+      },
+      {
+        "Name": "432171 - Your order no. 729-130559 has been fulfilled",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-06",
+        "Status": "Sent",
+        "Template": "Your order no. 729-130559 has been fulfilled",
+        "NS_Internal_ID": "18700906"
+      },
+      {
+        "Name": "432171 - Upledger Seminar Registration and Details |  CS1 12.04-07.25 ORL |",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-06",
+        "Status": "Sent",
+        "Template": "Upledger Seminar Registration and Details |  CS1 12.04-07.25 ORL |",
+        "NS_Internal_ID": "18698423"
+      },
+      {
+        "Name": "432171 - Core-Pak CranioSacral Therapy Program Confirmation",
+        "People": "DRYRUN_ACCT_909082",
+        "Sent_Date": "2025-11-06",
+        "Status": "Sent",
+        "Template": "Core-Pak CranioSacral Therapy Program Confirmation",
+        "NS_Internal_ID": "18698422"
+      }
+    ]
+  }
+}

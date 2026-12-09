@@ -1,0 +1,115 @@
+{
+  "Owner": {
+    "label": "Task Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Subject": {
+    "label": "Subject",
+    "type": "text",
+    "values": [
+      "Email",
+      "Call",
+      "Meeting",
+      "Send Letter",
+      "Product Demo"
+    ]
+  },
+  "Due_Date": {
+    "label": "Due Date",
+    "type": "date",
+    "values": []
+  },
+  "Who_Id": {
+    "label": "Contact Name",
+    "type": "lookup",
+    "values": []
+  },
+  "What_Id": {
+    "label": "Related To",
+    "type": "lookup",
+    "values": []
+  },
+  "Status": {
+    "label": "Status",
+    "type": "picklist",
+    "values": [
+      "Not Started",
+      "Deferred",
+      "In Progress",
+      "Completed",
+      "Waiting for input"
+    ]
+  },
+  "Priority": {
+    "label": "Priority",
+    "type": "picklist",
+    "values": [
+      "High",
+      "Highest",
+      "Low",
+      "Lowest",
+      "Normal"
+    ]
+  },
+  "Created_By": {
+    "label": "Created By",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Modified_By": {
+    "label": "Modified By",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Created_Time": {
+    "label": "Created Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Modified_Time": {
+    "label": "Modified Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Description": {
+    "label": "Description",
+    "type": "textarea",
+    "values": []
+  },
+  "Send_Notification_Email": {
+    "label": "Send Notification Email",
+    "type": "boolean",
+    "values": []
+  },
+  "Remind_At": {
+    "label": "Reminder",
+    "type": "ALARM",
+    "values": []
+  },
+  "Recurring_Activity": {
+    "label": "Repeat",
+    "type": "RRULE",
+    "values": []
+  },
+  "Closed_Time": {
+    "label": "Closed Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  }
+}

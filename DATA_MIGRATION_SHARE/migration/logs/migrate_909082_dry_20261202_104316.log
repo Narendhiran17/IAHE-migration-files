@@ -1,0 +1,7 @@
+2026-12-02 10:43:16,198 [INFO] migration.runner: Extracting NetSuite customer 909082...
+2026-12-02 10:45:32,077 [INFO] migration.runner: NetSuite counts: customer=1, addresses=1, contacts=0, licenses=1, notes=4, txs=43, lines=206, items=35, messages=56, subs=5, ta=[4]
+2026-12-02 10:45:43,176 [INFO] migration.zoho: Module Accounts: stripped non-existent CRM fields ['Billing_City', 'Billing_Code', 'Billing_Country', 'Billing_State', 'Billing_Street', 'Customer_ID', 'Last_Name', 'NS_Internal_ID', 'NS_Raw_JSON', 'Shipping_City', 'Shipping_Code', 'Shipping_Country', 'Shipping_State', 'Shipping_Street', 'Status']
+2026-12-02 10:45:45,849 [INFO] migration.zoho: Module Sales_Orders: stripped non-existent CRM fields ['Description', 'Due_Date', 'NS_Internal_ID']
+2026-12-02 10:45:46,642 [INFO] migration.zoho: Module Invoices: stripped non-existent CRM fields ['NS_Internal_ID']
+2026-12-02 10:45:47,733 [INFO] migration.zoho: Module Triggered_Emails: stripped non-existent CRM fields ['Email_Body', 'Email_Subject', 'NS_Internal_ID']
+2026-12-02 10:45:47,795 [INFO] migration.runner: Saved C:\Users\aswin\OneDrive\Desktop\ODBC\migration\reports\dry_run_909082.json

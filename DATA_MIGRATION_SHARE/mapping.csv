@@ -1,0 +1,173 @@
+ns_table,ns_column,sample_value,zoho_module,zoho_api_name,zoho_field_type,transform_rule,status
+customer,alcoholrecipienttype,CONSUMER,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,altname,Shoshanah Blaiss,Accounts,Name1,text,str(val),MAPPED
+customer,balancesearch,2000.0,Accounts,Current_Balance,currency,float(val),MAPPED
+customer,clickstream,Online Learning Programs and Workshops > Audio and Visual - Online Videos > Online Learning Programs,Accounts,Clickstream,textarea,str(val),MAPPED
+customer,consolbalancesearch,2000.0,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,consoldaysoverduesearch,391,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,consoldepositbalancesearch,0.0,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,consoloverduebalancesearch,2000.0,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,consolunbilledorderssearch,0.0,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,creditholdoverride,AUTO,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,currency,1,Accounts,Currency,,1 -> 'USD',MAPPED
+customer,custentity1,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,custentity_2663_customer_refund,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,custentity_2663_direct_debit,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,custentity_authored_articles,F,Accounts,Authored_Articles,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_authored_book,F,Accounts,Authored_Book,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_bad_address,F,Accounts,Bad_Address,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_bad_email_address,F,Accounts,Bad_Email_Address,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_bi_opt_out_upledger_only,F,Accounts,BI_OPT_OUT_Only_UI,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_birthday_acknowledgment,F,Accounts,Birthday_Card,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_can_teach_30,F,Accounts,Can_Teach_30,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_course_available,"4, 5, 6, 10, 25, 26, 27, 29, 46, 48, 50, 54, 63, 64, 69, 71, 78, 84, 85, 88, 140, 146, 193, 196, 206",Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,custentity_course_prospect,"6, 10, 26, 27, 29, 46, 48, 50, 54, 63, 64, 69, 71, 78, 84, 85, 88, 140, 146, 193, 196, 206, 207, 208",Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,custentity_cs_certified_by_satellite,F,Accounts,Certified_by_Satellite,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_developed_bi_curric,F,Accounts,Developed_Curric,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_free_ns1_drawing_entry,F,Accounts,Free_NM1_Drawing_Entry,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_free_vm1_drawing_entry,F,Accounts,Free_VM1_Drawing_Entry,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_iahe_iahp_auto_renew,F,Accounts,IAHP_Auto_Renew,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_is_customer_therapist,1,Accounts,Therapist_Level,picklist,1 -> 'Licensed Therapist or Therapy Student',MAPPED
+customer,custentity_lccho_handson_passed,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,custentity_me_sc_surcharge_exempted,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,custentity_medallion_expiry_date,2026-11-24 00:00:00,Accounts,Medallion_Expiry_Date,date,YYYY-MM-DD,MAPPED
+customer,custentity_nickname,Shoshanah,Accounts,Nickname,text,str(val),MAPPED
+customer,custentity_no_postal_promotions,F,Accounts,No_Postal_Promotions,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_olv_cscorepak_access_date,2026-02-03 00:00:00,Accounts,OLV_CS_Core_Pak_Access_Date,date,YYYY-MM-DD,MAPPED
+customer,custentity_preferred_pronoun,1,Accounts,Pronoun_Gender,picklist,1 ('she/her/hers') -> 'She/Her/Hers' (case normalization),MAPPED
+customer,custentity_professional_title,"CNM, IBCLC",Accounts,Professional_Title3,text,str(val),MAPPED
+customer,custentity_teaching_assistant,4,Accounts,Qualified_to_TA,multiselectlookup,Verified ID '4' == Class_Codes.Internal_ID '4' ('CS1' -> 7422881000003678431),MAPPED
+customer,custentity_ui_opt_out_barral_only,F,Accounts,UI_OPT_OUT_Only_BI,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentity_unsubscribed_email,F,Accounts,Unsubscribed_From_Email,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custentitycsm_2009_drawing,F,Accounts,CSM_2009_Drawing,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,custpartnerrolesforsearch,1001,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,dateclosed,2025-11-06 03:29:31,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,dateconversion,2025-11-05 19:29:31,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,datecreated,2025-11-05 03:43:04,Accounts,Date_Created_in_NS,datetime,ISO-8601 datetime,MAPPED
+customer,dategrosslead,2025-11-04 19:43:04,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,daysoverduesearch,391,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,defaultbillingaddress,2250316,Accounts,,,Resolved via separate customeraddressbook query -> Accounts Billing & Address_information,MAPPED
+customer,defaultshippingaddress,2250316,Accounts,,,Resolved via separate customeraddressbook query -> Accounts Shipping & Address_information,MAPPED
+customer,depositbalancesearch,0.0,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,displaysymbol,$,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,duplicate,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,email,hello@binahbirth.com,Accounts,Email,email,str(val).strip(),MAPPED
+customer,emailpreference,DEFAULT,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,emailtransactions,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,entityid,432171,Accounts,Net_Suite_ID,text,str(val) (user-designated unique NetSuite ID),MAPPED
+customer,entitynumber,432171,Accounts,NS_Number,text,str(val),MAPPED
+customer,entitystatus,13,Accounts,Status2,picklist,13 ('Closed Won') + stage='CUSTOMER' -> 'CUSTOMER-Closed Won',MAPPED
+customer,entitytitle,432171 Shoshanah Blaiss,Accounts,Account_Name,text,str(val) ('432171 Shoshanah Blaiss' matching NetSuite exactly per #2),MAPPED
+customer,faxtransactions,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,firstname,Shoshanah,Accounts,First_Name,text,str(val),MAPPED
+customer,firstorderdate,2025-11-05 00:00:00,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,firstsaledate,2025-11-05 00:00:00,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,firstsaleperiod,327,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,firstvisit,2025-11-04 03:06:03,Accounts,Date_of_First_Visit,date,YYYY-MM-DD,MAPPED
+customer,fullname,432171 Shoshanah Blaiss,Accounts,,,Duplicate of entitytitle -> NS_Raw_JSON,NO_ZOHO_FIELD
+customer,giveaccess,T,Accounts,Portal_Invite,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,globalsubscriptionstatus,1,Accounts,Global_Subscription_Status,picklist,NS 1 ('Soft Opt-In') -> pass value per #8 (flag picklist to add in CRM) + save in NS_Raw_JSON,PICKLIST_MISMATCH
+customer,id,909082,Accounts,Internal_ID,text,str(val); also target unique NS_Internal_ID if created (user chose Net_Suite_ID as unique key),MAPPED
+customer,isbudgetapproved,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,isexplicitconversion,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,isinactive,F,Accounts,Inactive,boolean,"'F' -> False, 'T' -> True (also Profile_Status: 'Active'/'Inactive')",MAPPED
+customer,isjob,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,isperson,T,Accounts,Type,picklist,"'T' -> 'Individual', 'F' -> 'Company'",MAPPED
+customer,lastmodifieddate,2026-11-30 15:26:48,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,lastname,Blaiss,Accounts,Books_Last_Name,text,str(val),MAPPED
+customer,lastorderdate,2026-07-25 00:00:00,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,lastpagevisited,Seminar Locator,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,lastsaledate,2026-07-27 00:00:00,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,lastsaleperiod,339,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,lastvisit,2025-12-07 16:58:21,Accounts,Date_of_Last_Visit,date,YYYY-MM-DD,MAPPED
+customer,monthlyclosing,31,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,oncredithold,T,Accounts,On_Credit_Hold,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,overduebalancesearch,2000.0,Accounts,Past_Due_Balance,currency,float(val),MAPPED
+customer,overridecurrencyformat,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,phone,678-362-7074,Accounts,Phone,phone,str(val),MAPPED
+customer,printtransactions,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,probability,1.0,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,receivablesaccount,-10,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,referrer,https://www.upledger.com/,Accounts,Referrer1,text,str(val),MAPPED
+customer,searchstage,Customer,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,shipcomplete,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,shippingcarrier,nonups,Accounts,rd_Party_Shipping_Carrier,picklist,NS 'nonups' -> pass value per #8 (flag picklist to add in CRM) + save in NS_Raw_JSON,PICKLIST_MISMATCH
+customer,shippingitem,171,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,sourcewebsite,1,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,stage,CUSTOMER,Accounts,Customer_Level2,picklist,'CUSTOMER' -> 'Customer',MAPPED
+customer,startdate,2026-09-18 00:00:00,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,subsidiary,1,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,symbolplacement,1,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,taxable,T,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,taxexempt,F,Accounts,Tax_Exempt,boolean,"'T' -> True, 'F' -> False",MAPPED
+customer,taxrounding,OFF,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,thirdpartycountry,US,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,toplevelparent,909082,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,unbilledorderssearch,0.0,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,unsubscribe,F,Accounts,NS_Raw_JSON,textarea,Store in NS_Raw_JSON (no equivalent Zoho field),NO_ZOHO_FIELD
+customer,visits,14,Accounts,Number_of_Visits,integer,int(val),MAPPED
+customer,weblead,T,Accounts,Web_Lead,picklist,"'T' -> 'Yes', 'F' -> 'No'",MAPPED
+customeraddressbook,internalid,1179996,Accounts.Address_information,NetSuite_ID,text,Unique row ID stored in NS_Raw_JSON if missing,MAPPED
+customeraddressbook,defaultbilling,T,Accounts,Default_Billing_Address,boolean,"'T' -> True; copies address to Billing_Address_1, Billing_City1, Billing_State_Province1, Billing_Zip2, Country",MAPPED
+customeraddressbook,defaultshipping,T,Accounts,Default_Shipping_Address,boolean,"'T' -> True; copies address to Shipping_Address1, Shipping_City1, Shipping_State_Province, Shipping_Zip, Shipping_Country1",MAPPED
+customeraddressbook,label,4395 Windsong Ct SW,Accounts.Address_information,Label,picklist,isresidential='T' -> 'Residential' (raw street label saved in NS_Raw_JSON),MAPPED
+customeraddressbookentityaddress,addr1,4395 Windsong Ct SW,Accounts,Billing_Address_1 / Shipping_Address1,text,Direct copy (also Address_information.Billing_Address_1),MAPPED
+customeraddressbookentityaddress,city,Lilburn,Accounts,Billing_City1 / Shipping_City1,text,Direct copy (also Address_information.Billing_City),MAPPED
+customeraddressbookentityaddress,state,GA,Accounts,Billing_State_Province1 / Shipping_State_Province,text,Direct copy (also Address_information.IAHP_State_Province1),MAPPED
+customeraddressbookentityaddress,zip,30047,Accounts,Billing_Zip2 / Shipping_Zip,text,Direct copy (also Address_information.Billing_Zip),MAPPED
+customeraddressbookentityaddress,country,US,Accounts,Country / Shipping_Country1,picklist,'US' -> 'United States' (also Address_information.Billing_Country),MAPPED
+customeraddressbookentityaddress,addressee,Shoshanah Blaiss,Accounts,Billing_Addressee_ATTN_Name / Shipping_Addressee_ATTN_Name,text,Direct copy,MAPPED
+CUSTOMRECORD_GS_LICENSE_INFORMATION,id,8206,Accounts.License_Information,License_Notes,text,Subform row NS ID embedded/archived,MAPPED
+CUSTOMRECORD_GS_LICENSE_INFORMATION,custrecord_gs_customer,909082,Accounts.License_Information,Parent_Id,lookup,Resolve Account Zoho ID by Net_Suite_ID,MAPPED
+CUSTOMRECORD_GS_LICENSE_INFORMATION,custrecord_gs_license_number,RN196459,Accounts.License_Information,License_Number,text,Direct copy,MAPPED
+CUSTOMRECORD_GS_LICENSE_INFORMATION,custrecord_gs_state,10 (GA),Accounts.License_Information,State,text,Resolve state.id (10) -> state.shortname ('GA'),MAPPED
+CUSTOMRECORD_GS_LICENSE_INFORMATION,custrecord_gs_professional_category,5 (Counseling),Accounts.License_Information,Professional_Category,picklist,Resolve CUSTOMLIST_IHAE_PROFESSIONS id (5) -> 'Counseling',MAPPED
+CUSTOMRECORD_GS_LICENSE_INFORMATION,custrecord_gs_expire_date,None,Accounts.License_Information,Expiry_Date,date,YYYY-MM-DD if not null,MAPPED
+CustomerNote,id,309918,Notes,Note_Content,text,Embed '[NS_Note_ID:309918]' in Note_Content for idempotent duplicate check (Notes has no upsert),MAPPED
+CustomerNote,entity,909082,Notes,Parent_Id,multi_module_lookup,Lookup Account Zoho ID + $se_module='Accounts',MAPPED
+CustomerNote,title,Refund Completed,Notes,Note_Title,text,Direct copy (fallback 'NetSuite Note' if blank),MAPPED
+CustomerNote,note,Completed $17.50 for Overcharge...,Notes,Note_Content,text,Prepend metadata: '[NS_Note_ID:<id> | Date | Author | Type]\n{note}',MAPPED
+CustomerNote,notedate,2025-12-11 18:34:00,Notes,Note_Content,text,Embedded in Note_Content (Created_Time is system read-only),READ_ONLY_TARGET
+CustomerNote,author,398398 (Tara Keller),Notes,Note_Content,text,Resolve employee.entityid and embed in Note_Content (Owner requires CRM User ID),NO_ZOHO_FIELD
+CustomerNote,notetype,21 (Refund Related),Notes,Note_Content,text,Resolve NoteType.name and embed in Note_Content,NO_ZOHO_FIELD
+transaction (CustInvc/CashSale),id,7571304,Invoices,Books_Invoice_ID,text,Store 'NS-{id}' / '{tranid}' for dedup (Invoices lacks NetSuite_ID/NS_Internal_ID); mirror to Zoho Finance if enabled,NEEDS_DECISION
+transaction (CustInvc/CashSale),entity,909082,Invoices,Account_Name,lookup,Lookup Account Zoho ID,MAPPED
+transaction (CustInvc/CashSale),tranid,713626,Invoices,Subject,text,"Subject='{entityid} - {type} #{tranid}', Books_Invoice_ID='{tranid}'",MAPPED
+transaction (CustInvc/CashSale),trandate,2026-07-25,Invoices,Invoice_Date,date,YYYY-MM-DD,MAPPED
+transaction (CustInvc/CashSale),foreigntotal,695.0,Invoices,Payment_Made / Balance_Due,currency,"If status in ('B','C') -> Payment_Made=foreigntotal, Balance_Due=0; else Balance_Due=foreigntotal",MAPPED
+transaction (CustInvc/CashSale),status,A / B / C,Invoices,Status / Payment_Status,picklist,NS 'A'->Status='Created'/Payment_Status='Partially Paid'; NS 'B'/'C'->Status='Completed'/Payment_Status='Fully Paid',MAPPED
+transaction (CustInvc/CashSale),memo,| CCPB1 04.08-11.27 CHA |,Invoices,Memo,textarea,Direct copy,MAPPED
+transaction (CustInvc/CashSale),type,CashSale (7) + CustInvc (7),Invoices,Description,textarea,Load all 14 (7 CustInvc + 7 CashSale) per #5; How_Did_You_Hear_About_Us='Website',MAPPED
+transactionline (CustInvc/CashSale),item,26828 (CCPB1),Invoices.Invoiced_Items,Product_Name,lookup,Upsert/lookup Zoho Product by Internal_ID (exclude Cost-of-Sales & tax/zero lines),MAPPED
+transactionline (CustInvc/CashSale),quantity,-1.0,Invoices.Invoiced_Items,,double,Invoiced_Items has no Quantity field; qty reflected in Description/NS_Raw_JSON,TYPE_MISMATCH
+transactionline (CustInvc/CashSale),rate,695.0,Invoices.Invoiced_Items,List_Price,currency,abs(float(foreignamount or rate)),MAPPED
+transactionline (CustInvc/CashSale),memo,Hospital trials...,Invoices.Invoiced_Items,Description,textarea,Direct copy,MAPPED
+transaction (SalesOrd),id,7571302,Sales_Orders,NetSuite_ID,text,Store str(id) in Sales_Orders.NetSuite_ID,MAPPED
+transaction (SalesOrd),entity,909082,Sales_Orders,Account_Name,lookup,Lookup Account Zoho ID,MAPPED
+transaction (SalesOrd),tranid,135927,Sales_Orders,Subject / Books_Sales_Order_ID,text,"Subject='{entityid} - SO #{tranid}', Books_Sales_Order_ID='{tranid}', Migrated_From_NetSuite=True",MAPPED
+transaction (SalesOrd),status,G (Billed),Sales_Orders,Status,picklist,'G' -> 'Delivered',MAPPED
+transaction (SalesOrd),memo,FS Req Met,Sales_Orders,Memo,textarea,Direct copy,MAPPED
+transactionline (SalesOrd),item,908 (A20DIS),Sales_Orders.Ordered_Items,Product_Name,lookup,Upsert/lookup Product by Internal_ID,MAPPED
+transactionline (SalesOrd),quantity,-1.0,Sales_Orders.Ordered_Items,Quantity,double,abs(float(quantity)),MAPPED
+transactionline (SalesOrd),rate,394.0,Sales_Orders.Ordered_Items,List_Price,currency,abs(float(rate)),MAPPED
+transaction (Estimate),id,7635638,Staff_Activities,NetSuite_ID,text,"Store str(id) in NetSuite_ID, str(tranid) in Internal_ID",MAPPED
+transaction (Estimate),entity,909082,Staff_Activities,Customer,lookup,Lookup Account Zoho ID,MAPPED
+transaction (Estimate),tranid,96396,Staff_Activities,Name,text,Name='{tranid} - {memo}',MAPPED
+transaction (Estimate),trandate,2026-09-18,Staff_Activities,Date,date,YYYY-MM-DD,MAPPED
+transaction (Estimate),status,B / A / V,Staff_Activities,Status,picklist,"'B'->'Registered', 'A'->'Interested', 'V'->'Void' (load all 3 including #96398 VOID per #5)",MAPPED
+transaction (Estimate),memo,| CS1 12.03-06.26 ATL |,Staff_Activities,Memo,text,Direct copy,MAPPED
+transactionline (Estimate),item (start/end),23729 (2026-12-03..06),Staff_Activities,Start_Date / End_Date / Class,date/lookup,Extract from item table; lookup Products Class,MAPPED
+transaction (CustPymt),all (16 rows),767826 ($100.00),Accounts,NS_Raw_JSON,textarea,Archive in Account NS_Raw_JSON (+ optionally push to Zoho Books / Zoho Finance),NEEDS_DECISION
+transaction (ItemShip),all (4 rows),107239,Accounts,NS_Raw_JSON,textarea,No Item Fulfillment module in CRM -> archive in Account NS_Raw_JSON,NO_ZOHO_FIELD
+transaction (CustCred/CustRfnd),all (2 rows),9746 (-$17.50),Accounts,NS_Raw_JSON,textarea,Archive in Account NS_Raw_JSON (+ optionally push to Zoho Books Credit Notes / Refunds),NEEDS_DECISION
+transactionline+item (Past Workshop),custitem_itemclasscode,"CS1, CS2, SER1",Classes_Taken,Class / Class_Code / Registration_Date / Completed_Date / Status / NetSuite_ID,lookup/date/picklist,"Per #6: fill BOTH Class (Products) AND Class_Code (Class_Codes), dates & Status='Completed'; exclude IAHP Member",MAPPED
+transactionline+item (Future Workshop),custitem_itemclasscode,CCPB1 (2027-04-08),Future_Class_Registration,Name / People / Class / Class_Code / Class_Start_Date / Registration_Date / Invoice,text/lookup/date,"Per #6: fill Class (Products), Class_Code (Class_Codes), Class_Start_Date, Registration_Date & Invoice lookup",MAPPED
+message,id,20459320,Triggered_Emails,Template,text,Embed '[NS_Msg_ID:20459320]' in Template for idempotency (Triggered_Emails lacks NetSuite_ID),MAPPED
+message,entity/recipient,909082,Triggered_Emails,People,lookup,Lookup Account Zoho ID,MAPPED
+message,subject,Upledger Seminar Registration...,Triggered_Emails,Name,text,Format '{entityid} - {subject}' (max 120 chars),MAPPED
+message,datetime,2026-11-30 23:26:47,Triggered_Emails,Sent_Date,date,Extract YYYY-MM-DD,MAPPED
+message,incoming,F / T,Triggered_Emails,Status,picklist,"Map all historical messages to 'Sent' (CRM only allows 'Sent','Failed')",MAPPED
+CustomerSubscriptions,subscription / subscribed,"1..5 (4 T, 1 F)",Accounts,NS_Raw_JSON,textarea,"CRM Subscriptions__s is Zoho Billing paid plans, NOT email opt-in flags -> store in NS_Raw_JSON",NO_ZOHO_FIELD
+MAP_customer_custentity_course_available,maptwo (63 rows),63 list IDs,Accounts,NS_Raw_JSON,textarea,No Course Available field in Zoho Accounts -> store in NS_Raw_JSON,NO_ZOHO_FIELD
+MAP_customer_custentity_course_prospect,maptwo (59 rows),59 list IDs,Accounts,NS_Raw_JSON,textarea,No Course Prospect field in Zoho Accounts -> store in NS_Raw_JSON,NO_ZOHO_FIELD
+MAP_customer_custentity_teaching_assistant,maptwo (1 row),4 (CS1),Accounts,Qualified_to_TA,multiselectlookup,Verified Class_Codes.Internal_ID '4' == CS1 (7422881000003678431) per #7,MAPPED

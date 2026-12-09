@@ -1,0 +1,2155 @@
+{
+  "Owner": {
+    "label": "Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Product_Name": {
+    "label": "Display Name/Code",
+    "type": "text",
+    "values": []
+  },
+  "Product_Code": {
+    "label": "Product Code",
+    "type": "text",
+    "values": []
+  },
+  "Vendor_Name": {
+    "label": "Vendor",
+    "type": "lookup",
+    "values": []
+  },
+  "Product_Active": {
+    "label": "Product Active",
+    "type": "boolean",
+    "values": []
+  },
+  "Product_Category": {
+    "label": "Product Category",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Anatomical Products",
+      "Apparel",
+      "Books",
+      "Brochures",
+      "Certifications",
+      "Charts / Pocket Guides",
+      "Core-Paks",
+      "Discontinued Items",
+      "Discount",
+      "EBooks",
+      "Foundation",
+      "Health and Wellness",
+      "International Books",
+      "International Charts",
+      "Memberships",
+      "Online Videos and Programs",
+      "Other",
+      "Royalty Item",
+      "Study Guides",
+      "Supplies",
+      "Therapy Programs",
+      "Workshops - BI",
+      "Workshops - IAHE",
+      "Workshops - Industry Presence",
+      "Workshops - Special Events / Other",
+      "Workshops - UII"
+    ]
+  },
+  "Unit_Price": {
+    "label": "Unit Price",
+    "type": "currency",
+    "values": []
+  },
+  "Usage_Unit": {
+    "label": "Type.",
+    "type": "picklist",
+    "values": [
+      "Non-inventory Item",
+      "Inventory Item",
+      "Other Charge",
+      "Discount",
+      "Gift Certificate",
+      "Kit/Package"
+    ]
+  },
+  "Description": {
+    "label": "Class Paragraph",
+    "type": "textarea",
+    "values": []
+  },
+  "Layout": {
+    "label": "Layout",
+    "type": "bigint",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Record_Image": {
+    "label": "Product Image",
+    "type": "profileimage",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Size": {
+    "label": "Size",
+    "type": "text",
+    "values": []
+  },
+  "No_of_Pages": {
+    "label": "No of Pages",
+    "type": "integer",
+    "values": []
+  },
+  "Color": {
+    "label": "Name",
+    "type": "text",
+    "values": []
+  },
+  "Manufacturer_Country": {
+    "label": "Country",
+    "type": "text",
+    "values": []
+  },
+  "Manufacturer_Details": {
+    "label": "Confirmation Numbers",
+    "type": "textarea",
+    "values": []
+  },
+  "Manufacturer_Tariff": {
+    "label": "Manufacturer Tariff",
+    "type": "text",
+    "values": []
+  },
+  "Preference_Criterion": {
+    "label": "Preference Criterion",
+    "type": "text",
+    "values": []
+  },
+  "Translation_Details": {
+    "label": "Translation Details",
+    "type": "text",
+    "values": []
+  },
+  "Dropship_Item": {
+    "label": "Dropship Item",
+    "type": "boolean",
+    "values": []
+  },
+  "Base_Price": {
+    "label": "Base Price",
+    "type": "currency",
+    "values": []
+  },
+  "Distributor_Price": {
+    "label": "Distributor Price",
+    "type": "currency",
+    "values": []
+  },
+  "IAHP_Price": {
+    "label": "IAHP Price",
+    "type": "currency",
+    "values": []
+  },
+  "TA_Price": {
+    "label": "TA Price",
+    "type": "currency",
+    "values": []
+  },
+  "Staff_Cert_TA_Price": {
+    "label": "Staff/Cert TA Price",
+    "type": "currency",
+    "values": []
+  },
+  "School_Discount": {
+    "label": "School Discount",
+    "type": "double",
+    "values": []
+  },
+  "Online_Price": {
+    "label": "Online Price",
+    "type": "currency",
+    "values": []
+  },
+  "Main_Warehouse": {
+    "label": "Main Warehouse",
+    "type": "text",
+    "values": []
+  },
+  "At_Classes_multiple": {
+    "label": "Classes to Promote / Schedule",
+    "type": "textarea",
+    "values": []
+  },
+  "Storage_Unit": {
+    "label": "Storage Unit",
+    "type": "text",
+    "values": []
+  },
+  "Quantity_On_Backorder": {
+    "label": "Quantity On Backorder",
+    "type": "integer",
+    "values": []
+  },
+  "Quantity_On_Hand": {
+    "label": "Quantity On Hand",
+    "type": "integer",
+    "values": []
+  },
+  "ReOrder_Quantity": {
+    "label": "ReOrder Quantity",
+    "type": "integer",
+    "values": []
+  },
+  "Quantity_Committed": {
+    "label": "Quantity Committed",
+    "type": "integer",
+    "values": []
+  },
+  "Quantity_On_Order": {
+    "label": "Quantity On Order",
+    "type": "integer",
+    "values": []
+  },
+  "Order_Point": {
+    "label": "Order Point",
+    "type": "integer",
+    "values": []
+  },
+  "Commission_Rate_Sales_At_Seminars": {
+    "label": "Commission Rate (Sales - At Seminars)",
+    "type": "double",
+    "values": []
+  },
+  "Commission_Rate_Sales_In_House": {
+    "label": "Commission Rate (Sales - In-House)",
+    "type": "double",
+    "values": []
+  },
+  "Current_Purchase_Price": {
+    "label": "Current Purchase Price",
+    "type": "currency",
+    "values": []
+  },
+  "Commission_Rate_Sales_Bonus_Pool": {
+    "label": "Commission Rate (Sales - Bonus Pool)",
+    "type": "double",
+    "values": []
+  },
+  "Average_Purchase_Price": {
+    "label": "Average Purchase Price",
+    "type": "currency",
+    "values": []
+  },
+  "Last_Purchase_Price": {
+    "label": "Last Purchase Price",
+    "type": "currency",
+    "values": []
+  },
+  "Total_Value": {
+    "label": "Total Value",
+    "type": "currency",
+    "values": []
+  },
+  "Royalty_Details_Amount": {
+    "label": "MP Notes",
+    "type": "textarea",
+    "values": []
+  },
+  "Royalties_Paid_To": {
+    "label": "Royalties Paid To",
+    "type": "lookup",
+    "values": []
+  },
+  "Contract_End_Date": {
+    "label": "Contract End Date",
+    "type": "date",
+    "values": []
+  },
+  "Contract_Start_Date": {
+    "label": "Contract Start Date",
+    "type": "date",
+    "values": []
+  },
+  "Display_in_Website": {
+    "label": "Display in Website",
+    "type": "boolean",
+    "values": []
+  },
+  "QR_Code": {
+    "label": "QR Code",
+    "type": "imageupload",
+    "values": []
+  },
+  "Website_s": {
+    "label": "Website(s)",
+    "type": "multiselectpicklist",
+    "values": [
+      "UI",
+      "BI",
+      "IAHE",
+      "IAHP",
+      "JEUF"
+    ]
+  },
+  "Page_Title": {
+    "label": "Page Title",
+    "type": "text",
+    "values": []
+  },
+  "URL_Component": {
+    "label": "URL Component",
+    "type": "text",
+    "values": []
+  },
+  "Web_Description_Long": {
+    "label": "Web Description (Long)",
+    "type": "textarea",
+    "values": []
+  },
+  "Web_Description_Short": {
+    "label": "Web Description (Short)",
+    "type": "textarea",
+    "values": []
+  },
+  "Item_Display_Image_1": {
+    "label": "Item Display Image 1",
+    "type": "imageupload",
+    "values": []
+  },
+  "Item_Thumbnail_Image": {
+    "label": "Item Thumbnail Image",
+    "type": "imageupload",
+    "values": []
+  },
+  "Item_Display_Image_3": {
+    "label": "Item Display Image 3",
+    "type": "imageupload",
+    "values": []
+  },
+  "Item_Display_Image_2": {
+    "label": "Item Display Image 2",
+    "type": "imageupload",
+    "values": []
+  },
+  "Item_Video_2": {
+    "label": "Item Video 2",
+    "type": "fileupload",
+    "values": []
+  },
+  "Item_Video_1": {
+    "label": "Item Video 1",
+    "type": "fileupload",
+    "values": []
+  },
+  "Search_Keywords": {
+    "label": "Search Keywords",
+    "type": "text",
+    "values": []
+  },
+  "Inactive": {
+    "label": "Inactive",
+    "type": "boolean",
+    "values": []
+  },
+  "Out_of_Stock_Message": {
+    "label": "Out of Stock Message",
+    "type": "textarea",
+    "values": []
+  },
+  "Feature_Carousel": {
+    "label": "Feature Carousel",
+    "type": "boolean",
+    "values": []
+  },
+  "Barcode": {
+    "label": "Barcode",
+    "type": "text",
+    "values": []
+  },
+  "UPC": {
+    "label": "UPC",
+    "type": "text",
+    "values": []
+  },
+  "Access_to_Building_Info": {
+    "label": "Access to Building Info",
+    "type": "textarea",
+    "values": []
+  },
+  "Sales_Description": {
+    "label": "Catering Details",
+    "type": "textarea",
+    "values": []
+  },
+  "Packaging": {
+    "label": "Packaging",
+    "type": "text",
+    "values": []
+  },
+  "Weight_lbs": {
+    "label": "Weight (lbs)",
+    "type": "text",
+    "values": []
+  },
+  "Dimensions": {
+    "label": "Dimensions",
+    "type": "text",
+    "values": []
+  },
+  "Stock_Description": {
+    "label": "Stock Description",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Group_Price_3_or_more": {
+    "label": "Group Price (3 or more)",
+    "type": "currency",
+    "values": []
+  },
+  "Student_Military_Price": {
+    "label": "Student/Military Price",
+    "type": "currency",
+    "values": []
+  },
+  "Suggested_Accommodations": {
+    "label": "Suggested Accommodations",
+    "type": "textarea",
+    "values": []
+  },
+  "CEU_Disclosure": {
+    "label": "CEU Disclosure",
+    "type": "textarea",
+    "values": []
+  },
+  "Cert_Staff_TA_Voucher_Per_Day_Rate": {
+    "label": "Cert/Staff TA Voucher (Per Day Rate)",
+    "type": "currency",
+    "values": []
+  },
+  "TA_Price1": {
+    "label": "TA Price.",
+    "type": "currency",
+    "values": []
+  },
+  "Base_Price1": {
+    "label": "Base Price.",
+    "type": "currency",
+    "values": []
+  },
+  "Repeat_Price": {
+    "label": "Repeat Price",
+    "type": "currency",
+    "values": []
+  },
+  "Day_Early_Reg_Price": {
+    "label": "30-59 Day Early Reg Price",
+    "type": "currency",
+    "values": []
+  },
+  "Repeat_Core_Pak_Price": {
+    "label": "Repeat Core-Pak Price",
+    "type": "currency",
+    "values": []
+  },
+  "Core_Pak_Price": {
+    "label": "Core-Pak Price",
+    "type": "currency",
+    "values": []
+  },
+  "Online_Price1": {
+    "label": "Online Price.",
+    "type": "currency",
+    "values": []
+  },
+  "Day_Early_Reg_Price1": {
+    "label": "60 Day Early Reg Price",
+    "type": "currency",
+    "values": []
+  },
+  "School_Discount1": {
+    "label": "School Discount.",
+    "type": "double",
+    "values": []
+  },
+  "Upper_Level_Price": {
+    "label": "Upper-Level Price",
+    "type": "currency",
+    "values": []
+  },
+  "Class_Title": {
+    "label": "Class Title",
+    "type": "text",
+    "values": []
+  },
+  "Massage_Table_Ratio": {
+    "label": "Massage Table %",
+    "type": "double",
+    "values": []
+  },
+  "Advertise_This_Class": {
+    "label": "Advertise This Class",
+    "type": "boolean",
+    "values": []
+  },
+  "Next_Level_Classes_to_Promote": {
+    "label": "Class Codes to Advertise",
+    "type": "multiselectpicklist",
+    "values": [
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Pre_Requisite_Courses": {
+    "label": "Pre-Requisite  Courses pick",
+    "type": "multiselectpicklist",
+    "values": [
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "MeetingPlanner": {
+    "label": "Meeting _ Planner",
+    "type": "text",
+    "values": []
+  },
+  "Foreign_Tuition_Note": {
+    "label": "Foreign Tuition Note",
+    "type": "text",
+    "values": []
+  },
+  "Staff_Cert_TA_Price1": {
+    "label": "Staff/Cert TA Price.",
+    "type": "currency",
+    "values": []
+  },
+  "Vouchers_Allowed": {
+    "label": "Vouchers Accepted",
+    "type": "boolean",
+    "values": []
+  },
+  "Registration_Emails_Needed1": {
+    "label": "Registration Emails Needed em",
+    "type": "email",
+    "values": []
+  },
+  "Registration_Email_Recipients": {
+    "label": "Registration Email Recipients",
+    "type": "email",
+    "values": []
+  },
+  "Contact_Hours": {
+    "label": "Contact Hours",
+    "type": "integer",
+    "values": []
+  },
+  "Quota": {
+    "label": "Quota",
+    "type": "integer",
+    "values": []
+  },
+  "Sales_Description1": {
+    "label": "Purchase Description",
+    "type": "text",
+    "values": []
+  },
+  "Vouchers_Earned": {
+    "label": "Vouchers Earned",
+    "type": "boolean",
+    "values": []
+  },
+  "TA_Voucher_Per_Day_Rate": {
+    "label": "TA Voucher (Per Day Rate)",
+    "type": "currency",
+    "values": []
+  },
+  "Commission_Rate_AE": {
+    "label": "Commission Rate (AE)",
+    "type": "double",
+    "values": []
+  },
+  "Product_Pricelist": {
+    "label": "Product Pricelist",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Income_Account": {
+    "label": "Income Account",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Department": {
+    "label": "Department",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2",
+      "IAHE, Inc. C-Corp",
+      "Barral Institute, dba Jamco"
+    ]
+  },
+  "COGS_Account": {
+    "label": "COGS Account",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Tax_Schedule": {
+    "label": "Tax Schedule",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Taxable",
+      "Non-Taxable"
+    ]
+  },
+  "Asset_Account": {
+    "label": "Asset Account",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Website_Template": {
+    "label": "Website Template",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Category": {
+    "label": "Class Management",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "IAHE Fully Managed Class (UI, BI, IAHE Members, Other)",
+      "Sponsored (Registration Restrictions)",
+      "Sponsored (Open Registrations)"
+    ]
+  },
+  "Company_Affiliation": {
+    "label": "Company Affiliation",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Barral Institute",
+      "Upledger Institute International",
+      "IAHE",
+      "Other"
+    ]
+  },
+  "Out_of_Stock_Behavior": {
+    "label": "Out of Stock Behavior",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Allow back orders but display out-of-stock message",
+      "Allow back orders with no out-of-stock message",
+      "Disallow back orders but display out-of-stock message"
+    ]
+  },
+  "Stock_Criteria": {
+    "label": "Stock Criteria",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Fully Supported",
+      "In Development",
+      "Keep due to discount",
+      "Keep for relationship",
+      "Keep for rec or req reading",
+      "Keep but not ship to seminars",
+      "Discontinued",
+      "Discontinuing but PB seminars only",
+      "Discontinuing but ship to seminars"
+    ]
+  },
+  "Language": {
+    "label": "Language",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Arabic",
+      "Chinese (Mandarin)",
+      "English",
+      "French",
+      "German",
+      "Hindi",
+      "Japanese",
+      "Korean",
+      "Portuguese",
+      "Spanish"
+    ]
+  },
+  "Shipping_Notes": {
+    "label": "Shipping Notes",
+    "type": "textarea",
+    "values": []
+  },
+  "Essential_Supplies": {
+    "label": "Essential Supplies",
+    "type": "lookup",
+    "values": []
+  },
+  "Company_Affiliation1": {
+    "label": "Company Affiliation.",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "UI",
+      "BI",
+      "IAHE",
+      "Other",
+      "Barral Institute",
+      "Upledger Institute International"
+    ]
+  },
+  "Ship_to_this_Class": {
+    "label": "Ship to this Class",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Yes",
+      "No"
+    ]
+  },
+  "Overbook": {
+    "label": "Overbook",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "+2 up until 60 days prior to class",
+      "+2 until 30 days prior, then drop to quota",
+      "+10% until 60 days prior, then +2 until 30 days prior, then drop to quota",
+      "No Overbooking"
+    ]
+  },
+  "Core_Pak_Class": {
+    "label": "Core-Pak Class",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "CS Core-Pak",
+      "VM Core-Pak",
+      "NM Core-Pak",
+      "ADV Core-Pak",
+      "Trak-Pak"
+    ]
+  },
+  "Category1": {
+    "label": "Category.",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Item_Display_Image_11": {
+    "label": "Item Display Image 1.",
+    "type": "imageupload",
+    "values": []
+  },
+  "Page_Title1": {
+    "label": "Page Title.",
+    "type": "text",
+    "values": []
+  },
+  "Item_Display_Image_21": {
+    "label": "Item Display Image 2.",
+    "type": "imageupload",
+    "values": []
+  },
+  "URL_Component1": {
+    "label": "URL Component.",
+    "type": "text",
+    "values": []
+  },
+  "Display_in_Website1": {
+    "label": "Display in Website.",
+    "type": "boolean",
+    "values": []
+  },
+  "Item_Display_Image_31": {
+    "label": "Item Display Image 3.",
+    "type": "imageupload",
+    "values": []
+  },
+  "Purchase_Description": {
+    "label": "Sales Description",
+    "type": "textarea",
+    "values": []
+  },
+  "Search_Keywords1": {
+    "label": "Search Keywords.",
+    "type": "text",
+    "values": []
+  },
+  "Website_s1": {
+    "label": "Website(s).",
+    "type": "multiselectpicklist",
+    "values": [
+      "BI",
+      "UI",
+      "IAHE",
+      "IAHP",
+      "JEUF"
+    ]
+  },
+  "Feature_Carousel1": {
+    "label": "Feature Carousel.",
+    "type": "boolean",
+    "values": []
+  },
+  "Web_Description_Long1": {
+    "label": "Web Description (Long).",
+    "type": "textarea",
+    "values": []
+  },
+  "Out_of_Stock_Message1": {
+    "label": "Out of Stock Message.",
+    "type": "text",
+    "values": []
+  },
+  "Item_Thumbnail_Image1": {
+    "label": "Item Thumbnail Image.",
+    "type": "imageupload",
+    "values": []
+  },
+  "Related_Items": {
+    "label": "Related Items",
+    "type": "lookup",
+    "values": []
+  },
+  "Website_Template1": {
+    "label": "Website Template.",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Out_of_Stock_Behavior1": {
+    "label": "Out of Stock Behavior.",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Type": {
+    "label": "Type",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Inventory Item",
+      "Products"
+    ]
+  },
+  "Zoho_ID": {
+    "label": "Zoho ID",
+    "type": "autonumber",
+    "values": []
+  },
+  "Display_in_Web_Site": {
+    "label": "Display in Web Site",
+    "type": "boolean",
+    "values": []
+  },
+  "Internal_ID": {
+    "label": "Internal ID",
+    "type": "integer",
+    "values": []
+  },
+  "AE": {
+    "label": "AE",
+    "type": "text",
+    "values": []
+  },
+  "Teacher_1": {
+    "label": "Teacher 1",
+    "type": "text",
+    "values": []
+  },
+  "Teacher_2": {
+    "label": "Teacher 2",
+    "type": "text",
+    "values": []
+  },
+  "Pending": {
+    "label": "Netusite ID",
+    "type": "integer",
+    "values": []
+  },
+  "Start_Date": {
+    "label": "Start Date",
+    "type": "date",
+    "values": []
+  },
+  "of_Apprentice": {
+    "label": "No of Apprentice",
+    "type": "integer",
+    "values": []
+  },
+  "of_Teaching_Assistants": {
+    "label": "No of Teaching Assistants",
+    "type": "integer",
+    "values": []
+  },
+  "Foreign_Tuition": {
+    "label": "Foreign Tuition",
+    "type": "boolean",
+    "values": []
+  },
+  "of_Seat_Available": {
+    "label": "No of Seat Available",
+    "type": "integer",
+    "values": []
+  },
+  "End_Date": {
+    "label": "End Date",
+    "type": "date",
+    "values": []
+  },
+  "Split_Dates": {
+    "label": "Split Dates",
+    "type": "date",
+    "values": []
+  },
+  "Bookstore_Location": {
+    "label": "Bookstore Location",
+    "type": "text",
+    "values": []
+  },
+  "Passport_Verified": {
+    "label": "Passport Verified",
+    "type": "date",
+    "values": []
+  },
+  "Promo_Efforts_Notes": {
+    "label": "Promo Efforts Notes",
+    "type": "textarea",
+    "values": []
+  },
+  "Flights_booked_for_staff": {
+    "label": "Flights booked for staff",
+    "type": "date",
+    "values": []
+  },
+  "Staff_Flights_Booked": {
+    "label": "Staff Flights Booked",
+    "type": "boolean",
+    "values": []
+  },
+  "Item_Books_ID": {
+    "label": "Item Books ID",
+    "type": "text",
+    "values": []
+  },
+  "Travel_Visa_Reciprocity_Verified": {
+    "label": "Travel Visa/Reciprocity Verified",
+    "type": "date",
+    "values": []
+  },
+  "Seminar_Paperwork_Packet_Sent": {
+    "label": "Seminar Paperwork Packet Sent",
+    "type": "date",
+    "values": []
+  },
+  "Ship_Date": {
+    "label": "Ship Date",
+    "type": "date",
+    "values": []
+  },
+  "Advance_Preparation1": {
+    "label": "Advance Preparation",
+    "type": "textarea",
+    "values": []
+  },
+  "Attire1": {
+    "label": "Attire",
+    "type": "textarea",
+    "values": []
+  },
+  "Staff_Notes1": {
+    "label": "Staff Notes",
+    "type": "textarea",
+    "values": []
+  },
+  "Cancellation_Refund_Policy1": {
+    "label": "Cancellation / Refund Policy",
+    "type": "textarea",
+    "values": []
+  },
+  "Supplies_Needed_for_students1": {
+    "label": "Supplies",
+    "type": "textarea",
+    "values": []
+  },
+  "Special_Details_Instructions1": {
+    "label": "Special Details / Instructions",
+    "type": "textarea",
+    "values": []
+  },
+  "Confirmation_Emails_Done_By_pick": {
+    "label": "Confirmation Emails Done By",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "IAHE Main Office",
+      "Affiliate/Sponsor",
+      "Main Palm Beach Office"
+    ]
+  },
+  "Status": {
+    "label": "Status",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Active",
+      "Inactive",
+      "Closed"
+    ]
+  },
+  "Class_Type1": {
+    "label": "Class Code",
+    "type": "lookup",
+    "values": []
+  },
+  "No_of_Registrated": {
+    "label": "No of Registrated",
+    "type": "integer",
+    "values": []
+  },
+  "No_of_Pending": {
+    "label": "No of Pending",
+    "type": "integer",
+    "values": []
+  },
+  "Class_State": {
+    "label": "Class State",
+    "type": "text",
+    "values": []
+  },
+  "No_of_Waitlisted": {
+    "label": "No of Waitlisted",
+    "type": "integer",
+    "values": []
+  },
+  "Curriculum": {
+    "label": "Curriculum",
+    "type": "lookup",
+    "values": []
+  },
+  "Product_Recommend_people": {
+    "label": "Product Recommend people",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Zip_Code": {
+    "label": "Zip Code",
+    "type": "text",
+    "values": []
+  },
+  "Country": {
+    "label": "Class Country",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Afghanistan",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antarctica",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruban",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados",
+      "Belarus",
+      "Belgium",
+      "Belize",
+      "Benin",
+      "Bermuda",
+      "Bhutan",
+      "Bolivia",
+      "Bosnia and Herzegovina",
+      "Botswana",
+      "Bouvet Island",
+      "Brazil",
+      "British Indian Ocean Territory",
+      "British Virgin Islands",
+      "Brunei",
+      "Bulgaria",
+      "Burkina Faso",
+      "Burundi",
+      "Cambodia",
+      "Cameroon",
+      "Canada",
+      "Cape Verde",
+      "Cayman Islands",
+      "Central African Republic",
+      "Chad",
+      "Chile",
+      "China",
+      "Christmas Island",
+      "Cocos Islands",
+      "Colombia",
+      "Comoros",
+      "Republic of the Congo",
+      "Cook Islands",
+      "Costa Rica",
+      "Croatia",
+      "Cuba",
+      "Cyprus",
+      "Czech Republic",
+      "Cote d'Ivoire",
+      "Denmark",
+      "Djibouti",
+      "Dominica",
+      "Dominican Republic",
+      "Ecuador",
+      "Egypt",
+      "El Salvador",
+      "Equatorial Guinea",
+      "Eritrea",
+      "Estonia",
+      "Ethiopia",
+      "Falkland Islands",
+      "Faroe Islands",
+      "Fiji",
+      "Finland",
+      "France",
+      "French Guiana",
+      "French Polynesia",
+      "French Southern Territories",
+      "Gabon",
+      "Gambia",
+      "Georgia",
+      "Germany",
+      "Ghana",
+      "Gibraltar",
+      "Greece",
+      "Greenland",
+      "Grenada",
+      "Guadeloupe",
+      "Guam",
+      "Guatemala",
+      "Guernsey",
+      "Guinea",
+      "GuineaBissau",
+      "Guyana",
+      "Haiti",
+      "Heard Island and McDonald Islands",
+      "Honduras",
+      "Hong Kong",
+      "Hungary",
+      "Iceland",
+      "India",
+      "Indonesia",
+      "Iran",
+      "Iraq",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Jersey",
+      "Jordan",
+      "Kazakhstan",
+      "Kenya",
+      "Kiribati",
+      "Kosovo",
+      "Kuwait",
+      "Kyrgyzstan",
+      "Laos",
+      "Latvia",
+      "Lebanon",
+      "Lesotho",
+      "Liberia",
+      "Libya",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg",
+      "Macao",
+      "North Macedonia",
+      "Madagascar",
+      "Malawi",
+      "Malaysia",
+      "Maldives",
+      "Mali",
+      "Malta",
+      "Marshall Islands",
+      "Martinique",
+      "Mauritania",
+      "Mauritius",
+      "Mayotte",
+      "Mexico",
+      "Micronesia",
+      "Moldova",
+      "Monaco",
+      "Mongolia",
+      "Montenegro",
+      "Montserrat",
+      "Morocco",
+      "Mozambique",
+      "Myanmar",
+      "Namibia",
+      "Nauru",
+      "Nepal",
+      "Netherlands",
+      "Netherlands Antilles",
+      "New Caledonia",
+      "New Zealand",
+      "Nicaragua",
+      "Niger",
+      "Nigeria",
+      "Niue",
+      "Norfolk Island",
+      "North Korea",
+      "Northern Ireland",
+      "Northern Mariana Islands",
+      "Norway",
+      "Oman",
+      "Pakistan",
+      "Palau",
+      "Palestine",
+      "Panama",
+      "Papua New Guinea",
+      "Paraguay",
+      "Peru",
+      "Philippines",
+      "Pitcairn",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "Qatar",
+      "Reunion",
+      "Romania",
+      "Russia",
+      "Rwanda",
+      "Saint Helena",
+      "Saint Kitts And Nevis",
+      "Saint Lucia",
+      "Saint Pierre and Miquelon",
+      "Saint Vincent And The Grenadines",
+      "Samoa",
+      "San Marino",
+      "Sao Tome and Principe",
+      "Saudi Arabia",
+      "Senegal",
+      "Serbia",
+      "Serbia and Montenegro",
+      "Seychelles",
+      "Sierra Leone",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "Solomon Islands",
+      "Somalia",
+      "South Africa",
+      "South Georgia and the South Sandwich Islands",
+      "South Korea",
+      "Spain",
+      "Sri Lanka",
+      "Sudan",
+      "Suriname",
+      "Svalbard And Jan Mayen",
+      "Eswatini",
+      "Sweden",
+      "Switzerland",
+      "Syria",
+      "Taiwan",
+      "Tajikistan",
+      "Tanzania",
+      "Thailand",
+      "Democratic Republic of the Congo",
+      "Timor-Leste",
+      "Togo",
+      "Tokelau",
+      "Tonga",
+      "Trinidad and Tobago",
+      "Tunisia",
+      "Türkiye",
+      "Turkmenistan",
+      "Turks And Caicos Islands",
+      "Tuvalu",
+      "Virgin Islands",
+      "Uganda",
+      "Ukraine",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States",
+      "United States Minor Outlying Islands",
+      "Uruguay",
+      "Uzbekistan",
+      "Vanuatu",
+      "Vatican",
+      "Venezuela",
+      "Vietnam",
+      "Wallis and Futuna",
+      "Western Sahara",
+      "Yemen",
+      "Zambia",
+      "Zimbabwe",
+      "Aland Islands"
+    ]
+  },
+  "Country_Code": {
+    "label": "Country Code",
+    "type": "text",
+    "values": []
+  },
+  "Single_Line_53": {
+    "label": "Address",
+    "type": "text",
+    "values": []
+  },
+  "CEU_Info1": {
+    "label": "CEU Info",
+    "type": "textarea",
+    "values": []
+  },
+  "Zoom_Link": {
+    "label": "Zoom Link",
+    "type": "text",
+    "values": []
+  },
+  "Facilitator_Packet_Date": {
+    "label": "Facilitator Packet Date",
+    "type": "date",
+    "values": []
+  },
+  "Times1": {
+    "label": "Times",
+    "type": "textarea",
+    "values": []
+  },
+  "Packet_Done": {
+    "label": "Facil Packet Done",
+    "type": "boolean",
+    "values": []
+  },
+  "Faciliator_Packet_Method": {
+    "label": "Faciliator Packet Method",
+    "type": "date",
+    "values": []
+  },
+  "Facilitator": {
+    "label": "Facilitator",
+    "type": "text",
+    "values": []
+  },
+  "TAF_PAF": {
+    "label": "TAF / PAF",
+    "type": "text",
+    "values": []
+  },
+  "Class_Admin": {
+    "label": "Class Admin",
+    "type": "text",
+    "values": []
+  },
+  "Shipping_Delivery_Pickup_Instructions": {
+    "label": "Shipping Delivery/Pickup Instructions",
+    "type": "textarea",
+    "values": []
+  },
+  "Main_Tracking": {
+    "label": "Main Tracking No.",
+    "type": "text",
+    "values": []
+  },
+  "No_of_Boxes_Packed": {
+    "label": "No. of Boxes Packed/Shipped",
+    "type": "integer",
+    "values": []
+  },
+  "Boxes_Delivered": {
+    "label": "All Boxes Delivered",
+    "type": "date",
+    "values": []
+  },
+  "Pick_Up_Date": {
+    "label": "Return Shipment Pick-Up Date",
+    "type": "date",
+    "values": []
+  },
+  "Class_Confirmed": {
+    "label": "Class Confirmed",
+    "type": "date",
+    "values": []
+  },
+  "Teacher_Confirmed": {
+    "label": "Teacher Confirmed",
+    "type": "date",
+    "values": []
+  },
+  "TA_s_Confirmed": {
+    "label": "TA's Confirmed",
+    "type": "date",
+    "values": []
+  },
+  "Translator_Confirmed": {
+    "label": "Translator Confirmed",
+    "type": "date",
+    "values": []
+  },
+  "Teacher_Info_Sheet_Sent": {
+    "label": "Teacher Info Sheet Sent",
+    "type": "date",
+    "values": []
+  },
+  "Teacher_Pay_Confirmed": {
+    "label": "Teacher Pay Confirmed",
+    "type": "date",
+    "values": []
+  },
+  "Class_Supplies_A_V_Confirmed": {
+    "label": "Class Supplies / A/V Confirmed",
+    "type": "date",
+    "values": []
+  },
+  "Invoiced_Home_Airport_Travel": {
+    "label": "Invoiced - Home Airport Travel",
+    "type": "date",
+    "values": []
+  },
+  "Invoiced_Travel": {
+    "label": "Invoiced - Travel",
+    "type": "date",
+    "values": []
+  },
+  "Invoiced_Registrations": {
+    "label": "Invoiced - Registrations",
+    "type": "date",
+    "values": []
+  },
+  "Invoiced_Seminar_Developer_Royalty": {
+    "label": "Invoiced - Seminar Developer Royalty",
+    "type": "date",
+    "values": []
+  },
+  "Home_Airport_Travel_Costs": {
+    "label": "Home Airport Travel Costs",
+    "type": "date",
+    "values": []
+  },
+  "Travel_Costs": {
+    "label": "Travel Costs",
+    "type": "date",
+    "values": []
+  },
+  "Product_Order_Placed": {
+    "label": "Product Order Placed",
+    "type": "date",
+    "values": []
+  },
+  "Study_Guides_Confirmed": {
+    "label": "Study Guides Confirmed",
+    "type": "date",
+    "values": []
+  },
+  "Income_Account2": {
+    "label": "Income_Account",
+    "type": "text",
+    "values": []
+  },
+  "Commission_Rate_ESR_Admin1": {
+    "label": "Commission Rate (ESR / Admin)",
+    "type": "double",
+    "values": []
+  },
+  "Data_Entry_Complete": {
+    "label": "Data Entry Complete",
+    "type": "date",
+    "values": []
+  },
+  "Class_Closed_IAHP_Feed": {
+    "label": "Class Closed - IAHP Feed",
+    "type": "boolean",
+    "values": []
+  },
+  "No_of_Participants_Attended": {
+    "label": "No of Participants Attended",
+    "type": "integer",
+    "values": []
+  },
+  "Class_Closed_Roster_Check": {
+    "label": "Class Closed - Roster Check",
+    "type": "boolean",
+    "values": []
+  },
+  "Total_Registrations": {
+    "label": "Total Registrations",
+    "type": "integer",
+    "values": []
+  },
+  "Class_Closed": {
+    "label": "Class Closed",
+    "type": "date",
+    "values": []
+  },
+  "No_Registration_Next_Level": {
+    "label": "No. Registration Next Level",
+    "type": "integer",
+    "values": []
+  },
+  "Hotel_Commission_Amount": {
+    "label": "Hotel Commission Amount",
+    "type": "currency",
+    "values": []
+  },
+  "Bonus_Pool_Amount": {
+    "label": "Bonus Pool Amount",
+    "type": "currency",
+    "values": []
+  },
+  "Total_Voucher_Amount": {
+    "label": "Total Voucher Amount",
+    "type": "currency",
+    "values": []
+  },
+  "Hotel_Commission_Received": {
+    "label": "Hotel Commission Received",
+    "type": "date",
+    "values": []
+  },
+  "Commissions_Earned": {
+    "label": "Commissions Earned",
+    "type": "currency",
+    "values": []
+  },
+  "Bonus_Pool_Payroll_Date": {
+    "label": "Bonus Pool Payroll Date",
+    "type": "date",
+    "values": []
+  },
+  "Promo_Sponsor_Compensated": {
+    "label": "Promo Sponsor Compensated",
+    "type": "currency",
+    "values": []
+  },
+  "Seminar_Developer_Royalty": {
+    "label": "Seminar Developer Royalty",
+    "type": "currency",
+    "values": []
+  },
+  "No_of_Rooms_Blocked": {
+    "label": "No. of Rooms Blocked",
+    "type": "integer",
+    "values": []
+  },
+  "Cut_Off_Date": {
+    "label": "Group Cut-Off Date",
+    "type": "date",
+    "values": []
+  },
+  "Registration_Phone": {
+    "label": "Registration Phone",
+    "type": "phone",
+    "values": []
+  },
+  "Reservation_Link": {
+    "label": "Reservation Link",
+    "type": "website",
+    "values": []
+  },
+  "Group_Discount_Name_Code": {
+    "label": "Group Discount Name/Code",
+    "type": "text",
+    "values": []
+  },
+  "Same_as_Meeting_Site": {
+    "label": "Same as Meeting Site",
+    "type": "boolean",
+    "values": []
+  },
+  "Sleeping_Room_Rate": {
+    "label": "Sleeping Room Rate",
+    "type": "currency",
+    "values": []
+  },
+  "Meeting_Planning_Done": {
+    "label": "Meeting Planning Done",
+    "type": "boolean",
+    "values": []
+  },
+  "Commissionable_Rooms": {
+    "label": "Commissionable Rooms",
+    "type": "integer",
+    "values": []
+  },
+  "Commissions_Invoice_Sent": {
+    "label": "Commissions Invoice Sent",
+    "type": "boolean",
+    "values": []
+  },
+  "TAs_to_Students_Ratio1": {
+    "label": "TAs to Students- Ratio",
+    "type": "double",
+    "values": []
+  },
+  "Staff_Rooms_Booked": {
+    "label": "Staff Rooms Booked",
+    "type": "boolean",
+    "values": []
+  },
+  "Course_Details_Sent_to_Location": {
+    "label": "Course Details Sent to Location",
+    "type": "boolean",
+    "values": []
+  },
+  "BEOs_Completed": {
+    "label": "BEOs Completed",
+    "type": "boolean",
+    "values": []
+  },
+  "Class_Template_Owner": {
+    "label": "Class Template Owner",
+    "type": "userlookup",
+    "values": []
+  },
+  "Meeting_Site": {
+    "label": "Meeting Site Name",
+    "type": "lookup",
+    "values": []
+  },
+  "Room_Name": {
+    "label": "Room Share Group",
+    "type": "text",
+    "values": []
+  },
+  "nearby_distance__s": {
+    "label": "Distance",
+    "type": "double",
+    "values": []
+  },
+  "Product_Type": {
+    "label": "Product Type",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Certifications",
+      "Core-Paks",
+      "Discounts",
+      "Foundation",
+      "Gift Certificate",
+      "Memberships",
+      "Online Programs and Videos",
+      "Other",
+      "Royalty Items",
+      "Services"
+    ]
+  },
+  "PEI": {
+    "label": "PEI",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Class_Group": {
+    "label": "Class Group",
+    "type": "lookup",
+    "values": []
+  },
+  "Send_A_V": {
+    "label": "Send A/V",
+    "type": "boolean",
+    "values": []
+  },
+  "A_V_Retuned_or_Not_Sent": {
+    "label": "A/V Retuned (or Not Sent)",
+    "type": "boolean",
+    "values": []
+  },
+  "AVContactInfo": {
+    "label": "A/V Contact Info",
+    "type": "textarea",
+    "values": []
+  },
+  "No_of_Boxes_Received": {
+    "label": "No. of Boxes Received",
+    "type": "integer",
+    "values": []
+  },
+  "Return_Tracking_No": {
+    "label": "Return Tracking No.",
+    "type": "text",
+    "values": []
+  },
+  "No_of_Boxes_Returning": {
+    "label": "No. of Boxes Returning",
+    "type": "integer",
+    "values": []
+  },
+  "PPA_Product_Sales": {
+    "label": "PPA Product Sales",
+    "type": "integer",
+    "values": []
+  },
+  "Custom_Price": {
+    "label": "Custom Price",
+    "type": "currency",
+    "values": []
+  },
+  "Billing_Country_Code": {
+    "label": "Meeting Site Country Code",
+    "type": "text",
+    "values": []
+  },
+  "Billing_State_Province": {
+    "label": "Meeting Site State/Province",
+    "type": "text",
+    "values": []
+  },
+  "Billing_Zip": {
+    "label": "Meeting Site Zip",
+    "type": "text",
+    "values": []
+  },
+  "Billing_Address_1": {
+    "label": "Meeting Site Address 1",
+    "type": "text",
+    "values": []
+  },
+  "Billing_Address_2": {
+    "label": "Meeting Site Address 2",
+    "type": "text",
+    "values": []
+  },
+  "Billing_City": {
+    "label": "Meeting Site City",
+    "type": "text",
+    "values": []
+  },
+  "Billing_Country": {
+    "label": "Meeting Site Country",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Afghanistan",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antarctica",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruban",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados",
+      "Belarus",
+      "Belgium",
+      "Belize",
+      "Benin",
+      "Bermuda",
+      "Bhutan",
+      "Bolivia",
+      "Bosnia and Herzegovina",
+      "Botswana",
+      "Bouvet Island",
+      "Brazil",
+      "British Indian Ocean Territory",
+      "British Virgin Islands",
+      "Brunei",
+      "Bulgaria",
+      "Burkina Faso",
+      "Burundi",
+      "Cambodia",
+      "Cameroon",
+      "Canada",
+      "Cape Verde",
+      "Cayman Islands",
+      "Central African Republic",
+      "Chad",
+      "Chile",
+      "China",
+      "Christmas Island",
+      "Cocos Islands",
+      "Colombia",
+      "Comoros",
+      "Republic of the Congo",
+      "Cook Islands",
+      "Costa Rica",
+      "Croatia",
+      "Cuba",
+      "Cyprus",
+      "Czech Republic",
+      "Cote d'Ivoire",
+      "Denmark",
+      "Djibouti",
+      "Dominica",
+      "Dominican Republic",
+      "Ecuador",
+      "Egypt",
+      "El Salvador",
+      "Equatorial Guinea",
+      "Eritrea",
+      "Estonia",
+      "Ethiopia",
+      "Falkland Islands",
+      "Faroe Islands",
+      "Fiji",
+      "Finland",
+      "France",
+      "French Guiana",
+      "French Polynesia",
+      "French Southern Territories",
+      "Gabon",
+      "Gambia",
+      "Georgia",
+      "Germany",
+      "Ghana",
+      "Gibraltar",
+      "Greece",
+      "Greenland",
+      "Grenada",
+      "Guadeloupe",
+      "Guam",
+      "Guatemala",
+      "Guernsey",
+      "Guinea",
+      "GuineaBissau",
+      "Guyana",
+      "Haiti",
+      "Heard Island and McDonald Islands",
+      "Honduras",
+      "Hong Kong",
+      "Hungary",
+      "Iceland",
+      "India",
+      "Indonesia",
+      "Iran",
+      "Iraq",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Jersey",
+      "Jordan",
+      "Kazakhstan",
+      "Kenya",
+      "Kiribati",
+      "Kosovo",
+      "Kuwait",
+      "Kyrgyzstan",
+      "Laos",
+      "Latvia",
+      "Lebanon",
+      "Lesotho",
+      "Liberia",
+      "Libya",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg",
+      "Macao",
+      "North Macedonia",
+      "Madagascar",
+      "Malawi",
+      "Malaysia",
+      "Maldives",
+      "Mali",
+      "Malta",
+      "Marshall Islands",
+      "Martinique",
+      "Mauritania",
+      "Mauritius",
+      "Mayotte",
+      "Mexico",
+      "Micronesia",
+      "Moldova",
+      "Monaco",
+      "Mongolia",
+      "Montenegro",
+      "Montserrat",
+      "Morocco",
+      "Mozambique",
+      "Myanmar",
+      "Namibia",
+      "Nauru",
+      "Nepal",
+      "Netherlands",
+      "Netherlands Antilles",
+      "New Caledonia",
+      "New Zealand",
+      "Nicaragua",
+      "Niger",
+      "Nigeria",
+      "Niue",
+      "Norfolk Island",
+      "North Korea",
+      "Northern Ireland",
+      "Northern Mariana Islands",
+      "Norway",
+      "Oman",
+      "Pakistan",
+      "Palau",
+      "Palestine",
+      "Panama",
+      "Papua New Guinea",
+      "Paraguay",
+      "Peru",
+      "Philippines",
+      "Pitcairn",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "Qatar",
+      "Reunion",
+      "Romania",
+      "Russia",
+      "Rwanda",
+      "Saint Helena",
+      "Saint Kitts And Nevis",
+      "Saint Lucia",
+      "Saint Pierre and Miquelon",
+      "Saint Vincent And The Grenadines",
+      "Samoa",
+      "San Marino",
+      "Sao Tome and Principe",
+      "Saudi Arabia",
+      "Senegal",
+      "Serbia",
+      "Serbia and Montenegro",
+      "Seychelles",
+      "Sierra Leone",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "Solomon Islands",
+      "Somalia",
+      "South Africa",
+      "South Georgia and the South Sandwich Islands",
+      "South Korea",
+      "Spain",
+      "Sri Lanka",
+      "Sudan",
+      "Suriname",
+      "Svalbard And Jan Mayen",
+      "Eswatini",
+      "Sweden",
+      "Switzerland",
+      "Syria",
+      "Taiwan",
+      "Tajikistan",
+      "Tanzania",
+      "Thailand",
+      "Democratic Republic of the Congo",
+      "Timor-Leste",
+      "Togo",
+      "Tokelau",
+      "Tonga",
+      "Trinidad and Tobago",
+      "Tunisia",
+      "Türkiye",
+      "Turkmenistan",
+      "Turks And Caicos Islands",
+      "Tuvalu",
+      "Virgin Islands",
+      "Uganda",
+      "Ukraine",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States",
+      "United States Minor Outlying Islands",
+      "Uruguay",
+      "Uzbekistan",
+      "Vanuatu",
+      "Vatican",
+      "Venezuela",
+      "Vietnam",
+      "Wallis and Futuna",
+      "Western Sahara",
+      "Yemen",
+      "Zambia",
+      "Zimbabwe",
+      "Aland Islands"
+    ]
+  },
+  "Company_Name": {
+    "label": "Company Name",
+    "type": "text",
+    "values": []
+  },
+  "Sales_Rep_Contact_info": {
+    "label": "Sales Rep Contact info.",
+    "type": "textarea",
+    "values": []
+  },
+  "A_V_Equip_Available_Ordered": {
+    "label": "A/V Equip Available/Ordered",
+    "type": "multiselectpicklist",
+    "values": [
+      "Projector",
+      "Screen",
+      "Microphone/Sound System"
+    ]
+  },
+  "No_of_Massage_Tables": {
+    "label": "No of Massage Tables Arranged",
+    "type": "integer",
+    "values": []
+  },
+  "No_of_Massage_Tables_Needed": {
+    "label": "No of Massage Tables Needed",
+    "type": "integer",
+    "values": []
+  },
+  "Massage_Tables_Needed1": {
+    "label": "Massage Tables Needed",
+    "type": "boolean",
+    "values": []
+  },
+  "Products_Classes_to_Promote": {
+    "label": "Products/Classes to Promote",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Products_Classes_to_Promote1": {
+    "label": "Products/Classes to Promote.",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Site_Categories": {
+    "label": "Site Categories",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Domestic_International": {
+    "label": "Domestic/International",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Domestic",
+      "International"
+    ]
+  },
+  "CEU_Approved_Professions": {
+    "label": "CEU Approved Professions",
+    "type": "multiselectpicklist",
+    "values": [
+      "Acupuncture",
+      "Athletic Trainer",
+      "Chiropractic",
+      "Counseling",
+      "Dentistry",
+      "Integrative Medicine",
+      "Layperson",
+      "Massage Therapy",
+      "Medical Doctor",
+      "Movement",
+      "Naturopathy",
+      "Nursing",
+      "Occupational Therapy",
+      "Osteopathy",
+      "Physical Therapy",
+      "Professional Kinesiology",
+      "Psychology",
+      "Physicians Assistant",
+      "Public Health Medical Degree",
+      "Rolfing",
+      "Speech Therapy",
+      "Traditional Chinese Medicine",
+      "Veterinarian",
+      "Yoga Therpay"
+    ]
+  },
+  "Registration_Emails_Needed": {
+    "label": "Registration Emails Needed",
+    "type": "boolean",
+    "values": []
+  },
+  "Class_City1": {
+    "label": "Class City",
+    "type": "lookup",
+    "values": []
+  },
+  "ESR": {
+    "label": "ESR",
+    "type": "lookup",
+    "values": []
+  },
+  "Latitude": {
+    "label": "Latitude",
+    "type": "text",
+    "values": []
+  },
+  "Longitude": {
+    "label": "Longitude",
+    "type": "text",
+    "values": []
+  },
+  "City_Surcharge": {
+    "label": "City Surcharge",
+    "type": "currency",
+    "values": []
+  },
+  "Group_Room_Rate": {
+    "label": "Group Room Rate",
+    "type": "text",
+    "values": []
+  },
+  "Creator_ID": {
+    "label": "Creator ID",
+    "type": "text",
+    "values": []
+  }
+}

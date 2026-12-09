@@ -1,0 +1,142 @@
+{
+  "Name": {
+    "label": "Last Name",
+    "type": "text",
+    "values": []
+  },
+  "Owner": {
+    "label": "Room Share Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Email": {
+    "label": "Email",
+    "type": "email",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Unsubscribed_Mode": {
+    "label": "Unsubscribed Mode",
+    "type": "picklist",
+    "values": [
+      "Consent form",
+      "Manual",
+      "Unsubscribe link",
+      "Zoho campaigns"
+    ]
+  },
+  "Unsubscribed_Time": {
+    "label": "Unsubscribed Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Record_Image": {
+    "label": "Profile Image",
+    "type": "profileimage",
+    "values": []
+  },
+  "Customer": {
+    "label": "Customer",
+    "type": "lookup",
+    "values": []
+  },
+  "Room_Share_Status": {
+    "label": "Room Share Status",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Active",
+      "Matched",
+      "Closed"
+    ]
+  },
+  "Matched_With": {
+    "label": "Matched With",
+    "type": "lookup",
+    "values": []
+  },
+  "Mobile": {
+    "label": "Mobile",
+    "type": "integer",
+    "values": []
+  },
+  "State": {
+    "label": "State",
+    "type": "text",
+    "values": []
+  },
+  "City": {
+    "label": "City",
+    "type": "text",
+    "values": []
+  },
+  "First_name": {
+    "label": "First name",
+    "type": "text",
+    "values": []
+  },
+  "Class_Date": {
+    "label": "Class Start Date",
+    "type": "text",
+    "values": []
+  },
+  "Contact_method": {
+    "label": "Contact method",
+    "type": "textarea",
+    "values": []
+  },
+  "Room_Share_Group": {
+    "label": "Room Share Group",
+    "type": "text",
+    "values": []
+  },
+  "Class_End_Date": {
+    "label": "Class End Date",
+    "type": "text",
+    "values": []
+  },
+  "NetSuite_ID": {
+    "label": "NetSuite ID",
+    "type": "text",
+    "values": []
+  },
+  "Internal_ID": {
+    "label": "Internal ID",
+    "type": "text",
+    "values": []
+  },
+  "Class": {
+    "label": "Class",
+    "type": "lookup",
+    "values": []
+  },
+  "Registered_Class": {
+    "label": "Registered Class",
+    "type": "lookup",
+    "values": []
+  },
+  "Staff_Activity": {
+    "label": "Staff Activity",
+    "type": "lookup",
+    "values": []
+  },
+  "Class_Groups": {
+    "label": "Class Groups",
+    "type": "lookup",
+    "values": []
+  }
+}

@@ -1,0 +1,58 @@
+{"timestamp":"2026-12-03T06:30:37.750Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-03T06:30:37.819Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-03T06:30:37.828Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-03T06:31:12.746Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-03T06:31:12.794Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-03T06:31:12.798Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-03T06:31:24.700Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-03T06:31:24.745Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-03T06:31:24.760Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-03T11:18:18.107Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-03T11:18:18.366Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-03T11:18:18.604Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-03T11:18:52.692Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-03T11:18:52.745Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-03T11:18:52.749Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-07T12:47:11.493Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-07T12:47:11.549Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-07T12:47:11.553Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-07T12:51:02.377Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-07T12:51:02.529Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-07T12:51:02.546Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-07T12:53:52.829Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-07T12:53:53.043Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-07T12:53:53.064Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-07T16:26:12.860Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-07T16:26:13.171Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-07T16:26:13.199Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-07T16:27:54.811Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-07T16:27:54.881Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-07T16:27:54.890Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-08T04:34:07.710Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-08T04:34:07.909Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-08T04:34:07.930Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-08T04:34:29.440Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-08T04:34:29.462Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-08T04:34:29.463Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-08T04:34:37.470Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-08T04:34:37.538Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-08T04:34:37.540Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-08T16:55:34.169Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-08T16:55:34.321Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-08T16:55:34.341Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-08T16:57:51.670Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-08T16:57:51.703Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-08T16:57:51.710Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-09T04:26:32.143Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-09T04:26:32.199Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-09T04:26:32.202Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-09T04:28:05.852Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-09T04:28:05.906Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-09T04:28:05.918Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-09T04:28:05.934Z","level":"error","component":"Process","message":"Uncaught Exception","metadata":{"name":"Error","message":"EPIPE: broken pipe, write","stack":"Error: EPIPE: broken pipe, write\n    at Socket._write (node:internal/net:75:18)\n    at writeOrBuffer (node:internal/streams/writable:574:12)\n    at _write (node:internal/streams/writable:503:10)\n    at Writable.write (node:internal/streams/writable:512:10)\n    at Logger.log (file:///C:/Users/naren/OneDrive/Desktop/after%20effects%20MCP/dist/logging/logger.js:60:24)\n    at Logger.warn (file:///C:/Users/naren/OneDrive/Desktop/after%20effects%20MCP/dist/logging/logger.js:84:14)\n    at ExtendScriptAdapter.detectExecutable (file:///C:/Users/naren/OneDrive/Desktop/after%20effects%20MCP/dist/bridge/extendscript/executor.js:54:16)\n    at new ExtendScriptAdapter (file:///C:/Users/naren/OneDrive/Desktop/after%20effects%20MCP/dist/bridge/extendscript/executor.js:18:14)\n    at file:///C:/Users/naren/OneDrive/Desktop/after%20effects%20MCP/dist/bridge/extendscript/executor.js:384:36\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)"}}
+{"timestamp":"2026-12-09T05:31:31.770Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-09T05:31:31.805Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-09T05:31:31.807Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}
+{"timestamp":"2026-12-09T05:32:02.843Z","level":"warn","component":"ExtendScriptAdapter","message":"No Adobe After Effects executable detected on system."}
+{"timestamp":"2026-12-09T05:32:02.878Z","level":"info","component":"Server","message":"Connecting After Effects MCP server to stdio transport..."}
+{"timestamp":"2026-12-09T05:32:02.880Z","level":"info","component":"Server","message":"After Effects MCP Server connected and ready."}

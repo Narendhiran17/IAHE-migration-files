@@ -1,0 +1,7 @@
+2026-12-02 22:32:53,967 [INFO] migration.runner: Extracting NetSuite customer 909082...
+2026-12-02 22:36:00,285 [INFO] migration.runner: NetSuite counts: customer=1, addresses=1, contacts=0, licenses=1, notes=4, txs=43, lines=206, items=35, messages=56, subs=5, ta=[4]
+2026-12-02 22:36:14,746 [INFO] migration.zoho: Module Accounts: stripped non-existent CRM fields ['Customer_ID', 'NS_Internal_ID', 'NS_Raw_JSON']
+2026-12-02 22:36:21,006 [INFO] migration.zoho: Module Sales_Orders: stripped non-existent CRM fields ['Description', 'Due_Date', 'NS_Internal_ID']
+2026-12-02 22:36:23,537 [INFO] migration.zoho: Module Invoices: stripped non-existent CRM fields ['NS_Internal_ID']
+2026-12-02 22:36:30,978 [WARNING] migration.zoho: Failed to list Notes on Accounts/7422881000011858013: {"code":"REQUIRED_PARAM_MISSING","details":{"param_name":"fields"},"message":"One of the expected parameter is missing","status":"error"}
+

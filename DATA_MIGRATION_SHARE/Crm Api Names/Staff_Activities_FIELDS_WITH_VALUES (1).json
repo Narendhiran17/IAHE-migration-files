@@ -1,0 +1,278 @@
+{
+  "Name": {
+    "label": "Staff Activities Name",
+    "type": "text",
+    "values": []
+  },
+  "Owner": {
+    "label": "Staff Activities Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Email": {
+    "label": "Email",
+    "type": "email",
+    "values": []
+  },
+  "Created_Time": {
+    "label": "Created Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Modified_Time": {
+    "label": "Modified Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Unsubscribed_Mode": {
+    "label": "Unsubscribed Mode",
+    "type": "picklist",
+    "values": [
+      "Consent form",
+      "Manual",
+      "Unsubscribe link",
+      "Zoho campaigns"
+    ]
+  },
+  "Unsubscribed_Time": {
+    "label": "Unsubscribed Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Record_Image": {
+    "label": "Profile Image",
+    "type": "profileimage",
+    "values": []
+  },
+  "Customer": {
+    "label": "Staff .",
+    "type": "lookup",
+    "values": []
+  },
+  "Date": {
+    "label": "Date",
+    "type": "date",
+    "values": []
+  },
+  "Doc_No": {
+    "label": "Doc. No.",
+    "type": "autonumber",
+    "values": []
+  },
+  "Status": {
+    "label": "Status",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Void",
+      "Registered",
+      "Interested",
+      "Waitlisted"
+    ]
+  },
+  "Memo": {
+    "label": "Memo",
+    "type": "text",
+    "values": []
+  },
+  "Exclude_from_Electronic_Bank_Payments_Processing": {
+    "label": "Exclude from Electronic Bank Payments Processing",
+    "type": "boolean",
+    "values": []
+  },
+  "First_Name": {
+    "label": "First Name",
+    "type": "text",
+    "values": []
+  },
+  "Override_Prerequisite": {
+    "label": "Override Prerequisite",
+    "type": "boolean",
+    "values": []
+  },
+  "Last_Name": {
+    "label": "Last Name",
+    "type": "text",
+    "values": []
+  },
+  "Eval_APPR_Lecture_Stu": {
+    "label": "Eval APPR Lecture-Stu",
+    "type": "text",
+    "values": []
+  },
+  "Room_Share_Requested": {
+    "label": "Room Share Requested",
+    "type": "boolean",
+    "values": []
+  },
+  "Evaluation_Score_Stu": {
+    "label": "Evaluation Score-Stu",
+    "type": "text",
+    "values": []
+  },
+  "Eval_APPR_Lecture_Teach": {
+    "label": "Eval APPR Lecture-Teach",
+    "type": "text",
+    "values": []
+  },
+  "Massage_Tables": {
+    "label": "Massage Tables",
+    "type": "text",
+    "values": []
+  },
+  "Eval_APPR_Demo_Stu": {
+    "label": "Eval APPR Demo-Stu",
+    "type": "text",
+    "values": []
+  },
+  "Eval_APPR_Demo_Teacher": {
+    "label": "Eval APPR Demo-Teacher",
+    "type": "text",
+    "values": []
+  },
+  "Staff_Confirm": {
+    "label": "Staff Confirm",
+    "type": "boolean",
+    "values": []
+  },
+  "Resend_Last_Email": {
+    "label": "Resend Last Email?",
+    "type": "boolean",
+    "values": []
+  },
+  "Opportunity": {
+    "label": "Opportunity",
+    "type": "text",
+    "values": []
+  },
+  "Certificate_CEU_Doc_Needed": {
+    "label": "Certificate/CEU Doc Needed",
+    "type": "date",
+    "values": []
+  },
+  "Exp_Close": {
+    "label": "Exp. Close",
+    "type": "date",
+    "values": []
+  },
+  "Department": {
+    "label": "Department",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "ACSTA",
+      "Barral Institute, dba Jamco",
+      "Barral Institute, Inc. C-Corp",
+      "Foundation, JEU",
+      "IAHE, Inc. C-Corp",
+      "Travel Concierge, Inc. C-Corp",
+      "Upledger Barral Productions Inc",
+      "Upledger Enterprises, dba Jamco",
+      "Upledger Intl. Enter. S-Corp"
+    ]
+  },
+  "Staff_Role": {
+    "label": "Staff Role",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Accompanying Therapist",
+      "Administrator",
+      "Apprentice",
+      "Auditor",
+      "Booth Therapy Professional",
+      "Camera Operator",
+      "Cancelled",
+      "Cancer Therapy Support Client",
+      "Cancer Therapy Support Program Volunteer",
+      "Certified Teaching Assistant",
+      "Curriculum Assistant Teacher",
+      "Demonstration Patient",
+      "Dissection Technician",
+      "Dissector",
+      "Educational Partner",
+      "Facilitator",
+      "Instructor 1",
+      "Instructor 2",
+      "IP Adjunctive Therapist",
+      "IP Primary Therapist",
+      "IP Program Director",
+      "IP Research Director",
+      "IP Study Assistant",
+      "IP Support Therapist",
+      "IP Therapy Team Coordinator",
+      "Marketer",
+      "Medical Director",
+      "Participant Facilitator",
+      "Preceptor",
+      "Speaker",
+      "Sponsor",
+      "Staff Demo",
+      "Staff Teaching Assistant",
+      "TA Facilitator",
+      "Teaching Assistant",
+      "Teaching Assistant Candidate",
+      "Translator"
+    ]
+  },
+  "Internal_ID": {
+    "label": "Internal ID",
+    "type": "text",
+    "values": []
+  },
+  "NetSuite_ID": {
+    "label": "NetSuite ID",
+    "type": "text",
+    "values": []
+  },
+  "Room_Share_Contact_Method": {
+    "label": "Room Share Contact Method",
+    "type": "textarea",
+    "values": []
+  },
+  "Prerequisite_Status": {
+    "label": "Prerequisite Status",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Eligible",
+      "Not Eligible",
+      "Override Approved"
+    ]
+  },
+  "Class": {
+    "label": "Class",
+    "type": "lookup",
+    "values": []
+  },
+  "Description": {
+    "label": "Description",
+    "type": "textarea",
+    "values": []
+  },
+  "Start_Date": {
+    "label": "Start Date",
+    "type": "date",
+    "values": []
+  },
+  "End_Date": {
+    "label": "End Date",
+    "type": "date",
+    "values": []
+  }
+}

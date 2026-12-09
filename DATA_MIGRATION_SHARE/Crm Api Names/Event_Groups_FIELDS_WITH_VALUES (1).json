@@ -1,0 +1,82 @@
+{
+  "Name": {
+    "label": "Event Groups Name",
+    "type": "text",
+    "values": []
+  },
+  "Owner": {
+    "label": "Event Groups Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Email": {
+    "label": "Email",
+    "type": "email",
+    "values": []
+  },
+  "Created_Time": {
+    "label": "Created Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Modified_Time": {
+    "label": "Modified Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Unsubscribed_Mode": {
+    "label": "Unsubscribed Mode",
+    "type": "picklist",
+    "values": [
+      "Consent form",
+      "Manual",
+      "Unsubscribe link",
+      "Zoho campaigns"
+    ]
+  },
+  "Unsubscribed_Time": {
+    "label": "Unsubscribed Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Record_Image": {
+    "label": "Profile Image",
+    "type": "profileimage",
+    "values": []
+  },
+  "End_Date": {
+    "label": "End Date",
+    "type": "date",
+    "values": []
+  },
+  "City": {
+    "label": "City",
+    "type": "text",
+    "values": []
+  },
+  "Start_Date": {
+    "label": "Start Date",
+    "type": "date",
+    "values": []
+  },
+  "Connected_To__s": {
+    "label": "Connected To",
+    "type": "multi_module_lookup",
+    "values": []
+  }
+}

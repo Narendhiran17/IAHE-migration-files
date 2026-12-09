@@ -1,0 +1,1064 @@
+{
+  "Owner": {
+    "label": "Meeting Site Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Deal_Name": {
+    "label": "Last Name/Company  Name",
+    "type": "text",
+    "values": []
+  },
+  "Stage": {
+    "label": "Stage",
+    "type": "picklist",
+    "values": [
+      "Potential Meeting Site",
+      "Needs Analysis",
+      "Proposal/Price Quote",
+      "Site Usable",
+      "Site Unusable"
+    ]
+  },
+  "Next_Step": {
+    "label": "Name",
+    "type": "text",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Lead_Conversion_Time": {
+    "label": "Lead Conversion Time",
+    "type": "integer",
+    "values": []
+  },
+  "Sales_Cycle_Duration": {
+    "label": "Sales Cycle Duration",
+    "type": "integer",
+    "values": []
+  },
+  "Overall_Sales_Duration": {
+    "label": "Overall Sales Duration",
+    "type": "integer",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Change_Log_Time__s": {
+    "label": "Change Log Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Stage_Modified_Time": {
+    "label": "Stage Modified Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Office_Phone": {
+    "label": "ALT. Phone",
+    "type": "phone",
+    "values": []
+  },
+  "Mobile_Phone": {
+    "label": "Meeting Site Phone",
+    "type": "phone",
+    "values": []
+  },
+  "nearby_distance__s": {
+    "label": "Distance",
+    "type": "double",
+    "values": []
+  },
+  "Inactive": {
+    "label": "Inactive",
+    "type": "boolean",
+    "values": []
+  },
+  "Texting_Preference": {
+    "label": "Texting Preference",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Type1": {
+    "label": "Netsuite Type",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Company",
+      "Individual"
+    ]
+  },
+  "Job_Title": {
+    "label": "Job Title",
+    "type": "text",
+    "values": []
+  },
+  "Customer_ID": {
+    "label": "People ID",
+    "type": "text",
+    "values": []
+  },
+  "Partner": {
+    "label": "Partner",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Parent_Company": {
+    "label": "Parent Company",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Again_Report_by_Invoice": {
+    "label": "Again Report by Invoice",
+    "type": "text",
+    "values": []
+  },
+  "Mobile_Phone1": {
+    "label": "Mobile",
+    "type": "phone",
+    "values": []
+  },
+  "Past_Due_Balance": {
+    "label": "Past Due Balance",
+    "type": "text",
+    "values": []
+  },
+  "Email_Address": {
+    "label": "Email  Address",
+    "type": "email",
+    "values": []
+  },
+  "Print_on_Check_As": {
+    "label": "Print on Check As",
+    "type": "text",
+    "values": []
+  },
+  "Comments": {
+    "label": "Comments",
+    "type": "textarea",
+    "values": []
+  },
+  "Default_Order_Priority": {
+    "label": "Default Order Priority",
+    "type": "text",
+    "values": []
+  },
+  "Sales_Ref": {
+    "label": "Sales Rep",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Category": {
+    "label": "Category",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "School",
+      "Staff"
+    ]
+  },
+  "Mobile_Phone2": {
+    "label": "Mobile Phone",
+    "type": "phone",
+    "values": []
+  },
+  "Billing_State_Province": {
+    "label": "Meeting Site State/Province",
+    "type": "text",
+    "values": []
+  },
+  "Billing_Zip": {
+    "label": "Meeting Site Zip",
+    "type": "integer",
+    "values": []
+  },
+  "Billing_Country_Code": {
+    "label": "Meeting Site Country Code",
+    "type": "text",
+    "values": []
+  },
+  "Billing_Address_1": {
+    "label": "Meeting Site Address 1",
+    "type": "text",
+    "values": []
+  },
+  "Billing_Address_2": {
+    "label": "Meeting Site Address 2",
+    "type": "text",
+    "values": []
+  },
+  "Email1": {
+    "label": "Meeting Site Contact Email",
+    "type": "email",
+    "values": []
+  },
+  "Billing_City": {
+    "label": "Meeting Site City",
+    "type": "text",
+    "values": []
+  },
+  "Office_Phone1": {
+    "label": "Office Phone",
+    "type": "phone",
+    "values": []
+  },
+  "Billing_Country": {
+    "label": "Meeting Site Country",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Afghanistan",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antarctica",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruban",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados",
+      "Belarus",
+      "Belgium",
+      "Belize",
+      "Benin",
+      "Bermuda",
+      "Bhutan",
+      "Bolivia",
+      "Bosnia and Herzegovina",
+      "Botswana",
+      "Bouvet Island",
+      "Brazil",
+      "British Indian Ocean Territory",
+      "British Virgin Islands",
+      "Brunei",
+      "Bulgaria",
+      "Burkina Faso",
+      "Burundi",
+      "Cambodia",
+      "Cameroon",
+      "Canada",
+      "Cape Verde",
+      "Cayman Islands",
+      "Central African Republic",
+      "Chad",
+      "Chile",
+      "China",
+      "Christmas Island",
+      "Cocos Islands",
+      "Colombia",
+      "Comoros",
+      "Republic of the Congo",
+      "Cook Islands",
+      "Costa Rica",
+      "Croatia",
+      "Cuba",
+      "Cyprus",
+      "Czech Republic",
+      "Cote d'Ivoire",
+      "Denmark",
+      "Djibouti",
+      "Dominica",
+      "Dominican Republic",
+      "Ecuador",
+      "Egypt",
+      "El Salvador",
+      "Equatorial Guinea",
+      "Eritrea",
+      "Estonia",
+      "Ethiopia",
+      "Falkland Islands",
+      "Faroe Islands",
+      "Fiji",
+      "Finland",
+      "France",
+      "French Guiana",
+      "French Polynesia",
+      "French Southern Territories",
+      "Gabon",
+      "Gambia",
+      "Georgia",
+      "Germany",
+      "Ghana",
+      "Gibraltar",
+      "Greece",
+      "Greenland",
+      "Grenada",
+      "Guadeloupe",
+      "Guam",
+      "Guatemala",
+      "Guernsey",
+      "Guinea",
+      "GuineaBissau",
+      "Guyana",
+      "Haiti",
+      "Heard Island and McDonald Islands",
+      "Honduras",
+      "Hong Kong",
+      "Hungary",
+      "Iceland",
+      "India",
+      "Indonesia",
+      "Iran",
+      "Iraq",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Jersey",
+      "Jordan",
+      "Kazakhstan",
+      "Kenya",
+      "Kiribati",
+      "Kosovo",
+      "Kuwait",
+      "Kyrgyzstan",
+      "Laos",
+      "Latvia",
+      "Lebanon",
+      "Lesotho",
+      "Liberia",
+      "Libya",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg",
+      "Macao",
+      "North Macedonia",
+      "Madagascar",
+      "Malawi",
+      "Malaysia",
+      "Maldives",
+      "Mali",
+      "Malta",
+      "Marshall Islands",
+      "Martinique",
+      "Mauritania",
+      "Mauritius",
+      "Mayotte",
+      "Mexico",
+      "Micronesia",
+      "Moldova",
+      "Monaco",
+      "Mongolia",
+      "Montenegro",
+      "Montserrat",
+      "Morocco",
+      "Mozambique",
+      "Myanmar",
+      "Namibia",
+      "Nauru",
+      "Nepal",
+      "Netherlands",
+      "Netherlands Antilles",
+      "New Caledonia",
+      "New Zealand",
+      "Nicaragua",
+      "Niger",
+      "Nigeria",
+      "Niue",
+      "Norfolk Island",
+      "North Korea",
+      "Northern Ireland",
+      "Northern Mariana Islands",
+      "Norway",
+      "Oman",
+      "Pakistan",
+      "Palau",
+      "Palestine",
+      "Panama",
+      "Papua New Guinea",
+      "Paraguay",
+      "Peru",
+      "Philippines",
+      "Pitcairn",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "Qatar",
+      "Reunion",
+      "Romania",
+      "Russia",
+      "Rwanda",
+      "Saint Helena",
+      "Saint Kitts And Nevis",
+      "Saint Lucia",
+      "Saint Pierre and Miquelon",
+      "Saint Vincent And The Grenadines",
+      "Samoa",
+      "San Marino",
+      "Sao Tome and Principe",
+      "Saudi Arabia",
+      "Senegal",
+      "Serbia",
+      "Serbia and Montenegro",
+      "Seychelles",
+      "Sierra Leone",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "Solomon Islands",
+      "Somalia",
+      "South Africa",
+      "South Georgia and the South Sandwich Islands",
+      "South Korea",
+      "Spain",
+      "Sri Lanka",
+      "Sudan",
+      "Suriname",
+      "Svalbard And Jan Mayen",
+      "Eswatini",
+      "Sweden",
+      "Switzerland",
+      "Syria",
+      "Taiwan",
+      "Tajikistan",
+      "Tanzania",
+      "Thailand",
+      "Democratic Republic of the Congo",
+      "Timor-Leste",
+      "Togo",
+      "Tokelau",
+      "Tonga",
+      "Trinidad and Tobago",
+      "Tunisia",
+      "Türkiye",
+      "Turkmenistan",
+      "Turks And Caicos Islands",
+      "Tuvalu",
+      "Virgin Islands",
+      "Uganda",
+      "Ukraine",
+      "United Arab Emirates",
+      "United States Minor Outlying Islands",
+      "Uruguay",
+      "Uzbekistan",
+      "Vanuatu",
+      "Vatican",
+      "Venezuela",
+      "Vietnam",
+      "Wallis and Futuna",
+      "Western Sahara",
+      "Yemen",
+      "Zambia",
+      "Zimbabwe",
+      "Aland Islands",
+      "United Kingdom",
+      "United States"
+    ]
+  },
+  "Zoho_ID": {
+    "label": "Zoho ID",
+    "type": "autonumber",
+    "values": []
+  },
+  "Certification_Notes": {
+    "label": "System Notes",
+    "type": "textarea",
+    "values": []
+  },
+  "A_V_Equip_Available_Ordered": {
+    "label": "A/V Equip Available",
+    "type": "multiselectpicklist",
+    "values": [
+      "Projector",
+      "Screen",
+      "Microphone/Sound System"
+    ]
+  },
+  "Display_Common_Area_Available": {
+    "label": "Display Common Area Available",
+    "type": "text",
+    "values": []
+  },
+  "Catering_Kitchen_Available": {
+    "label": "Catering / Kitchen Available",
+    "type": "text",
+    "values": []
+  },
+  "Sponsor": {
+    "label": "Intl Sponsor",
+    "type": "boolean",
+    "values": []
+  },
+  "Affiliate": {
+    "label": "Satellite",
+    "type": "boolean",
+    "values": []
+  },
+  "Registration_Phone": {
+    "label": "Registration Phone",
+    "type": "phone",
+    "values": []
+  },
+  "Reservation_Link": {
+    "label": "Reservation Link",
+    "type": "website",
+    "values": []
+  },
+  "Group_Discount_Name_Code": {
+    "label": "Group Discount Name/Code",
+    "type": "text",
+    "values": []
+  },
+  "Hours_Days_Available": {
+    "label": "Hours / Days Available",
+    "type": "text",
+    "values": []
+  },
+  "of_Treatment_Tables": {
+    "label": "No of Treatment Tables",
+    "type": "text",
+    "values": []
+  },
+  "Closest_Airport": {
+    "label": "Closest Airport",
+    "type": "text",
+    "values": []
+  },
+  "Massage_Tables_Needed": {
+    "label": "Massage Tables Needed",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Yes",
+      "No"
+    ]
+  },
+  "Meeting_Site": {
+    "label": "Meeting Site Usability",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Site-Usable",
+      "Site-Not Usable",
+      "Site-Unknown"
+    ]
+  },
+  "Address_information1": {
+    "label": "Address information.",
+    "type": "subform",
+    "values": []
+  },
+  "Rooms_Details": {
+    "label": "Meeting Rooms Details",
+    "type": "subform",
+    "values": []
+  },
+  "Company_Contact_Name": {
+    "label": "Meeting Site Contact Name",
+    "type": "text",
+    "values": []
+  },
+  "Catering_Contact_Info": {
+    "label": "Catering Contact Info",
+    "type": "textarea",
+    "values": []
+  },
+  "A_V_Contact_Info": {
+    "label": "A/V Contact Info",
+    "type": "textarea",
+    "values": []
+  },
+  "Transportation_Info": {
+    "label": "Transportation Info",
+    "type": "textarea",
+    "values": []
+  },
+  "Suggested_Accommodations": {
+    "label": "Suggested Accommodations",
+    "type": "textarea",
+    "values": []
+  },
+  "Directions_to_Meeting_Site": {
+    "label": "Directions to Meeting Site",
+    "type": "textarea",
+    "values": []
+  },
+  "MP_Notes": {
+    "label": "MP Notes",
+    "type": "textarea",
+    "values": []
+  },
+  "Parking_Info": {
+    "label": "Parking Details",
+    "type": "textarea",
+    "values": []
+  },
+  "Access_to_Building_Info": {
+    "label": "Access to Building Info",
+    "type": "textarea",
+    "values": []
+  },
+  "Curriculam_Removal": {
+    "label": "Curriculam  Removal",
+    "type": "textarea",
+    "values": []
+  },
+  "Curriculums": {
+    "label": "Curriculums",
+    "type": "multiselectlookup",
+    "values": []
+  },
+  "Netsuite_ID": {
+    "label": "Netsuite ID",
+    "type": "text",
+    "values": []
+  },
+  "Internal_ID": {
+    "label": "Internal ID",
+    "type": "text",
+    "values": []
+  },
+  "Shipping_Address1": {
+    "label": "Meeting Site Shipping Address 1",
+    "type": "text",
+    "values": []
+  },
+  "Shipping_Zip": {
+    "label": "Meeting Site Shipping Zip",
+    "type": "text",
+    "values": []
+  },
+  "Shipping_Adress_2": {
+    "label": "Meeting Site Shipping Address 2",
+    "type": "text",
+    "values": []
+  },
+  "Shipping_City": {
+    "label": "Meeting Site Shipping City",
+    "type": "text",
+    "values": []
+  },
+  "Shipping_Country_Code": {
+    "label": "Meeting Site Shipping Country Code",
+    "type": "text",
+    "values": []
+  },
+  "Copy_Billing_address_to_Shipping_Address": {
+    "label": "Copy MS Address to MS Shipping Address",
+    "type": "boolean",
+    "values": []
+  },
+  "Shipping_State_Province": {
+    "label": "Meeting Site Shipping State/Province",
+    "type": "text",
+    "values": []
+  },
+  "Copy_Shipping_address_to_Billing_Address": {
+    "label": "Copy MS Shipping Address to MS Address",
+    "type": "boolean",
+    "values": []
+  },
+  "Shipping_Country": {
+    "label": "Meeting Site Shipping Country",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Afghanistan",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antarctica",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruban",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados",
+      "Belarus",
+      "Belgium",
+      "Belize",
+      "Benin",
+      "Bermuda",
+      "Bhutan",
+      "Bolivia",
+      "Bosnia and Herzegovina",
+      "Botswana",
+      "Bouvet Island",
+      "Brazil",
+      "British Indian Ocean Territory",
+      "British Virgin Islands",
+      "Brunei",
+      "Bulgaria",
+      "Burkina Faso",
+      "Burundi",
+      "Cambodia",
+      "Cameroon",
+      "Canada",
+      "Cape Verde",
+      "Cayman Islands",
+      "Central African Republic",
+      "Chad",
+      "Chile",
+      "China",
+      "Christmas Island",
+      "Cocos Islands",
+      "Colombia",
+      "Comoros",
+      "Republic of the Congo",
+      "Cook Islands",
+      "Costa Rica",
+      "Croatia",
+      "Cuba",
+      "Cyprus",
+      "Czech Republic",
+      "Cote d'Ivoire",
+      "Denmark",
+      "Djibouti",
+      "Dominica",
+      "Dominican Republic",
+      "Ecuador",
+      "Egypt",
+      "El Salvador",
+      "Equatorial Guinea",
+      "Eritrea",
+      "Estonia",
+      "Ethiopia",
+      "Falkland Islands",
+      "Faroe Islands",
+      "Fiji",
+      "Finland",
+      "France",
+      "French Guiana",
+      "French Polynesia",
+      "French Southern Territories",
+      "Gabon",
+      "Gambia",
+      "Georgia",
+      "Germany",
+      "Ghana",
+      "Gibraltar",
+      "Greece",
+      "Greenland",
+      "Grenada",
+      "Guadeloupe",
+      "Guam",
+      "Guatemala",
+      "Guernsey",
+      "Guinea",
+      "GuineaBissau",
+      "Guyana",
+      "Haiti",
+      "Heard Island and McDonald Islands",
+      "Honduras",
+      "Hong Kong",
+      "Hungary",
+      "Iceland",
+      "India",
+      "Indonesia",
+      "Iran",
+      "Iraq",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Jersey",
+      "Jordan",
+      "Kazakhstan",
+      "Kenya",
+      "Kiribati",
+      "Kosovo",
+      "Kuwait",
+      "Kyrgyzstan",
+      "Laos",
+      "Latvia",
+      "Lebanon",
+      "Lesotho",
+      "Liberia",
+      "Libya",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg",
+      "Macao",
+      "North Macedonia",
+      "Madagascar",
+      "Malawi",
+      "Malaysia",
+      "Maldives",
+      "Mali",
+      "Malta",
+      "Marshall Islands",
+      "Martinique",
+      "Mauritania",
+      "Mauritius",
+      "Mayotte",
+      "Mexico",
+      "Micronesia",
+      "Moldova",
+      "Monaco",
+      "Mongolia",
+      "Montenegro",
+      "Montserrat",
+      "Morocco",
+      "Mozambique",
+      "Myanmar",
+      "Namibia",
+      "Nauru",
+      "Nepal",
+      "Netherlands",
+      "Netherlands Antilles",
+      "New Caledonia",
+      "New Zealand",
+      "Nicaragua",
+      "Niger",
+      "Nigeria",
+      "Niue",
+      "Norfolk Island",
+      "North Korea",
+      "Northern Ireland",
+      "Northern Mariana Islands",
+      "Norway",
+      "Oman",
+      "Pakistan",
+      "Palau",
+      "Palestine",
+      "Panama",
+      "Papua New Guinea",
+      "Paraguay",
+      "Peru",
+      "Philippines",
+      "Pitcairn",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "Qatar",
+      "Reunion",
+      "Romania",
+      "Russia",
+      "Rwanda",
+      "Saint Helena",
+      "Saint Kitts And Nevis",
+      "Saint Lucia",
+      "Saint Pierre and Miquelon",
+      "Saint Vincent And The Grenadines",
+      "Samoa",
+      "San Marino",
+      "Sao Tome and Principe",
+      "Saudi Arabia",
+      "Senegal",
+      "Serbia",
+      "Serbia and Montenegro",
+      "Seychelles",
+      "Sierra Leone",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "Solomon Islands",
+      "Somalia",
+      "South Africa",
+      "South Georgia and the South Sandwich Islands",
+      "South Korea",
+      "Spain",
+      "Sri Lanka",
+      "Sudan",
+      "Suriname",
+      "Svalbard And Jan Mayen",
+      "Eswatini",
+      "Sweden",
+      "Switzerland",
+      "Syria",
+      "Taiwan",
+      "Tajikistan",
+      "Tanzania",
+      "Thailand",
+      "Democratic Republic of the Congo",
+      "Timor-Leste",
+      "Togo",
+      "Tokelau",
+      "Tonga",
+      "Trinidad and Tobago",
+      "Tunisia",
+      "Türkiye",
+      "Turkmenistan",
+      "Turks And Caicos Islands",
+      "Tuvalu",
+      "Virgin Islands",
+      "Uganda",
+      "Ukraine",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States",
+      "United States Minor Outlying Islands",
+      "Uruguay",
+      "Uzbekistan",
+      "Vanuatu",
+      "Vatican",
+      "Venezuela",
+      "Vietnam",
+      "Wallis and Futuna",
+      "Western Sahara",
+      "Yemen",
+      "Zambia",
+      "Zimbabwe",
+      "Aland Islands"
+    ]
+  },
+  "Class_Cities": {
+    "label": "Class Cities",
+    "type": "multiselectpicklist",
+    "values": [
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  "Commisionable_Rooms": {
+    "label": "Commisionable Rooms",
+    "type": "boolean",
+    "values": []
+  },
+  "Company_Name": {
+    "label": "Company Name",
+    "type": "lookup",
+    "values": []
+  },
+  "Location": {
+    "label": "Location",
+    "type": "lookup",
+    "values": []
+  },
+  "Type2": {
+    "label": "Type",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Individual",
+      "Company",
+      "Location/School"
+    ]
+  },
+  "Attach_Files": {
+    "label": "Attach Files",
+    "type": "fileupload",
+    "values": []
+  },
+  "Send_Holiday_Card": {
+    "label": "Send Holiday Card",
+    "type": "boolean",
+    "values": []
+  },
+  "Referring_Person_Colleague_School": {
+    "label": "Referring Person/Colleague/School",
+    "type": "lookup",
+    "values": []
+  },
+  "Location_Address": {
+    "label": "Meeting Site/Lodging",
+    "type": "textarea",
+    "values": []
+  },
+  "Location_Sale_Rep_Email": {
+    "label": "Hotel Sales Rep Email",
+    "type": "email",
+    "values": []
+  },
+  "School_Clinic": {
+    "label": "School / Clinic / Hospital",
+    "type": "boolean",
+    "values": []
+  },
+  "Special_Cancellation_Policy": {
+    "label": "Host Cancellation Policy",
+    "type": "textarea",
+    "values": []
+  },
+  "Meeting_Site_Contact_Info": {
+    "label": "Meeting Site Contact Info",
+    "type": "text",
+    "values": []
+  },
+  "Registration_Details": {
+    "label": "Registration Details",
+    "type": "textarea",
+    "values": []
+  },
+  "Registration_Website_Link": {
+    "label": "Registration / Website Link",
+    "type": "website",
+    "values": []
+  },
+  "Registration_Email": {
+    "label": "Registration Email",
+    "type": "email",
+    "values": []
+  },
+  "Shipping_Delivery_Pickup_Instructions1": {
+    "label": "Shipping Delivery/Pickup Instructions",
+    "type": "textarea",
+    "values": []
+  },
+  "Location_Website": {
+    "label": "Meeting Site Website",
+    "type": "website",
+    "values": []
+  },
+  "Site_Contract_Cancellation_Policy": {
+    "label": "Site Contract Cancellation Policy",
+    "type": "textarea",
+    "values": []
+  },
+  "Hotel_Sales_Rep_Name_and_No": {
+    "label": "Hotel Sales Rep Name and No.",
+    "type": "text",
+    "values": []
+  },
+  "Hotel": {
+    "label": "Hotel",
+    "type": "boolean",
+    "values": []
+  },
+  "ATTN": {
+    "label": "ATTN -",
+    "type": "text",
+    "values": []
+  },
+  "Other": {
+    "label": "Other",
+    "type": "textarea",
+    "values": []
+  }
+}

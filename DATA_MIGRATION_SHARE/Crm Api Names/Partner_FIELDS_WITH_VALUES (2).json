@@ -1,0 +1,122 @@
+{
+  "Name": {
+    "label": "Partner Name",
+    "type": "text",
+    "values": []
+  },
+  "Owner": {
+    "label": "Partner Owner",
+    "type": "ownerlookup",
+    "values": []
+  },
+  "Email": {
+    "label": "Email",
+    "type": "email",
+    "values": []
+  },
+  "Last_Activity_Time": {
+    "label": "Last Activity Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Tag": {
+    "label": "Tag",
+    "type": "text",
+    "values": []
+  },
+  "Unsubscribed_Mode": {
+    "label": "Unsubscribed Mode",
+    "type": "picklist",
+    "values": [
+      "Consent form",
+      "Manual",
+      "Unsubscribe link",
+      "Zoho campaigns"
+    ]
+  },
+  "Unsubscribed_Time": {
+    "label": "Unsubscribed Time",
+    "type": "datetime",
+    "values": []
+  },
+  "Locked__s": {
+    "label": "Locked",
+    "type": "boolean",
+    "values": []
+  },
+  "Record_Image": {
+    "label": "Profile Image",
+    "type": "profileimage",
+    "values": []
+  },
+  "Name1": {
+    "label": "Name",
+    "type": "text",
+    "values": []
+  },
+  "Job_Title": {
+    "label": "Job Title",
+    "type": "text",
+    "values": []
+  },
+  "Company_Name": {
+    "label": "Company Name",
+    "type": "text",
+    "values": []
+  },
+  "Type": {
+    "label": "Type",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "Individual",
+      "Company"
+    ]
+  },
+  "Partner_BI_Contact": {
+    "label": "Partner BI Contact",
+    "type": "text",
+    "values": []
+  },
+  "Subpartner_of": {
+    "label": "Subpartner of",
+    "type": "lookup",
+    "values": []
+  },
+  "Category": {
+    "label": "Category",
+    "type": "textarea",
+    "values": []
+  },
+  "Email_Address_for_Payment_Notification": {
+    "label": "Email Address for Payment Notification",
+    "type": "text",
+    "values": []
+  },
+  "Location": {
+    "label": "Location",
+    "type": "lookup",
+    "values": []
+  },
+  "Class": {
+    "label": "Class",
+    "type": "lookup",
+    "values": []
+  },
+  "Department": {
+    "label": "Department",
+    "type": "picklist",
+    "values": [
+      "-None-",
+      "ACSTA",
+      "Barral Institute, dba Jamco",
+      "Barral Institute, Inc. C-Corp",
+      "Foundation, JEU",
+      "IAHE, Inc. C-Corp",
+      "Travel Concierge, Inc. C-Corp",
+      "Upledger Barral Productions Inc",
+      "Upledger Enterprises, dba Jamco",
+      "Upledger Intl. Enter. S-Corp"
+    ]
+  }
+}

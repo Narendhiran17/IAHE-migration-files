@@ -1,0 +1,228 @@
+{
+  "mode": "dry_run",
+  "target_env": "sandbox",
+  "counts": {
+    "evaluated": 10,
+    "updated": 0,
+    "would_update": 10,
+    "in_sync": 0,
+    "skipped_missing_zoho": 0,
+    "inactive_or_deleted_ns": 0,
+    "failed": 0
+  },
+  "telemetry": {
+    "total_elapsed_s": 71.031,
+    "records_processed": 10,
+    "avg_s_per_record": 7.103,
+    "netsuite_queries": 1,
+    "netsuite_rows_fetched": 10,
+    "netsuite_elapsed_s": 13.709,
+    "zoho_api_calls": 21,
+    "zoho_elapsed_s": 57.273,
+    "zoho_status_distribution": {
+      "200": 11,
+      "204": 10
+    },
+    "rate_limit_429_hits": 0,
+    "error_count": 0,
+    "errors": []
+  },
+  "details": [
+    {
+      "ns_id": 167,
+      "entity_id": "3458",
+      "zoho_id": "7422881000009036058",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Fax",
+          "old": "(empty)",
+          "new": "561-394-3554"
+        },
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Fax": "561-394-3554",
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 198,
+      "entity_id": "14568",
+      "zoho_id": "7422881000009044026",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 200,
+      "entity_id": "14570",
+      "zoho_id": "7422881000008949128",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Fax",
+          "old": "(empty)",
+          "new": "949.851.8418"
+        },
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Fax": "949.851.8418",
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 213,
+      "entity_id": "14581",
+      "zoho_id": "7422881000009049032",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 230,
+      "entity_id": "17442",
+      "zoho_id": "7422881000009018035",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Fax",
+          "old": "(empty)",
+          "new": "604.254.0107"
+        },
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Fax": "604.254.0107",
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 6582,
+      "entity_id": "6078",
+      "zoho_id": "7422881000008949144",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Middle_Name",
+          "old": "(empty)",
+          "new": "B"
+        },
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Middle_Name": "B",
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 6706,
+      "entity_id": "1294",
+      "zoho_id": "7422881000008991009",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Fax",
+          "old": "(empty)",
+          "new": "773.472.2047"
+        },
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Fax": "773.472.2047",
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 7250,
+      "entity_id": "8027",
+      "zoho_id": "7422881000009054007",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 90318,
+      "entity_id": "87077",
+      "zoho_id": "7422881000008999022",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Middle_Name",
+          "old": "(empty)",
+          "new": "Ann"
+        },
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Middle_Name": "Ann",
+        "Show_Netsuite": true
+      }
+    },
+    {
+      "ns_id": 274489,
+      "entity_id": "202047",
+      "zoho_id": "7422881000009039033",
+      "action": "DRY_RUN_WOULD_UPDATE",
+      "diffs": [
+        {
+          "field": "Show_Netsuite",
+          "old": "False",
+          "new": "True"
+        }
+      ],
+      "patch": {
+        "Show_Netsuite": true
+      }
+    }
+  ]
+}
